@@ -1,6 +1,6 @@
 # Client email: October 2026 performance report (Wendy AI)
 
-**Status:** CANONICAL COPY. Figures recomputed from Search Console on 2026-11-01; independent second-pass review (2026-11-01) confirmed every figure and its fixes were applied before any draft existed. Gmail draft created once on 2026-11-01: `r-4497192957374265444` (new thread, series subject). NOT yet sent.
+**Status:** CANONICAL COPY. Figures recomputed from Search Console on 2026-11-01; independent second-pass review (2026-11-01) confirmed every figure and its fixes were applied before any draft existed. Gmail draft created once on 2026-11-01: `r-4497192957374265444` (new thread, series subject). **SENT by the operator 2026-11-01 14:59 UTC**, message `1a1979f4293c94ba`.
 
 **Review fixes applied:**
 1. "Pages we have not touched since May fell as much" was false: PRs #27 and #28 changed the area page template, and the comparison rested on hand-picked pages. Replaced with "pages whose content we rewrote and pages we did not".

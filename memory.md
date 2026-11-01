@@ -276,13 +276,13 @@ Priority sequence:
 | /docs/2026-10-11-survey-callout-fire-reply-client-email.html | Branded HTML body of the same email |
 | /docs/2026-10-11-survey-callout-fire-live-client-email.md | Wendy email to Jag confirming the survey, 24/7 and fire alarm changes are live, with two things for him to check (canonical copy; Gmail draft `r-6385204077536785627`, NOT yet sent) |
 | /docs/2026-10-11-survey-callout-fire-live-client-email.html | Branded HTML body of the same email |
-| /docs/2026-10-31-october-performance-report-client-email.md | October 2026 performance report: clicks down 28%, the HMO guide CTR fall from 8 October, indexing results, delivery against the October plan, November plan, two questions (canonical copy; reviewed; Gmail draft `r-4497192957374265444`, NOT yet sent) |
+| /docs/2026-10-31-october-performance-report-client-email.md | October 2026 performance report: clicks down 28%, the HMO guide CTR fall from 8 October, indexing results, delivery against the October plan, November plan, two questions (canonical copy; reviewed; SENT 2026-11-01 14:59 UTC, message `1a1979f4293c94ba`) |
 | /docs/2026-10-31-october-performance-report-client-email.html | Branded HTML body of the same email |
 ---
 
 ## 11. Last Session Summary
 
-### 2026-11-01: October performance report drafted (draft `r-4497192957374265444`, NOT yet sent).
+### 2026-11-01: October performance report SENT (14:59 UTC, message `1a1979f4293c94ba`).
 
 **Search Console, 1 to 29 October against 1 to 29 September,** summed from daily rows: clicks 195 to 140 (-28%), impressions 27,213 to 20,903 (-23%), blended position 19.7 to 17.9, CTR 0.72% to 0.67%. September's full month settled at 205 clicks and 27,826 impressions. 30 and 31 October excluded as possibly incomplete.
 

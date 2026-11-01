@@ -1,6 +1,6 @@
 # J&L Security: Project Memory
 
-**Last updated:** 2026-10-11
+**Last updated:** 2026-11-01
 **Maintained by:** The AI Consultancy (London) Ltd
 **Purpose:** Living reference for all AI sessions working on this project. Update after every substantive session.
 
@@ -276,9 +276,24 @@ Priority sequence:
 | /docs/2026-10-11-survey-callout-fire-reply-client-email.html | Branded HTML body of the same email |
 | /docs/2026-10-11-survey-callout-fire-live-client-email.md | Wendy email to Jag confirming the survey, 24/7 and fire alarm changes are live, with two things for him to check (canonical copy; Gmail draft `r-6385204077536785627`, NOT yet sent) |
 | /docs/2026-10-11-survey-callout-fire-live-client-email.html | Branded HTML body of the same email |
+| /docs/2026-10-31-october-performance-report-client-email.md | October 2026 performance report: clicks down 28%, the HMO guide CTR fall from 8 October, indexing results, delivery against the October plan, November plan, two questions (canonical copy; reviewed; Gmail draft `r-4497192957374265444`, NOT yet sent) |
+| /docs/2026-10-31-october-performance-report-client-email.html | Branded HTML body of the same email |
 ---
 
 ## 11. Last Session Summary
+
+### 2026-11-01: October performance report drafted (draft `r-4497192957374265444`, NOT yet sent).
+
+**Search Console, 1 to 29 October against 1 to 29 September,** summed from daily rows: clicks 195 to 140 (-28%), impressions 27,213 to 20,903 (-23%), blended position 19.7 to 17.9, CTR 0.72% to 0.67%. September's full month settled at 205 clicks and 27,826 impressions. 30 and 31 October excluded as possibly incomplete.
+
+- **Clicks fell from 8 October,** before PRs #27 and #28 went live: 6.6 a day for 1 to 7 October, 4.3 from 8 October. **The HMO guide is 37 of the 55 lost clicks:** same position (6.2), impressions down 4%, CTR 1.23% to 0.79% (1.53% for 1 to 7 October, 0.56% after). Cause not visible; most of its clicks are anonymised queries. November plan item 1 is to look at the HMO guide's SERP and its title and description.
+- **Impressions levelled off:** about 721 a day in October against 685 for 16 to 30 September. Area pages ran about 154 a day in October against about 109 for 23 to 29 September, so their month-on-month fall (9,895 to 4,456) is the mid-September step carried over.
+- **South-west pages:** Fulham 133 to 3 impressions, Streatham 140 to 35; Clapham and Chelsea and Kensington none. Unrewritten London pages fell as sharply.
+- **Indexing:** the operator confirmed on 2026-11-01 that all October indexing requests were submitted. In Google by 1 November: Martyn's Law guide, Romford (72 impressions), Canary Wharf (18). Eleven still not indexed: commercial cost, panel fault and beeping guides; Brentwood, Ilford, Dagenham, Redbridge, Harlow, Epping, Clapham, Chelsea and Kensington. Their inspection labels flipped between two inspections on the same day.
+- **Delivery against the October plan:** indexing requests done; extra links from the HMO guide not added; fire risk assessment page not rebuilt (fourth month); Chelmsford and Enfield held; directories not started.
+- **Jag has not replied** to the September report (enquiry count, directories list) or to the 11 October question (4 hours: response or engineer on site). Both questions are re-asked in this report.
+
+**Review lesson:** the second pass caught three material problems before any draft existed: a false "not touched since May" claim (PR #28 changed the area template), a miscount (ten pages waiting, actually eleven), and an area page fall presented as new when it was the mid-September step. **Before saying a page was "not touched", check template commits, not just content commits; count named lists rather than estimating.**
 
 ### 2026-10-11 (evening): Surveys, 24/7 callouts and fire alarm 4 hours. SHIPPED and verified live.
 

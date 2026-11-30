@@ -278,11 +278,13 @@ Priority sequence:
 | /docs/2026-10-11-survey-callout-fire-live-client-email.html | Branded HTML body of the same email |
 | /docs/2026-10-31-october-performance-report-client-email.md | October 2026 performance report: clicks down 28%, the HMO guide CTR fall from 8 October, indexing results, delivery against the October plan, November plan, two questions (canonical copy; reviewed; SENT 2026-11-01 14:59 UTC, message `1a1979f4293c94ba`) |
 | /docs/2026-10-31-october-performance-report-client-email.html | Branded HTML body of the same email |
+| /docs/2026-11-30-november-performance-report-client-email.md | November 2026 performance report: canonical copy, evidence, review fixes, draft ID |
+| /docs/2026-11-30-november-performance-report-client-email.html | Branded HTML body of the same email |
 ---
 
 ## 11. Last Session Summary
 
-### 2026-11-30: November plan built (PR #29, NOT yet merged). November report NOT yet written.
+### 2026-11-30: November plan built and merged (PR #29, `3b65b1d`); November report drafted (Gmail draft `r8367712539473978380`, NOT yet sent).
 
 **Why:** the operator asked for the three November plan items to be done before the November summary goes to Jag, so the report can say they were delivered. No J&L website work had happened since 11 October before this session.
 
@@ -297,7 +299,11 @@ Priority sequence:
 
 **Jag, November:** on 9 November he asked what was outstanding; Wendy replied the same morning (thread `1a1bf528fd6830dc`) listing his to-dos and the three website questions (enquiry count, 4 hours response or on site, directories list). No answers since.
 
-**Next:** merge PR #29 on the operator's word, verify live, then write the November report (canonical `.md` and `.html` in `docs/`, review, then one draft).
+**Merged and verified:** PR #29 merged 2026-11-30 09:20 UTC as `3b65b1d`. Live check: all 114 sitemap URLs return 200 with both phone numbers; FRA title, headings and CTA, HMO description and "at a Glance" block, and the llms.txt line are live; no "Frequently Asked Questions —" remains.
+
+**November report:** canonical copy `docs/2026-11-30-november-performance-report-client-email.md` and `.html`; independent review found no material defects, eight minor fixes applied before drafting. One Gmail draft, `r8367712539473978380`, to info@jandlsecurity.co.uk, new thread. The FRA page had 3 clicks April to October, so November's 2 are not its first (the client copy says "against none in October" only). December plan told to Jag: measure the 30 November changes; ask Google again to index the eleven pages (operator action in Search Console) and report which are picked up.
+
+**Next:** operator sends the draft and re-requests indexing for the eleven pages in Search Console. Still open with Jag: enquiry count since 11 September, the 4 hours (response or on site), the directories list, the Aico Expert Installer level.
 
 ### 2026-11-01: October performance report SENT (14:59 UTC, message `1a1979f4293c94ba`).
 

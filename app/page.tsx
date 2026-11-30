@@ -240,11 +240,12 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4 text-center">
-            {['Ilford', 'Romford', 'Chelmsford', 'Brentwood', 'Basildon', 'Hornchurch', 
-              'Barking', 'Redbridge', 'Enfield', 'Stratford', 'Canary Wharf', 'Greenwich'].map((location) => (
+            {['Ilford', 'Romford', 'Chelmsford', 'Brentwood', 'Basildon', 'Hornchurch',
+              'Barking', 'Dagenham', 'Redbridge', 'Harlow', 'Epping', 'Enfield',
+              'Stratford', 'Canary Wharf', 'Greenwich', 'Clapham', 'Chelsea and Kensington', 'Westminster'].map((location) => (
               <div key={location} className="bg-white p-4 rounded-lg shadow-sm border-2 border-transparent hover:border-primary-400 hover:shadow-md transition-all">
                 <Link
-                  href={`/locations/${location.toLowerCase().replace(' ', '-')}`}
+                  href={`/locations/${location.toLowerCase().replace(/ /g, '-')}`}
                   className="text-gray-700 hover:text-primary-600 font-medium"
                 >
                   {location}

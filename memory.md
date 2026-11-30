@@ -1,6 +1,6 @@
 # J&L Security: Project Memory
 
-**Last updated:** 2026-10-11
+**Last updated:** 2026-11-30
 **Maintained by:** The AI Consultancy (London) Ltd
 **Purpose:** Living reference for all AI sessions working on this project. Update after every substantive session.
 
@@ -276,9 +276,41 @@ Priority sequence:
 | /docs/2026-10-11-survey-callout-fire-reply-client-email.html | Branded HTML body of the same email |
 | /docs/2026-10-11-survey-callout-fire-live-client-email.md | Wendy email to Jag confirming the survey, 24/7 and fire alarm changes are live, with two things for him to check (canonical copy; Gmail draft `r-6385204077536785627`, NOT yet sent) |
 | /docs/2026-10-11-survey-callout-fire-live-client-email.html | Branded HTML body of the same email |
+| /docs/2026-10-31-october-performance-report-client-email.md | October 2026 performance report: clicks down 28%, the HMO guide CTR fall from 8 October, indexing results, delivery against the October plan, November plan, two questions (canonical copy; reviewed; SENT 2026-11-01 14:59 UTC, message `1a1979f4293c94ba`) |
+| /docs/2026-10-31-october-performance-report-client-email.html | Branded HTML body of the same email |
 ---
 
 ## 11. Last Session Summary
+
+### 2026-11-30: November plan built (PR #29, NOT yet merged). November report NOT yet written.
+
+**Why:** the operator asked for the three November plan items to be done before the November summary goes to Jag, so the report can say they were delivered. No J&L website work had happened since 11 October before this session.
+
+**Shipped on branch `content/november-plan-1130`, [PR #29](https://github.com/AiC007/jandl-security-site2cc/pull/29):**
+1. **HMO guide:** live SERPs (OpenSEO, 30 November, UK desktop) for "hmo fire alarm requirements" and "hmo fire alarm" show an AI Overview and People Also Ask on every read, with jandlsecurity.co.uk absent from the organic top 15, while GSC averages position 1.3 at about 1% CTR. **Working assumption: the guide is cited inside the AI Overview, not listed as a blue link.** Title kept; meta description rewritten around storeys; "at a glance" summary added (drawn only from claims already in the guide); area links; dateModified 2026-11-30.
+2. **Fire risk assessment page rebuilt:** Brentwood in title, H1, description (its top GSC queries are Brentwood ones, positions 23 and 26; absent from the Brentwood SERP top 15). Answer-first opening, "What the Assessment Covers", areas section linking eleven area pages, eight related guides, Brentwood and cost FAQs (no published price, as agreed in May).
+3. **Links to the eleven unindexed pages:** pages linking to each, live then branch: commercial cost guide 5 to 6, panel fault 5 to 6, beeping 4 to 5, Dagenham 3 to 7, Redbridge 3 to 5, Harlow 1 to 5, Epping 2 to 5, Clapham 3 to 4, Chelsea and Kensington 3 to 6. Brentwood and Ilford were already linked from all 113 other pages via the footer, so **internal links are not why those two are unindexed**.
+- Also: service page FAQ heading em dash replaced (all six service pages); llms.txt FRA line; homepage area grid slug bug fixed for multi-word names.
+- **Decisions this session introduced:** optional `whoForHeading`, `ctaHeading`, `covers`, `areas`, `guides` fields on `servicePageData` (FRA only). OpenSEO has no J&L project; the SERP check ran under the "Default" project with locationCode 2826.
+
+**November Search Console (pulled 2026-11-30), 1 to 27 November against 1 to 27 October** (28 and 29 November excluded as possibly incomplete): clicks 143 against 134 (+7%), impressions 18,700 against 19,517 (-4%), blended position 18.7 against 17.9, CTR 0.76% against 0.69%. October's full month settled at 148 clicks, 21,990 impressions. HMO guide 78 clicks against 57, CTR 1.11% against 0.82%, position 6.5 against 6.2 (recovered with no change from us). Selling-a-flat guide 23 against 33 (position 5.5 against 4.3). Area pages 4,071 impressions against 4,218; Romford 589 against 46 and Canary Wharf 225 against 1, the rest 3,256 against 4,171. FRA page 192 impressions, 2 clicks (its first), position 28.6. URL Inspection 30 November: all eleven still not indexed; Romford and Canary Wharf crawled 21 November. Sitemap 114 URLs, valid, downloaded 28 November.
+
+**Jag, November:** on 9 November he asked what was outstanding; Wendy replied the same morning (thread `1a1bf528fd6830dc`) listing his to-dos and the three website questions (enquiry count, 4 hours response or on site, directories list). No answers since.
+
+**Next:** merge PR #29 on the operator's word, verify live, then write the November report (canonical `.md` and `.html` in `docs/`, review, then one draft).
+
+### 2026-11-01: October performance report SENT (14:59 UTC, message `1a1979f4293c94ba`).
+
+**Search Console, 1 to 29 October against 1 to 29 September,** summed from daily rows: clicks 195 to 140 (-28%), impressions 27,213 to 20,903 (-23%), blended position 19.7 to 17.9, CTR 0.72% to 0.67%. September's full month settled at 205 clicks and 27,826 impressions. 30 and 31 October excluded as possibly incomplete.
+
+- **Clicks fell from 8 October,** before PRs #27 and #28 went live: 6.6 a day for 1 to 7 October, 4.3 from 8 October. **The HMO guide is 37 of the 55 lost clicks:** same position (6.2), impressions down 4%, CTR 1.23% to 0.79% (1.53% for 1 to 7 October, 0.56% after). Cause not visible; most of its clicks are anonymised queries. November plan item 1 is to look at the HMO guide's SERP and its title and description.
+- **Impressions levelled off:** about 721 a day in October against 685 for 16 to 30 September. Area pages ran about 154 a day in October against about 109 for 23 to 29 September, so their month-on-month fall (9,895 to 4,456) is the mid-September step carried over.
+- **South-west pages:** Fulham 133 to 3 impressions, Streatham 140 to 35; Clapham and Chelsea and Kensington none. Unrewritten London pages fell as sharply.
+- **Indexing:** the operator confirmed on 2026-11-01 that all October indexing requests were submitted. In Google by 1 November: Martyn's Law guide, Romford (72 impressions), Canary Wharf (18). Eleven still not indexed: commercial cost, panel fault and beeping guides; Brentwood, Ilford, Dagenham, Redbridge, Harlow, Epping, Clapham, Chelsea and Kensington. Their inspection labels flipped between two inspections on the same day.
+- **Delivery against the October plan:** indexing requests done; extra links from the HMO guide not added; fire risk assessment page not rebuilt (fourth month); Chelmsford and Enfield held; directories not started.
+- **Jag has not replied** to the September report (enquiry count, directories list) or to the 11 October question (4 hours: response or engineer on site). Both questions are re-asked in this report.
+
+**Review lesson:** the second pass caught three material problems before any draft existed: a false "not touched since May" claim (PR #28 changed the area template), a miscount (ten pages waiting, actually eleven), and an area page fall presented as new when it was the mid-September step. **Before saying a page was "not touched", check template commits, not just content commits; count named lists rather than estimating.**
 
 ### 2026-10-11 (evening): Surveys, 24/7 callouts and fire alarm 4 hours. SHIPPED and verified live.
 

@@ -50,7 +50,7 @@ export const services: Service[] = [
     id: 'fire-risk-assessments',
     name: 'Fire Risk Assessments',
     slug: 'fire-risk-assessments',
-    description: 'Accredited fire risk assessments with in-house remedial works across Essex and Greater London',
+    description: 'Fire risk assessments with remedial works by our own engineers, from our Brentwood base across Essex and Greater London',
     category: 'fire',
     features: [
       'Assessor holds AIFSM, TMIFPO and NEBOSH',
@@ -85,7 +85,7 @@ export const locations: Location[] = [
     slug: 'romford',
     county: 'Greater London',
     postcode: 'RM1-RM3, RM5, RM7',
-    nearbyAreas: ['Hornchurch', 'Upminster', 'Emerson Park', 'Harold Wood'],
+    nearbyAreas: ['Hornchurch', 'Upminster', 'Emerson Park', 'Harold Wood', 'Dagenham'],
     landmarks: ['Romford Station', 'The Liberty Shopping Centre', 'Raphael Park']
   },
   {
@@ -202,7 +202,7 @@ export const locations: Location[] = [
     slug: 'epping',
     county: 'Essex',
     postcode: 'CM16',
-    nearbyAreas: ['Loughton', 'Buckhurst Hill', 'Chigwell', 'Ongar', 'Waltham Abbey'],
+    nearbyAreas: ['Harlow', 'Loughton', 'Buckhurst Hill', 'Chigwell', 'Ongar', 'Waltham Abbey'],
     landmarks: ['Epping Forest', 'Epping Station', 'Epping High Street', 'Copped Hall']
   },
   {
@@ -274,7 +274,7 @@ export const locations: Location[] = [
     slug: 'westminster',
     county: 'Greater London',
     postcode: 'SW1, W1, W2, WC1, WC2',
-    nearbyAreas: ['Mayfair', 'Marylebone', 'Pimlico', 'Belgravia', 'Soho'],
+    nearbyAreas: ['Mayfair', 'Marylebone', 'Pimlico', 'Belgravia', 'Soho', 'Chelsea and Kensington'],
     landmarks: ['Houses of Parliament', 'Westminster Abbey', 'Buckingham Palace', 'Trafalgar Square']
   },
   {
@@ -283,7 +283,7 @@ export const locations: Location[] = [
     slug: 'hammersmith',
     county: 'Greater London',
     postcode: 'W6, W12, W14',
-    nearbyAreas: ['Fulham', 'Chiswick', 'Shepherd\'s Bush', 'Kensington', 'Olympia'],
+    nearbyAreas: ['Fulham', 'Chiswick', 'Shepherd\'s Bush', 'Chelsea and Kensington', 'Olympia'],
     landmarks: ['Hammersmith Apollo', 'Hammersmith Bridge', 'Westfield London', 'Charing Cross Hospital']
   },
   {

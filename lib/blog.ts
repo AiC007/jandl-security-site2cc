@@ -516,15 +516,23 @@ export const blogPosts: BlogPost[] = [
     slug: 'hmo-fire-alarm-requirements-bs5839',
     title: 'Fire Alarm Requirements for HMO Landlords: BS 5839 Explained',
     metaTitle: 'HMO Fire Alarm Requirements: BS 5839 Guide (2026)',
-    description: 'A guide to fire alarm requirements for HMO landlords in the UK. Covers BS 5839-6 grades, system categories, costs, servicing obligations, and licensing conditions.',
+    description: 'HMO fire alarm requirements by storey: Grade D1 LD2 for most one and two storey HMOs, Grade A for larger ones. BS 5839-6 grades, costs and licensing.',
     datePublished: '2026-04-07',
-    dateModified: '2026-09-28',
+    dateModified: '2026-11-30',
     keywords: ['HMO fire alarm requirements', 'BS 5839-6', 'BS 5839-1', 'fire alarm HMO landlord', 'fire alarm servicing requirements', 'HMO fire alarm cost', 'Grade D1 HMO', 'Grade A HMO fire alarm'],
-    wordCount: 3728,
+    wordCount: 3918,
     content: `
 <p>A House in Multiple Occupation (HMO) is a property rented to three or more tenants forming two or more separate households who share facilities such as a kitchen or bathroom. Under UK law, HMO landlords must install and maintain a fire alarm system that meets the relevant British Standard. For HMOs that is BS 5839-6, the standard for domestic premises: smaller HMOs normally have mains-powered Grade D1 alarms, and larger HMOs need a panel-controlled Grade A system in their communal areas, designed to BS 5839-1. The specific system category and grade required depends on the property layout, the number of storeys, the number of occupants, and the conditions set by your local authority's licensing team.</p>
 
 <p>This guide explains what BS 5839-6 recommends for HMOs, what the different system categories and grades mean, and what landlords must do to stay compliant.</p>
+
+<h2>HMO Fire Alarm Requirements at a Glance</h2>
+
+<ul>
+<li><strong>One- or two-storey HMO, no floor larger than 200 square metres:</strong> BS 5839-6 recommends a Grade D1 system, Category LD2, in existing premises, and Category LD1 where the HMO is new or materially altered. Grade D1 means mains-powered, interlinked smoke and heat alarms with sealed backup batteries.</li>
+<li><strong>Three or more storeys:</strong> typically a panel-controlled Grade A system, the same type of fire alarm used in commercial buildings, especially where the council's licence schedule specifies it.</li>
+<li><strong>Any HMO:</strong> the local authority's licence conditions and the fire risk assessment decide the final specification, so check them before choosing a system. The sections below explain each grade and category in detail.</li>
+</ul>
 
 <h2>Why Fire Alarms in HMOs Are Different</h2>
 
@@ -590,7 +598,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Limitations:</strong> no central panel, no fault monitoring, no zone information, may not meet the licensing conditions for larger HMOs</li>
 </ul>
 
-<p>Many landlords install Grade D systems to save money, only to find that their local authority requires a Grade A system for licensing. Always check your licensing conditions before choosing a system grade. If you are letting in Essex or East London, our local teams in <a href="/fire-alarm-installation/brentwood">Brentwood</a> and the wider <a href="/locations/romford">Romford</a> area regularly survey HMOs and confirm the correct grade against the relevant council's licence schedule before installation.</p>
+<p>Many landlords install Grade D systems to save money, only to find that their local authority requires a Grade A system for licensing. Always check your licensing conditions before choosing a system grade. If you are letting in Essex or East London, our local teams in <a href="/fire-alarm-installation/brentwood">Brentwood</a> and the wider <a href="/locations/romford">Romford</a> area regularly survey HMOs and confirm the correct grade against the relevant council's licence schedule before installation. We cover HMOs across Essex and East London, including <a href="/locations/ilford">Ilford</a>, <a href="/locations/redbridge">Redbridge</a>, <a href="/locations/dagenham">Dagenham</a>, <a href="/locations/harlow">Harlow</a> and <a href="/locations/epping">Epping</a>.</p>
 
 <h2>BS 5839-6 Grades and Categories: Comparison Table</h2>
 

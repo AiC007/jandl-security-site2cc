@@ -284,7 +284,7 @@ Priority sequence:
 
 ## 11. Last Session Summary
 
-### 2026-11-30: November plan built and merged (PR #29, `3b65b1d`); November report drafted (Gmail draft `r8367712539473978380`, NOT yet sent).
+### 2026-11-30: November plan built and merged (PR #29, `3b65b1d`); November report SENT 2026-11-30 (message `1a22be5fda432b72`, thread `1a22bc9c8ed16083`).
 
 **Why:** the operator asked for the three November plan items to be done before the November summary goes to Jag, so the report can say they were delivered. No J&L website work had happened since 11 October before this session.
 
@@ -301,7 +301,7 @@ Priority sequence:
 
 **Merged and verified:** PR #29 merged 2026-11-30 09:20 UTC as `3b65b1d`. Live check: all 114 sitemap URLs return 200 with both phone numbers; FRA title, headings and CTA, HMO description and "at a Glance" block, and the llms.txt line are live; no "Frequently Asked Questions —" remains.
 
-**November report:** canonical copy `docs/2026-11-30-november-performance-report-client-email.md` and `.html`; independent review found no material defects, eight minor fixes applied before drafting. One Gmail draft, `r8367712539473978380`, to info@jandlsecurity.co.uk, new thread. The FRA page had 3 clicks April to October, so November's 2 are not its first (the client copy says "against none in October" only). December plan told to Jag: measure the 30 November changes; ask Google again to index the eleven pages (operator action in Search Console) and report which are picked up.
+**November report:** canonical copy `docs/2026-11-30-november-performance-report-client-email.md` and `.html`; independent review found no material defects, eight minor fixes applied before drafting. One Gmail draft, `r8367712539473978380`, to info@jandlsecurity.co.uk, new thread; sent by the operator on 2026-11-30 as message `1a22be5fda432b72` (thread `1a22bc9c8ed16083`). The FRA page had 3 clicks April to October, so November's 2 are not its first (the client copy says "against none in October" only). December plan told to Jag: measure the 30 November changes; ask Google again to index the eleven pages (operator action in Search Console) and report which are picked up.
 
 **Next:** operator sends the draft and re-requests indexing for the eleven pages in Search Console. Still open with Jag: enquiry count since 11 September, the 4 hours (response or on site), the directories list, the Aico Expert Installer level.
 

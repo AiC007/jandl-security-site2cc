@@ -1,6 +1,6 @@
 # Client email: November 2026 performance report (Wendy AI)
 
-**Status:** CANONICAL COPY. Figures recomputed from Search Console on 2026-11-30; an independent second-pass review (2026-11-30) recomputed every figure and the PR #29 claims, found no material defects, and its fixes were applied before any draft existed. Gmail draft created once on 2026-11-30: `r8367712539473978380` (new thread, series subject). Not yet sent.
+**Status:** CANONICAL COPY. Figures recomputed from Search Console on 2026-11-30; an independent second-pass review (2026-11-30) recomputed every figure and the PR #29 claims, found no material defects, and its fixes were applied before any draft existed. Gmail draft created once on 2026-11-30: `r8367712539473978380` (new thread, series subject). Sent 2026-11-30: message `1a22be5fda432b72`, thread `1a22bc9c8ed16083`.
 
 **Review fixes applied (all minor):**
 1. Area total 4,071 became 4,070 so the parts add up (the `/locations` hub's 1 impression is not an area page).

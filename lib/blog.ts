@@ -13,6 +13,226 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'phone-line-switch-off-burglar-fire-alarms',
+    title: 'Will Your Alarm Still Work After the Phone Line Switch-Off?',
+    metaTitle: 'PSTN Switch-Off: Will Your Burglar or Fire Alarm Still Work?',
+    description: 'How the UK phone line (PSTN) switch-off affects burglar and fire alarms: which types are affected, how to check yours, who to call and what can replace the line.',
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    keywords: [
+      'pstn switch off burglar alarm',
+      'pstn switch off fire alarm',
+      'will my burglar alarm work after the landline switch off',
+      'phone line switch off alarm',
+      'landline switch off house alarm',
+      'digital phone line burglar alarm',
+      'monitored alarm pstn',
+      'fire alarm monitoring pstn switch off',
+      'bt redcare closure',
+      'do i need a landline for a house alarm',
+      'dual path signalling',
+    ],
+    wordCount: 2535,
+    content: `
+<p><strong>It depends on how your alarm calls for help.</strong> If it only sounds a siren, the phone line switch-off does not affect it. If it sends alerts through an app or a mobile SIM, those alerts do not use the old phone network either. If it uses a landline to ring you or a monitoring centre, it may stop getting through, and you need to check it with your alarm company.</p>
+
+<p>If you do not know which type you have, this guide shows you how to find out, who to call and what can replace a phone line. It covers homes, rented property and small business premises, with a separate section on monitored fire alarms.</p>
+
+<h2>What Is Closing, and When</h2>
+
+<p>The UK's old analogue phone network is called the Public Switched Telephone Network, or PSTN. Openreach, which runs the network used by BT and many other phone providers, set <a href="https://www.openreach.com/big-switch-off" rel="noopener noreferrer" target="_blank">31 January 2027</a> as the date for closing it. Phone calls move to digital lines that run over a broadband connection. Some older web pages and leaflets still say December 2025. That date was replaced.</p>
+
+<p>Three details matter if you have an alarm:</p>
+
+<ul>
+<li><strong>Your own line may change before the network closes.</strong> Phone providers have been moving customers over in stages. For your alarm, the date that counts is the day your line changes.</li>
+<li><strong>Not every leftover line stops on the closing date.</strong> Openreach says lines that have not been moved may go onto a temporary service called EVAc. It carries basic voice calls for a limited time, and <a href="https://www.datacenterdynamics.com/en/news/openreach-issues-warning-over-januarys-pstn-switch-off/" rel="noopener noreferrer" target="_blank">places on it are limited and cost more</a>. It is a voice-only service, so do not rely on it for an alarm signal.</li>
+<li><strong>Not every provider uses the Openreach network.</strong> Virgin Media O2 has its own phone network. In December 2026 <a href="https://www.ofcom.org.uk/phones-and-broadband/landline-phones/future-of-landline-calls" rel="noopener noreferrer" target="_blank">Ofcom said</a> it also planned to retire that network but had not set a date.</li>
+</ul>
+
+<h2>Which Alarms Are Affected</h2>
+
+<p>What matters is the route the alarm uses to tell someone, not its age or make.</p>
+
+<table>
+<thead>
+<tr><th>Type of alarm</th><th>How it calls for help</th><th>Affected?</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Bell-only</strong></td><td>Sounds a siren at the property. Nobody is contacted.</td><td>No. It sends nothing over a phone line.</td></tr>
+<tr><td><strong>Speech dialler on a landline</strong></td><td>Rings or texts a list of people through the phone line.</td><td>Yes. Check it before your line changes, or now if it already has.</td></tr>
+<tr><td><strong>App-based</strong></td><td>Sends alerts through your broadband, a SIM card or both.</td><td>Not directly. If you are sent a new router, the alarm may need connecting to it.</td></tr>
+<tr><td><strong>SIM-based</strong></td><td>Calls, texts or signals over the mobile network.</td><td>Not by this change. Ask whether it relies on 2G, which is closing later.</td></tr>
+<tr><td><strong>Monitored burglar alarm</strong></td><td>Signals an Alarm Receiving Centre (ARC) by phone line, internet, mobile or a mix.</td><td>Yes, if any part of the route is a phone line.</td></tr>
+<tr><td><strong>Monitored fire alarm</strong></td><td>Signals an ARC in the same ways.</td><td>Yes, if any part of the route is a phone line.</td></tr>
+</tbody>
+</table>
+
+<p>Some monitored alarms use a SIM card as the main route and a phone line as the back-up. After the change an alarm like that can carry on signalling while its second route has gone, so ask about both.</p>
+
+<h2>How to Tell Which Type You Have</h2>
+
+<ol>
+<li><strong>Look at your paperwork.</strong> Check the installation certificate, specification or monitoring contract for the words "bell-only", "speech dialler", "digital communicator", "PSTN", "IP", "GSM" or "dual path". "Digital communicator" sounds modern, but it often means a unit that dials out over a phone line.</li>
+<li><strong>Ask what happens when it goes off.</strong> If nobody has ever been rung, texted or alerted, it is probably bell-only. If you pay a yearly or monthly monitoring charge, it signals to a monitoring centre.</li>
+<li><strong>Look for a phone cable.</strong> A cable running from the alarm panel to a phone socket suggests it uses the landline. Look only at what is visible. Do not open the panel, because it has mains wiring inside and opening it can set off the alarm.</li>
+<li><strong>Check your phone bill.</strong> A line you pay for and never use may be there for the alarm. Find out before you cancel it.</li>
+<li><strong>Ask your alarm company.</strong> This is the only way to be certain.</li>
+</ol>
+
+<h2>What to Ask Your Alarm Company and Phone Provider</h2>
+
+<p>Speak to both. GOV.UK points out that <a href="https://www.gov.uk/guidance/uk-transition-from-analogue-to-digital-landlines" rel="noopener noreferrer" target="_blank">phone providers will not know which devices are connected</a> to their lines, and your alarm company may not know that your line is changing.</p>
+
+<h3>Your alarm company</h3>
+
+<ul>
+<li>Does my alarm signal by phone line, internet, mobile or a mix? Is a phone line used as a back-up route?</li>
+<li>Has this signalling equipment been shown to work on a digital phone line?</li>
+<li>If it uses a SIM card, does it depend on 2G? The UK's mobile networks plan to <a href="https://www.fia.uk.com/news/blogs/government-urges-fire-industry-to-prepare-for-2g-switch-off.html" rel="noopener noreferrer" target="_blank">close 2G between 2029 and 2030</a>.</li>
+<li>If the signal fails, who is told, and how quickly?</li>
+<li>What still works in a power cut, and for how long?</li>
+<li>Can you change only the signalling part, or does the whole alarm need replacing? The National Security Inspectorate (NSI) advises getting <a href="https://www.nsi.org.uk/your-home/uk-transition-from-analogue-to-digital-landlines/" rel="noopener noreferrer" target="_blank">a detailed quote that explains why any change is needed</a>.</li>
+</ul>
+
+<h3>Your phone provider</h3>
+
+<ul>
+<li>Has my line already been changed? If not, what is the date?</li>
+<li>There is an alarm on this line. Can you note that, and hold the change until it has been checked?</li>
+<li>Will my extension sockets still work afterwards?</li>
+<li>What back-up do you offer for a power cut?</li>
+</ul>
+
+<p>Ofcom's advice is to tell your provider about a security alarm <strong>before</strong> the line is changed. If you have no broadband, ask about a landline-only service. GOV.UK says some providers offer one as a stopgap until 2030 or until a digital option is available, whichever is sooner.</p>
+
+<h2>What Happens If You Do Nothing</h2>
+
+<p>An alarm that relies on a phone line can lose its connection without looking any different. It may still set, unset and sound its siren as usual. The part that has failed is the call to you or the monitoring centre, and you may only find out when it is needed.</p>
+
+<p>NSI warned alarm companies about this in <a href="https://members.nsi.org.uk/document/tb-0061-preparations-for-pstn-to-all-ip-communications-network-migration/" rel="noopener noreferrer" target="_blank">a 2021 technical bulletin</a>. Many digital communicators are not checked for a lost connection, so the first sign of a failure could come after a break-in.</p>
+
+<p>There may be an insurance problem too. A <a href="https://nsi.org.uk/wp-content/uploads/2012/06/all-ip-switch-off.pdf" rel="noopener noreferrer" target="_blank">leaflet from the British Security Industry Association</a> says that if you told your insurer the alarm is monitored and it fails because nothing was done, your cover could be invalid. Our guide to <a href="/blog/insurance-approved-burglar-alarms-uk-2026">insurance-approved burglar alarms</a> explains what insurers usually ask for.</p>
+
+<h3>If your line has already changed</h3>
+
+<p>Do not take silence as proof that the alarm is working. Ask your alarm company to help you send a test signal, and get confirmation that the monitoring centre or your named contacts received it. If the panel shows a line or communication fault, report it straight away.</p>
+
+<h2>Why Having Broadband Is Not Enough</h2>
+
+<p>Having broadband does not move your alarm onto it. There are three common gaps:</p>
+
+<ul>
+<li><strong>The alarm may still be wired to the old socket.</strong> With many digital phone services, the phone plugs into the router. NSI's bulletin says extension wiring can be disconnected in the change, and the alarm with it.</li>
+<li><strong>Plugging the alarm into the router may not work.</strong> Digital phone lines are designed for voices. The Fire Industry Association (FIA) says correct transmission of alarm messages over them <a href="https://www.fia.uk.com/static/f8aba780-3fde-4c69-9add264c56ac8583/Guidance-Document-Objective-5-Guidance-on-PSTN-phase-out-All-IP-02-22.pdf" rel="noopener noreferrer" target="_blank">cannot be guaranteed</a>.</li>
+<li><strong>The alarm may not have the right equipment.</strong> To use broadband directly, it needs a signalling unit made for the internet, set up and tested with whoever receives the signal.</li>
+</ul>
+
+<h2>Power Cuts</h2>
+
+<p>The old phone network sent a small amount of power down the line, so a basic corded phone worked in a power cut. Digital lines do not. The router and the phone need mains power or a back-up.</p>
+
+<p>Your alarm and your router are separate here. NSI says all intruder and fire alarm systems have standby power, and that the battery keeps most of them running for <a href="https://www.nsi.org.uk/question/what-happens-if-there-is-a-power-cut/" rel="noopener noreferrer" target="_blank">at least 12 hours, or 8 hours on older systems</a>. So the alarm can still detect and sound its siren. If it signals through a router that has lost power, the message will not get out.</p>
+
+<p>Two things help: a back-up battery for the router, or an alarm that can also signal over the mobile network. If you depend on your landline and have no working mobile or signal, Ofcom says your provider must offer a free back-up that lasts at least one hour. That is there so you can call the emergency services. Do not assume it will keep your alarm connected.</p>
+
+<h2>What Can Replace the Phone Line</h2>
+
+<p>You may not need a new alarm. NSI says some systems will not be affected and others may carry on with minor changes. Where the signalling does need replacing, these are the general options:</p>
+
+<ul>
+<li><strong>Internet signalling (often called IP).</strong> The alarm signals through your router. It depends on the router having power, and a new router or changed settings can interrupt it.</li>
+<li><strong>Mobile signalling.</strong> The alarm uses its own SIM card, so it does not depend on your router. It needs a reliable signal where the unit is fitted. Ask for equipment that does not rely on 2G.</li>
+<li><strong>Dual-path signalling.</strong> The alarm has two routes, usually internet and mobile, so one can carry the signal if the other fails. The two must be independent. The FIA warns that <a href="https://www.fia.uk.com/static/535670e5-e25e-4d01-8841b56bbba425b1/Guidance-on-connection-to-an-ARC.pdf" rel="noopener noreferrer" target="_blank">two routes through the same local network can fail together</a>.</li>
+<li><strong>The phone port on the router.</strong> Some alarms work when plugged in here. BT suggests it for <a href="https://www.bt.com/help/home-phone/digital-voice-fix-a-problem/digital-voice-why-is-my-burglar-alarm-or-health-pendant-showing" rel="noopener noreferrer" target="_blank">alarms that are not monitored or maintained by a company</a>. Test it before you rely on it, and remember that it stops when the router loses power.</li>
+</ul>
+
+<p>Before you choose, check what your insurance policy and any police response agreement require. They may specify a type of signalling.</p>
+
+<h3>If you have BT Redcare</h3>
+
+<p>BT Redcare was a widely used alarm signalling service. BT says it <a href="https://business.forums.bt.com/t5/What-s-new/Our-Redcare-service-has-now-closed/td-p/96047" rel="noopener noreferrer" target="_blank">had closed all Redcare services as of 15 December 2025</a>. The newer Redcare products moved to a company called AddSecure, which <a href="https://www.addsecure.com/alarm-signalling/bt-redcare-closure/" rel="noopener noreferrer" target="_blank">says</a> those units still work but older Redcare Secure, Classic and GSM units do not. If your paperwork mentions Redcare, ask your alarm company which one you have and whether it is still signalling.</p>
+
+<h2>Monitored Fire Alarms in Business Premises</h2>
+
+<p>The switch-off does not stop a fire alarm detecting a fire or sounding in the building. What is at risk is the signal to the monitoring centre, which matters most when the building is empty.</p>
+
+<p>In October 2026 <a href="https://www.datacenterdynamics.com/en/news/openreach-issues-warning-over-januarys-pstn-switch-off/" rel="noopener noreferrer" target="_blank">Openreach said</a> about one million copper phone lines were still in use, 300,000 of them in business premises, and named fire alarm communication panels among the systems affected. It has also warned that <a href="https://www.openreach.com/news/critical-services-at-risk-as-openreach-sounds-final-warning-on-legacy-business-lines" rel="noopener noreferrer" target="_blank">ISDN and multiline services cannot move to EVAc</a>. These are older types of business line, and a fire alarm may be connected to one that nobody has thought about for years.</p>
+
+<p>If you are the Responsible Person for the premises, you have to keep fire safety measures in efficient working order. <a href="https://www.hwfire.org.uk/advice/business-fire-safety/pstn-switch-off-is-your-business-ready/" rel="noopener noreferrer" target="_blank">Hereford and Worcester Fire and Rescue Service</a> advises Responsible Persons to seek assurance from their fire alarm and monitoring providers. In practice:</p>
+
+<ol>
+<li>List every phone line the business pays for and what is connected to it. Include lift emergency phones, door entry and the burglar alarm.</li>
+<li>Ask your fire alarm company to confirm in writing how the system signals and whether any part of it uses a phone line.</li>
+<li>Ask how a lost connection is reported, and how quickly. The FIA notes that with some types of signalling it can take up to 25 hours for a fault to be known.</li>
+<li>After any change to the phone line, broadband or router, test the signal with the monitoring centre and record the result in the fire alarm log book.</li>
+<li>Make sure staff know to call 999 if the alarm sounds, and not to assume the monitoring centre has already done it.</li>
+</ol>
+
+<p>If you find that the alarm is no longer signalling, tell your fire alarm company, whoever is responsible for fire safety and your insurer. Review how a fire would be reported when the building is empty until it is fixed. Our <a href="/blog/fire-alarm-panel-fault-guide-by-make">fire alarm panel fault guide</a> covers what to do if the panel shows a fault.</p>
+
+<h2>FAQs</h2>
+
+<h3>Will my burglar alarm work after the landline switch-off?</h3>
+
+<p>It will if it does not use a phone line to call for help. A bell-only alarm still sounds its siren, and app or SIM-based alerts do not use the old phone network. An alarm that rings you or a monitoring centre over a landline may stop getting through once your line changes. Ask your alarm company how yours signals, then ask for a test after any change.</p>
+
+<h3>Do I need a landline for a house alarm?</h3>
+
+<p>No. A bell-only alarm does not need any connection, and other alarms can send alerts through broadband or a mobile SIM. If your alarm uses a landline now, do not cancel the line until your alarm company has confirmed what will replace it.</p>
+
+<h3>Do house alarms work when the power is out?</h3>
+
+<p>Usually, for a limited time. The National Security Inspectorate says a standby battery keeps most systems running for at least 12 hours, or 8 hours on older ones. Batteries wear out, so have yours checked at each service. The alarm can still sound, but alerts sent through your broadband will stop if the router has no power, unless the alarm has a mobile back-up.</p>
+
+<h3>I have broadband. Does that mean my alarm is ready?</h3>
+
+<p>Not by itself. The alarm may still be wired to an old phone socket, or may use equipment that was only designed for the old network. Ask your alarm company whether it signals over the internet, and to test that the signal arrives.</p>
+
+<h3>Will a monitored fire alarm still work after the PSTN switch-off?</h3>
+
+<p>It will still detect a fire and sound in the building. If it reaches the monitoring centre over a phone line, that signal may not get through. Ask your fire alarm company to confirm in writing how it signals, and test it with the monitoring centre after any change to the line, broadband or router.</p>
+
+<h3>What if I miss the switch-off date?</h3>
+
+<p>Contact your alarm company and phone provider as soon as you can. Openreach says lines that were not moved by 31 January 2027 may go onto a temporary voice service or lose service altogether. Until your alarm has been tested, assume that it may not be able to call for help.</p>
+
+<h2>Ask Us About Your Alarm</h2>
+
+<p>J&amp;L Security installs and maintains <a href="/services/burglar-alarms">burglar alarms</a> and <a href="/services/fire-alarms">fire alarms</a> across Essex and Greater London. We can take over most existing systems, and we offer monitoring through Alarm Receiving Centre partners.</p>
+
+<p>If you have a question about your existing alarm, call <a href="tel:02045385925">0204 538 5925</a> or <a href="tel:02082204770">0208 220 4770</a>, or <a href="/contact">send us a message</a>. It helps to have the make of the panel, the name of the company that maintains it and any monitoring paperwork to hand.</p>
+
+<p><em>This is general guidance, checked against the linked sources on 28 December 2026. Your alarm company and phone provider can confirm what applies to your alarm and your line.</em></p>
+`,
+    faqs: [
+      {
+        question: 'Will my burglar alarm work after the landline switch-off?',
+        answer: 'It will if it does not use a phone line to call for help. A bell-only alarm still sounds its siren, and app or SIM-based alerts do not use the old phone network. An alarm that rings you or a monitoring centre over a landline may stop getting through once your line changes. Ask your alarm company how yours signals, then ask for a test after any change.',
+      },
+      {
+        question: 'Do I need a landline for a house alarm?',
+        answer: 'No. A bell-only alarm does not need any connection, and other alarms can send alerts through broadband or a mobile SIM. If your alarm uses a landline now, do not cancel the line until your alarm company has confirmed what will replace it.',
+      },
+      {
+        question: 'Do house alarms work when the power is out?',
+        answer: 'Usually, for a limited time. The National Security Inspectorate says a standby battery keeps most systems running for at least 12 hours, or 8 hours on older ones. Batteries wear out, so have yours checked at each service. The alarm can still sound, but alerts sent through your broadband will stop if the router has no power, unless the alarm has a mobile back-up.',
+      },
+      {
+        question: 'I have broadband. Does that mean my alarm is ready?',
+        answer: 'Not by itself. The alarm may still be wired to an old phone socket, or may use equipment that was only designed for the old network. Ask your alarm company whether it signals over the internet, and to test that the signal arrives.',
+      },
+      {
+        question: 'Will a monitored fire alarm still work after the PSTN switch-off?',
+        answer: 'It will still detect a fire and sound in the building. If it reaches the monitoring centre over a phone line, that signal may not get through. Ask your fire alarm company to confirm in writing how it signals, and test it with the monitoring centre after any change to the line, broadband or router.',
+      },
+      {
+        question: 'What if I miss the switch-off date?',
+        answer: 'Contact your alarm company and phone provider as soon as you can. Openreach says lines that were not moved by 31 January 2027 may go onto a temporary voice service or lose service altogether. Until your alarm has been tested, assume that it may not be able to call for help.',
+      },
+    ],
+  },
   // PRICING NOTE: Ranges confirmed as indicative. Client to verify before publication if specific figures are used in marketing.
   {
     slug: 'burglar-alarm-cost-uk-2026',
@@ -22,7 +242,7 @@ export const blogPosts: BlogPost[] = [
     datePublished: '2026-05-03',
     dateModified: '2026-05-06',
     keywords: ['burglar alarm cost uk', 'alarm installation cost', 'intruder alarm price uk', 'monitored alarm cost', 'home alarm system cost uk', 'pyronix enforcer cost', 'wireless burglar alarm price essex'],
-    wordCount: 3177,
+    wordCount: 3218,
     content: `
 <p>A professionally installed burglar alarm in the UK typically costs <strong>£450 to £2,500 for a domestic property in 2026</strong>, depending on the system type, the number of detectors, and whether monitoring is included. The figures in this guide are based on our experience installing intruder alarm systems across Essex and Greater London since 2011, including hundreds of installations across Brentwood, Romford, Ilford, Chelmsford, Upminster, and the wider M25 corridor.</p>
 
@@ -52,7 +272,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Limitations:</strong> no professional monitoring, no police response eligibility, you must act on the alert yourself</li>
 </ul>
 
-<p>Modern speech dialler systems use a SIM card rather than a landline. This matters because BT's PSTN switch-off (the move from copper phone lines to digital, currently scheduled to complete by January 2027) makes traditional dialler-over-landline systems unreliable.</p>
+<p>Modern speech dialler systems use a SIM card rather than a landline. This matters because the UK's old analogue phone network (PSTN) is being retired, with 31 January 2027 set as the closing date, and a dialler that relies on a landline may stop getting through. If you already have an alarm, our guide to the <a href="/blog/phone-line-switch-off-burglar-fire-alarms">phone line switch-off and alarms</a> explains how to check it.</p>
 
 <h3>Professionally Monitored (Grade 2 or 3, ARC): £700 to £1,800 installed plus £15 to £35/month</h3>
 
@@ -1254,7 +1474,7 @@ export const blogPosts: BlogPost[] = [
     datePublished: '2026-04-15',
     dateModified: '2026-04-15',
     keywords: ['insurance approved alarm UK', 'insurance approved burglar alarm', 'SSAIB alarm insurance', 'NSI alarm requirements', 'alarm grading insurance'],
-    wordCount: 1475,
+    wordCount: 1521,
     content: `
 <p>If your home or business insurer has told you that you need an "insurance-approved" alarm, you may have been left wondering what that actually means in practice. It is not a single certificate you can buy, and it is not a make or model of alarm. It is a combination of four things: who installed it, what standard it was installed to, what grade of system it is, and whether the installing company belongs to a recognised inspectorate body.</p>
 
@@ -1307,6 +1527,8 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <p>Police response in the UK is governed by the ACPO (now NPCC) Security Systems Policy, which means a monitored alarm needs to be installed by an inspectorate-approved company and must have a Unique Reference Number (URN) from the relevant police force to receive a Level 1 (immediate) response. A bell-only alarm does not get a police response at all.</p>
+
+<p>If your policy asks for a speech dialler or a monitored alarm, check how yours sends its signal. Older systems may use a landline, and the UK's analogue phone network is being retired. Our guide to the <a href="/blog/phone-line-switch-off-burglar-fire-alarms">phone line switch-off and alarms</a> covers what to ask your alarm company.</p>
 
 <h2>The Paperwork Your Insurer Will Ask For</h2>
 
@@ -2524,7 +2746,7 @@ export const blogPosts: BlogPost[] = [
       'fire alarm quote comparison',
       'commercial fire alarm installation price',
     ],
-    wordCount: 1762,
+    wordCount: 1812,
     image: {
       src: '/images/2026-07/commercial-security-cost.webp',
       alt: 'Engineer commissioning a wall-mounted fire alarm control panel in a UK commercial premises, with a checklist and a ceiling-mounted camera alongside, illustrating what determines commercial fire alarm cost',
@@ -2608,7 +2830,7 @@ export const blogPosts: BlogPost[] = [
 <ul>
 <li><strong>Servicing.</strong> Our annual servicing contracts start at £180 + VAT for commercial premises, covering a routine service and an emergency callout within the contract year. The figure for a specific building depends on the device count and how accessible the devices are.</li>
 <li><strong>Battery replacement.</strong> Panel standby batteries and, on some systems, device batteries are consumables on a predictable replacement cycle.</li>
-<li><strong>Remote monitoring,</strong> where the system signals to an alarm receiving centre, which carries a monthly or annual charge.</li>
+<li><strong>Remote monitoring,</strong> where the system signals to an alarm receiving centre, which carries a monthly or annual charge. Ask which route the signal takes, because the <a href="/blog/phone-line-switch-off-burglar-fire-alarms">phone line switch-off</a> affects systems that rely on a landline.</li>
 <li><strong>Remedials</strong> arising from a service visit or a fire risk assessment.</li>
 </ul>
 

@@ -75,6 +75,10 @@ const servicePageData: Record<string, {
         answer: 'In most cases, yes. We assess your current system, replace any failed components, and put it under our maintenance contract — often saving you the cost of a full replacement.',
       },
       {
+        question: 'Does the phone line switch-off affect my burglar alarm?',
+        answer: 'It can, if the alarm uses a landline to ring you or a monitoring centre. A bell-only alarm is not affected, and app or SIM-based alerts do not use the old phone network. Our <a href="/blog/phone-line-switch-off-burglar-fire-alarms" class="text-primary-600 hover:text-primary-700 font-medium">guide to the phone line switch-off and alarms</a> explains how to check which type you have and what to ask.',
+      },
+      {
         question: 'How quickly can you install a burglar alarm?',
         answer: 'For domestic systems we typically install within 3–5 working days of the survey. Same-week installation is usually available for urgent requirements.',
       },
@@ -181,6 +185,10 @@ const servicePageData: Record<string, {
       {
         question: 'Can you take over servicing an existing fire alarm?',
         answer: 'Yes. We inspect your existing system, assess its condition, update any outstanding maintenance, and place it under our service contract.',
+      },
+      {
+        question: 'Does the phone line switch-off affect monitored fire alarms?',
+        answer: 'It can. The alarm will still detect a fire and sound in the building, but if it signals to a monitoring centre over a phone line, that signal may not get through. Our <a href="/blog/phone-line-switch-off-burglar-fire-alarms" class="text-primary-600 hover:text-primary-700 font-medium">guide to the phone line switch-off and alarms</a> covers monitored fire alarms in business premises and what to ask your provider.',
       },
       {
         question: 'Do you provide emergency fire alarm call-outs?',

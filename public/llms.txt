@@ -68,6 +68,7 @@ These are starting prices excluding VAT. Final quotations follow a site survey.
 
 ## Blog
 
+- [Will Your Alarm Still Work After the Phone Line Switch-Off?](https://jandlsecurity.co.uk/blog/phone-line-switch-off-burglar-fire-alarms): How the UK phone line (PSTN) switch-off affects bell-only, speech dialler, app-based, SIM-based and monitored burglar and fire alarms, how to check which type you have, what to ask your alarm company and phone provider, and the general options for replacing a phone line.
 - [Burglar Alarm Cost UK 2026: Installation Prices Explained](https://jandlsecurity.co.uk/blog/burglar-alarm-cost-uk-2026): A practical UK pricing guide for bell-only, speech dialler, and monitored systems with year-1 cost summary table.
 - [CCTV Installation Guide for Essex Homeowners](https://jandlsecurity.co.uk/blog/cctv-installation-guide-essex): Camera types, resolution, storage, remote viewing, and ICO guidance for domestic CCTV in Essex.
 - [HMO Fire Alarm Requirements (BS 5839 Explained)](https://jandlsecurity.co.uk/blog/hmo-fire-alarm-requirements-bs5839): BS 5839-6 grades and categories, pricing transparency, FAQs, and compliance for HMO landlords.

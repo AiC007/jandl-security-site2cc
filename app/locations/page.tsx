@@ -193,20 +193,35 @@ export default function LocationsPage() {
             </div>
           </div>
 
-          {/* Interactive Map Placeholder */}
+          {/* Find your area */}
           <div className="bg-white rounded-lg shadow-sm p-8 text-center">
-            <h3 className="text-2xl font-bold mb-4">Coverage Map</h3>
-            <div className="bg-gray-100 rounded-lg h-64 flex items-center justify-center mb-4">
-              <p className="text-gray-600">
-                Interactive map showing Essex & Greater London coverage area
-                <br />
-                <small>(Map integration available - Google Maps embed or custom solution)</small>
-              </p>
-            </div>
-            <p className="text-gray-700">
-              Our engineers cover a 30-mile radius from our Brentwood base, ensuring comprehensive 
-              coverage across Essex, Greater London, and surrounding areas.
+            <h2 className="text-2xl font-bold text-gray-900 mb-4">Find Your Area</h2>
+            <p className="text-gray-700 mb-6 max-w-2xl mx-auto">
+              We cover Essex and Greater London. Use the lists below to find your area page, or call
+              us with your postcode on{' '}
+              <a href={`tel:${COMPANY_INFO.phone}`} className="text-primary-600 hover:text-primary-700 font-medium whitespace-nowrap">
+                {COMPANY_INFO.phone}
+              </a>{' '}
+              or{' '}
+              <a href={`tel:${COMPANY_INFO.phone2}`} className="text-primary-600 hover:text-primary-700 font-medium whitespace-nowrap">
+                {COMPANY_INFO.phone2}
+              </a>
+              .
             </p>
+            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <a
+                href="#essex"
+                className="bg-primary-600 text-white px-6 py-3 rounded-md font-semibold hover:bg-primary-700 transition-colors"
+              >
+                Essex Areas
+              </a>
+              <a
+                href="#greater-london"
+                className="bg-primary-600 text-white px-6 py-3 rounded-md font-semibold hover:bg-primary-700 transition-colors"
+              >
+                Greater London Areas
+              </a>
+            </div>
           </div>
         </div>
       </section>
@@ -282,7 +297,7 @@ export default function LocationsPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
             {/* Essex */}
-            <div>
+            <div id="essex" className="scroll-mt-24">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Essex Coverage</h2>
               <div className="grid grid-cols-2 gap-3">
                 {essexLocations.map((location) => (
@@ -302,7 +317,7 @@ export default function LocationsPage() {
             </div>
 
             {/* Greater London */}
-            <div>
+            <div id="greater-london" className="scroll-mt-24">
               <h2 className="text-2xl font-bold text-gray-900 mb-6">Greater London Coverage</h2>
               <div className="grid grid-cols-2 gap-3">
                 {greaterLondonLocations.map((location) => (

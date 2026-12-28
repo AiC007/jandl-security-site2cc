@@ -3,7 +3,7 @@
 **Date:** 2026-12-28
 **Session:** Claude Code (Opus 5.6), build session. Brief pasted by the operator.
 **Branch:** `feat/december-switch-off-martyns-law-locations`, cut from `main` at `caaf828` (up to date with `origin/main`).
-**Status: BUILT, AWAITING REVIEW.** Local only. Nothing has been pushed, merged or deployed.
+**Status: APPROVED BY THE REVIEW SESSION**, subject to two edits, both applied (`e354f29`, `a6cfdf6`). Not yet merged.
 **Maturity:** Pilot.
 
 ## Commits, in order
@@ -13,7 +13,9 @@
 | `9c4d651` | 1 | New guide on the phone line switch-off, links to it from five pages, and both llms files. |
 | `357f7dd` | 2 | Martyn's Law guide brought up to date and added to both llms files. |
 | `18d30bc` | 3 | Fake map removed from `/locations`; 30-mile claim removed there and from `/faqs`. |
-| (this commit) | docs | This record and the `memory.md` entry. |
+| `36fdc07` | docs | This record and the `memory.md` entry. |
+| `e354f29` | review | 999 advice corrected in the switch-off guide, with London Fire Brigade's policy. |
+| `a6cfdf6` | review | HMO guide moved to second place in `lib/blog.ts`. |
 
 Items 1 and 2 both edit `lib/blog.ts` and the llms files, in different places. Dropping one may need a small merge in the llms files.
 
@@ -21,7 +23,7 @@ Items 1 and 2 both edit `lib/blog.ts` and the llms files, in different places. D
 
 ## Item 1: the switch-off guide
 
-New first post in `lib/blog.ts`: `/blog/phone-line-switch-off-burglar-fire-alarms`, "Will Your Alarm Still Work After the Phone Line Switch-Off?". 2,535 words (11 minutes), six FAQs that are visible on the page and match the structured data, no image. The PRICING NOTE comment is still directly above the burglar alarm cost guide.
+New first post in `lib/blog.ts`: `/blog/phone-line-switch-off-burglar-fire-alarms`, "Will Your Alarm Still Work After the Phone Line Switch-Off?". 2,568 words (11 minutes), six FAQs that are visible on the page and match the structured data, no image. The PRICING NOTE comment is still directly above the burglar alarm cost guide.
 
 Links added to the guide:
 
@@ -53,13 +55,14 @@ Links added to the guide:
 | Two routes through one local network can fail together; some faults take up to 25 hours to be known | FIA guidance on connection to an ARC, July 2023 (linked in the guide) |
 | 2G closes between 2029 and 2030 | https://www.fia.uk.com/news/blogs/government-urges-fire-industry-to-prepare-for-2g-switch-off.html |
 | Responsible Persons should seek assurance; measures in efficient working order | https://www.hwfire.org.uk/advice/business-fire-safety/pstn-switch-off-is-your-business-ready/ |
+| London Fire Brigade does not attend automatic fire alarms between 7am and 8.30pm unless someone calls to confirm a fire; some building types are exempt | https://www.london-fire.gov.uk/safety/the-workplace/automatic-fire-alarms/afa-policy/ (added at review) |
 | Router phone port for unmonitored alarms | BT help page (linked in the guide) |
 | BT closed all Redcare services as of 15 December 2025 | BT administrator post, 23 January 2026, https://business.forums.bt.com/t5/What-s-new/Our-Redcare-service-has-now-closed/td-p/96047 (read in the browser) |
 | Newer Redcare units still work, Secure, Classic and GSM do not | https://www.addsecure.com/alarm-signalling/bt-redcare-closure/ |
 
 The Openreach address in the brief (`/help/switching-off-isdn-pstn`) returns 404, so the current page above was used.
 
-**Statements that rest on how the equipment works, not on a quoted source:** a bell-only alarm is unaffected; an app-based alarm may need reconnecting after a router change; do not open the panel (mains wiring, tamper); the ways to tell which type you have; the advice to call 999. An engineer at J&L could confirm these.
+**Statements that rest on how the equipment works, not on a quoted source:** a bell-only alarm is unaffected; an app-based alarm may need reconnecting after a router change; do not open the panel (mains wiring, tamper); the ways to tell which type you have. An engineer at J&L could confirm these.
 
 The guide does not say that J&L offers switch-off checks or upgrades, and names no J&L signalling product, price or timescale.
 
@@ -114,18 +117,20 @@ No official date was found on 28 December 2026. The SIA says "expected to come i
 | Sitemap | 115 URLs (114 on `main`), including the new guide. |
 | Structured data | Parses on all ten pages checked. BlogPosting has headline, dates, author and publisher. The new guide's six FAQ answers match the visible text. Google's Rich Results Test was not run, because the page is not public. |
 | Internal links | 101 links across the ten pages. All 200 except `/apple-touch-icon.png`, already missing on the live site. |
-| External links | 26 in the two guides: 25 return 200. The BT forum page refuses scripts (403) and was opened in the browser. |
-| Word counts | 2,535 and 2,637, equal to the words counted in the browser. |
+| External links | 27 in the two guides: 26 return 200. The BT forum page refuses scripts (403) and was opened in the browser. |
+| Word counts | 2,568 and 2,637, the real counts of the rendered text. |
 | Em and en dashes, emojis in added lines | 0. |
 | Phone numbers | Both on every built page. |
 | Compared with `main` | One new page. Changed: the two guides, the three linked guides, two service pages, `/locations`, `/faqs`, `/blog`, the sitemap, and the "More Articles" block on the other blog posts. |
 
 ---
 
-## Decisions for review
+## Decisions
 
-1. **"More Articles" changes on every other blog post.** It shows the first three other posts in the array, so putting the new guide first pushes the HMO guide, the most visited page, out of that block.
-2. **Penalty figures are included** in the Martyn's Law guide. They are sourced, and can be cut if the review session finds them too strong for an installer's site.
+The review session approved the branch with two edits. It raised nothing on points 2 to 4.
+
+1. **Post order.** "More Articles" shows the first three other posts in the array, so putting the new guide first pushed the HMO guide, the most visited page, out of that block. **Decided at review:** the HMO guide now sits second, directly after the new guide. It was moved unchanged, and all 20 other posts link to it from "More Articles". The burglar alarm cost guide moves to third and the CCTV guide drops out of the block on most posts.
+2. **Penalty figures are included** in the Martyn's Law guide. They are sourced.
 3. **BT Redcare is named**, on the strength of BT's own statement.
 4. **`dateModified` is unchanged** on the three guides that only gained a link.
 

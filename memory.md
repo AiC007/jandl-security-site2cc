@@ -1,6 +1,6 @@
 # J&L Security: Project Memory
 
-**Last updated:** 2026-11-30
+**Last updated:** 2026-12-28
 **Maintained by:** The AI Consultancy (London) Ltd
 **Purpose:** Living reference for all AI sessions working on this project. Update after every substantive session.
 
@@ -280,9 +280,21 @@ Priority sequence:
 | /docs/2026-10-31-october-performance-report-client-email.html | Branded HTML body of the same email |
 | /docs/2026-11-30-november-performance-report-client-email.md | November 2026 performance report: canonical copy, evidence, review fixes, draft ID |
 | /docs/2026-11-30-november-performance-report-client-email.html | Branded HTML body of the same email |
+| /docs/2026-12-28-december-content-implementation.md | December content record: switch-off guide, Martyn's Law update, locations page; source for each claim, checks, decisions for review, client questions |
 ---
 
 ## 11. Last Session Summary
+
+### 2026-12-28: December content. BUILT, AWAITING REVIEW (local branch, not pushed).
+
+Branch `feat/december-switch-off-martyns-law-locations`, one commit per item. Full record: `docs/2026-12-28-december-content-implementation.md`.
+1. **New guide** `/blog/phone-line-switch-off-burglar-fire-alarms` (PSTN closes 31 January 2027), first in the blog, linked from three guides and the burglar and fire alarm service pages.
+2. **Martyn's Law guide updated:** expected spring 2027, no confirmed date; section 27 (Home Office) and section 12 (SIA) guidance kept apart; free official tools added. **Recheck when the SIA confirms the date.**
+3. **`/locations`:** fake map replaced by "Find Your Area"; 30-mile claim removed there and from `/faqs`. This closes item 7 of the 28 September list once shipped.
+
+**Still open:** the About page also says "30 Mile Coverage". Client questions: signalling equipment fitted, whether switch-off checks or upgrades are offered, monitored customers still on phone lines, source of the 30-mile figure.
+
+**Next:** review session checks the branch. Only after the operator confirms approval: push, PR, preview check, squash-merge, live check, then mark this entry shipped.
 
 ### 2026-11-30: November plan built and merged (PR #29, `3b65b1d`); November report SENT 2026-11-30 (message `1a22be5fda432b72`, thread `1a22bc9c8ed16083`).
 

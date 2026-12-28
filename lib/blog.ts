@@ -233,6 +233,316 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: 'hmo-fire-alarm-requirements-bs5839',
+    title: 'Fire Alarm Requirements for HMO Landlords: BS 5839 Explained',
+    metaTitle: 'HMO Fire Alarm Requirements: BS 5839 Guide (2026)',
+    description: 'HMO fire alarm requirements by storey: Grade D1 LD2 for most one and two storey HMOs, Grade A for larger ones. BS 5839-6 grades, costs and licensing.',
+    datePublished: '2026-04-07',
+    dateModified: '2026-11-30',
+    keywords: ['HMO fire alarm requirements', 'BS 5839-6', 'BS 5839-1', 'fire alarm HMO landlord', 'fire alarm servicing requirements', 'HMO fire alarm cost', 'Grade D1 HMO', 'Grade A HMO fire alarm'],
+    wordCount: 3918,
+    content: `
+<p>A House in Multiple Occupation (HMO) is a property rented to three or more tenants forming two or more separate households who share facilities such as a kitchen or bathroom. Under UK law, HMO landlords must install and maintain a fire alarm system that meets the relevant British Standard. For HMOs that is BS 5839-6, the standard for domestic premises: smaller HMOs normally have mains-powered Grade D1 alarms, and larger HMOs need a panel-controlled Grade A system in their communal areas, designed to BS 5839-1. The specific system category and grade required depends on the property layout, the number of storeys, the number of occupants, and the conditions set by your local authority's licensing team.</p>
+
+<p>This guide explains what BS 5839-6 recommends for HMOs, what the different system categories and grades mean, and what landlords must do to stay compliant.</p>
+
+<h2>HMO Fire Alarm Requirements at a Glance</h2>
+
+<ul>
+<li><strong>One- or two-storey HMO, no floor larger than 200 square metres:</strong> BS 5839-6 recommends a Grade D1 system, Category LD2, in existing premises, and Category LD1 where the HMO is new or materially altered. Grade D1 means mains-powered, interlinked smoke and heat alarms with sealed backup batteries.</li>
+<li><strong>Three or more storeys:</strong> typically a panel-controlled Grade A system, the same type of fire alarm used in commercial buildings, especially where the council's licence schedule specifies it.</li>
+<li><strong>Any HMO:</strong> the local authority's licence conditions and the fire risk assessment decide the final specification, so check them before choosing a system. The sections below explain each grade and category in detail.</li>
+</ul>
+
+<h2>Why Fire Alarms in HMOs Are Different</h2>
+
+<p>A standard domestic smoke alarm (the type you buy from a hardware shop and screw to the ceiling) is designed for a single household where everyone knows each other and can alert one another. In an HMO, the situation is fundamentally different: tenants may sleep with their doors closed, may not know each other, and may not hear an alarm sounding in another part of the building.</p>
+
+<p>This is why BS 5839-6, the domestic standard that covers HMOs, recommends a higher level of protection for an HMO than for an owner-occupied home, and why larger HMOs may need a panel-controlled Grade A system. The system must detect a fire wherever it starts, sound an alarm loud enough to wake everyone in the building, and be professionally installed and maintained.</p>
+
+<h2>BS 5839-6: System Categories</h2>
+
+<p>BS 5839-6, the standard for domestic premises including HMOs, defines several categories of fire detection system. The category determines where detectors are placed and what they are designed to protect. For HMOs, the three relevant categories are LD1, LD2, and LD3.</p>
+
+<h3>Category LD3: Escape Route Protection</h3>
+
+<p>LD3 is the minimum level of protection. Detectors are installed only on escape routes: hallways, landings, and stairwells. The purpose is to detect a fire that could block the escape route and give occupants enough warning to evacuate.</p>
+
+<ul>
+<li><strong>Where detectors go:</strong> entrance hallways, landings, stairwells</li>
+<li><strong>When it is acceptable:</strong> the current (2019) edition of BS 5839-6 accepts LD3 as a minimum only in existing owner-occupied homes of up to two storeys. For one- and two-storey HMOs with no floor larger than 200 square metres it recommends LD2 in existing premises and LD1 where the HMO is new or materially altered. Some local authorities accept LD3 for smaller, lower-risk HMOs (typically two-storey properties with fewer than five tenants), though this is becoming less common</li>
+<li><strong>Limitations:</strong> does not detect fires that start in rooms, only on escape routes</li>
+</ul>
+
+<h3>Category LD2: Escape Route Plus High-Risk Rooms</h3>
+
+<p>LD2 covers the escape routes, as LD3 does, plus the rooms and areas that present a high fire risk to occupants. BS 5839-6 names any kitchen and the principal habitable room, usually the living room. The kitchen takes a heat detector rather than a smoke detector, to avoid false alarms from cooking, and the principal habitable room takes a smoke detector. Any other room that the fire risk assessment identifies as high risk is added to the list.</p>
+
+<ul>
+<li><strong>Where detectors go:</strong> escape routes plus any kitchen, the principal habitable room, and any other room identified as high risk</li>
+<li><strong>When it is required:</strong> this is the most commonly specified category for HMOs, and BS 5839-6 recommends Grade D1, Category LD2 for existing one- and two-storey HMOs with no floor larger than 200 square metres. Most local authority licensing conditions require LD2 as a minimum.</li>
+</ul>
+
+<h3>Category LD1: Full Coverage</h3>
+
+<p>LD1 provides the highest level of protection. Detectors are installed in every room except bathrooms, shower rooms, and WCs. This means coverage of all bedrooms, kitchens, living rooms, storage areas, and escape routes.</p>
+
+<ul>
+<li><strong>Where detectors go:</strong> every habitable room, every escape route, and every storage area</li>
+<li><strong>When it is required:</strong> larger HMOs (typically three or more storeys, or those with five or more tenants), properties where the fire risk assessment identifies higher risk, and any HMO where the local authority specifically requires it</li>
+</ul>
+
+<p>When in doubt, LD1 is the safest option. The additional cost of full coverage compared to LD2 is relatively modest, and it provides substantially better protection for your tenants.</p>
+
+<h2>BS 5839-6: System Grades</h2>
+
+<p>As well as the category (where detectors go), BS 5839-6 specifies the grade (what type of equipment is used and how it is powered). Since the 2019 edition the grades are A, C, D1, D2, F1 and F2; Grades B and E were removed. The main grades relevant to HMOs are:</p>
+
+<h3>Grade A</h3>
+
+<p>A Grade A system uses a fire alarm panel, dedicated wiring, and separate detectors and sounders, with the equipment conforming to BS EN 54. This is a full conventional or addressable fire alarm system, the same type used in commercial buildings. The panel provides zone information, fault monitoring, and a fire log.</p>
+
+<ul>
+<li><strong>Required for:</strong> larger HMOs (typically three or more storeys), mandatory licensing HMOs with five or more tenants, and any property where the local authority specifies it</li>
+<li><strong>Cost:</strong> typically £1,500 to £4,000 depending on property size</li>
+<li><strong>Advantages:</strong> full fault monitoring, zone identification, meets all licensing conditions, can be connected to an ARC for remote monitoring</li>
+</ul>
+
+<h3>Grade D</h3>
+
+<p>A Grade D system uses mains-powered smoke and heat alarms, each with its own backup battery in case of power failure. There are two versions: in Grade D1 the backup battery is sealed and tamper-proof, and in Grade D2 it is user-replaceable. There is no fire alarm panel. Where more than one alarm is fitted they are interlinked, by wiring or by radio, so that when one triggers, they all sound.</p>
+
+<ul>
+<li><strong>Required for:</strong> smaller HMOs (typically two-storey, fewer than five tenants) where the local authority accepts this grade</li>
+<li><strong>Cost:</strong> typically £400 to £1,200 depending on the number of detectors</li>
+<li><strong>Limitations:</strong> no central panel, no fault monitoring, no zone information, may not meet the licensing conditions for larger HMOs</li>
+</ul>
+
+<p>Many landlords install Grade D systems to save money, only to find that their local authority requires a Grade A system for licensing. Always check your licensing conditions before choosing a system grade. If you are letting in Essex or East London, our local teams in <a href="/fire-alarm-installation/brentwood">Brentwood</a> and the wider <a href="/locations/romford">Romford</a> area regularly survey HMOs and confirm the correct grade against the relevant council's licence schedule before installation. We cover HMOs across Essex and East London, including <a href="/locations/ilford">Ilford</a>, <a href="/locations/redbridge">Redbridge</a>, <a href="/locations/dagenham">Dagenham</a>, <a href="/locations/harlow">Harlow</a> and <a href="/locations/epping">Epping</a>.</p>
+
+<h2>BS 5839-6 Grades and Categories: Comparison Table</h2>
+
+<p>BS 5839-6 is the British Standard for fire detection and fire alarm systems in domestic premises, including most HMOs. It defines a system using two attributes: a <strong>grade</strong> (the type of equipment: A, C, D1, D2, F1 or F2, since the 2019 edition removed Grades B and E) and a <strong>category</strong> (the scope of coverage, LD1 to LD3 for life safety, or PD for property protection). The table below summarises the grades and categories most commonly specified for HMOs.</p>
+
+<table>
+<thead>
+<tr>
+<th>Grade or Category</th>
+<th>System type</th>
+<th>Where required</th>
+<th>Typical install cost range<sup>1</sup></th>
+<th>Monitoring required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Grade A</strong></td>
+<td>Full BS 5839-1 style fire alarm panel with dedicated wiring, commercial-grade detectors, sounders, manual call points, and standby power supply</td>
+<td>Larger HMOs (typically 3+ storeys, 5+ occupants), licensed HMOs where the council schedule specifies Grade A, or any property identified as higher-risk by the fire risk assessment</td>
+<td>From ~£800 (small system) to £2,500+ installed for a typical HMO; up to £4,000+ for larger properties</td>
+<td>Optional, can connect to an Alarm Receiving Centre (ARC) for remote monitoring</td>
+</tr>
+<tr>
+<td><strong>Grade D1</strong></td>
+<td>Mains-powered interlinked detectors, each with a tamper-proof, sealed-in standby battery (typically a 10-year sealed lithium cell)</td>
+<td>Most modern HMOs that the council accepts for Grade D rather than Grade A; BS 5839-6 recommends Grade D1 for most rented homes and for one- and two-storey HMOs</td>
+<td>From ~£150 supply-only for detectors; typical installed cost £350 to £900 for a 5-bedroom HMO depending on detector count and cable runs</td>
+<td>No (standalone)</td>
+</tr>
+<tr>
+<td><strong>Grade D2</strong></td>
+<td>Mains-powered interlinked detectors with a user-replaceable standby battery</td>
+<td>Permitted in some HMOs where the council schedule does not insist on D1; less common in new installations because the replaceable battery introduces a maintenance liability</td>
+<td>Similar to Grade D1, slightly lower equipment cost; typically £300 to £800 installed</td>
+<td>No (standalone)</td>
+</tr>
+<tr>
+<td><strong>Category LD1</strong></td>
+<td>Detection in <em>all</em> rooms and circulation areas (excluding bathrooms, shower rooms, and WCs). Combine with a grade (typically D1 or A).</td>
+<td>Highest-risk HMOs and any property where the fire risk assessment identifies LD1 as appropriate. Often required for larger or shared-cooking HMOs.</td>
+<td>Reflected in detector count: a 5-bed HMO under LD1 needs 7 to 10 detectors, adding £30 to £60 per detector to the base install</td>
+<td>Determined by grade</td>
+</tr>
+<tr>
+<td><strong>Category LD2</strong></td>
+<td>Detection on escape routes plus rooms presenting a high fire risk: any kitchen and the principal habitable room, plus any other room the risk assessment identifies. Combine with a grade.</td>
+<td>The most commonly specified category for licensable HMOs across England</td>
+<td>Mid-range: typically 5 to 8 detectors for a 5-bed HMO</td>
+<td>Determined by grade</td>
+</tr>
+<tr>
+<td><strong>Category LD3</strong></td>
+<td>Detection on escape routes only (hallways, landings, stairwells). Combine with a grade.</td>
+<td>Smaller, lower-risk HMOs where the council schedule accepts it. Becoming less common: the current edition of BS 5839-6 accepts LD3 as a minimum only in existing owner-occupied homes of up to two storeys.</td>
+<td>Lowest detector count, smallest install cost</td>
+<td>Determined by grade</td>
+</tr>
+</tbody>
+</table>
+
+<p><sup>1</sup> Cost ranges are indicative, based on typical Essex and Greater London installations carried out by J&L Security from 2024 to 2026, supply and installed inclusive of VAT. They assume a standard property layout, accessible cable routes, and no significant making-good or remedial electrical work. Final costs depend on detector count, number of floors, cable runs, and the condition of any existing wiring. <a href="/contact">Book a site survey</a> for a fixed-price quotation against your specific property.</p>
+
+<h2>What Does an HMO Fire Alarm System Cost?</h2>
+
+<p>Pricing for HMO fire alarm systems is one of the most common questions landlords ask. The honest answer is that it depends on the grade, the category, the property layout, and the number of detectors required. The figures below are indicative ranges drawn from typical installations across Essex and Greater London. Use them for budgeting only; your actual quote will be based on a site survey.</p>
+
+<h3>Typical 5-Bedroom HMO (Grade D1, Category LD2 or LD3)</h3>
+
+<p>For a standard 5-bedroom HMO that the council accepts under Grade D1 with a Category LD2 or LD3 layout (interlinked mains-powered detectors with sealed lithium batteries on escape routes and in higher-risk rooms), you should budget approximately <strong>£350 to £600 installed</strong>. This typically includes:</p>
+
+<ul>
+<li>5 to 8 interlinked detectors (smoke, heat, and CO as appropriate)</li>
+<li>First-fix and second-fix wiring</li>
+<li>Commissioning, testing, and a handover certificate suitable for the council licence file</li>
+<li>VAT</li>
+</ul>
+
+<h3>Larger HMO Requiring Grade A (3+ storeys, 5+ occupants, or licence-specified)</h3>
+
+<p>For a larger HMO where the council schedule or fire risk assessment requires a Grade A panel-controlled system, expect a typical installed cost of <strong>£1,200 to £2,500 installed</strong> for most properties, rising above £4,000 for larger or more complex sites. This includes:</p>
+
+<ul>
+<li>A conventional or addressable fire alarm control panel with standby battery</li>
+<li>Optical smoke detectors, heat detectors, and manual call points</li>
+<li>Sounders or sounder-beacons sized to the property</li>
+<li>Dedicated fire-alarm cable (FP200 or equivalent)</li>
+<li>Commissioning, testing, log book, and a BAFE-compliant handover certificate</li>
+</ul>
+
+<h3>Annual Servicing</h3>
+
+<p>Panel-controlled Grade A systems in HMOs are serviced twice a year, following BS 5839-1. For Grade D systems, an annual inspection by a competent person is good practice, and HMO licences often require it. <strong>Annual servicing typically starts from around £120 per year</strong> for a small Grade D HMO, rising to £180 to £300 per year for a Grade A system, depending on detector count and travel.</p>
+
+<p><em>Pricing note: these are indicative ranges based on representative Essex and Greater London installations. Exact costs depend on property layout, number of floors, number of detectors, cable accessibility, and any remedial electrical work. J&L Security provides <a href="/contact">site surveys</a> with fixed-price quotations before any work is committed.</em></p>
+
+<h2>Servicing Requirements</h2>
+
+<p>BS 5839-1 requires that panel-controlled fire alarm systems are serviced at regular intervals. For an HMO with a panel-controlled Grade A system, the key requirements are:</p>
+
+<h3>6-Monthly Professional Servicing</h3>
+
+<p>A qualified fire alarm engineer must service the system at least every six months. The 2025 update to BS 5839-1 introduced a degree of flexibility, allowing a window of 5 to 7 months between visits, but the principle remains: two professional services per year.</p>
+
+<p>During a service visit, the engineer will test every detector and sounder, check battery condition and replace if necessary, inspect all wiring and connections, test the fire alarm panel (Grade A systems), clean detectors, and record all findings in the fire alarm log book.</p>
+
+<h3>Weekly Testing</h3>
+
+<p>The responsible person (usually the landlord or their managing agent) must conduct a weekly test of the fire alarm system. This involves activating a manual call point (or test button on a detector) and confirming that the alarm sounds throughout the building. The test should be recorded in the log book with the date, time, and result. Grade D mains-powered alarms should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms.</p>
+
+<h3>Record Keeping</h3>
+
+<p>A fire alarm log book must be maintained for every HMO. It should record all service visits and their findings, weekly test results, any faults and the actions taken to resolve them, and any false alarms and their cause. If the panel is currently showing a fault, our guide to <a href="/blog/fire-alarm-panel-fault-guide-by-make">fire alarm panel faults by make</a> covers what to record and when it needs an engineer that day. Local authority inspectors will ask to see this log book during licensing inspections.</p>
+
+<h2>The Regulatory Reform (Fire Safety) Order 2005</h2>
+
+<p>The Regulatory Reform (Fire Safety) Order 2005 (commonly called the Fire Safety Order or FSO) applies to the common parts of HMOs: hallways, landings, stairwells, and shared kitchens and living areas. Under the FSO, the responsible person (the landlord) must carry out a fire risk assessment of the common parts, implement the findings of the risk assessment (which typically includes the fire alarm system), keep the risk assessment under review and update it if circumstances change, and maintain all fire safety measures in good working order.</p>
+
+<p>The grade and category of fire alarm system are set by the <a href="/services/fire-risk-assessments">fire risk assessment</a> and, for a licensable HMO, the council's licensing schedule.</p>
+
+<h2>Local Authority Licensing Conditions</h2>
+
+<p>If your HMO requires a licence (mandatory for properties with five or more tenants forming two or more households in England), the licence conditions will specify the fire alarm requirements. These vary by local authority, but common conditions include:</p>
+
+<ul>
+<li>A fire alarm system designed to BS 5839-1, to a category and grade specified in the fire risk assessment</li>
+<li>Installation by a competent person (many local authorities require an SSAIB or BAFE registered installer)</li>
+<li>6-monthly servicing by a competent fire alarm engineer, with service certificates retained</li>
+<li>A fire alarm log book maintained on the premises</li>
+<li>Emergency lighting on escape routes</li>
+</ul>
+
+<p>Failure to comply with licence conditions is a criminal offence and can result in prosecution, unlimited fines, or a banning order preventing you from letting property.</p>
+
+<h2>Common Mistakes Landlords Make</h2>
+
+<p>Based on our experience installing and servicing fire alarm systems in HMOs across Essex and London, the most common mistakes are:</p>
+
+<ul>
+<li><strong>Installing the wrong grade:</strong> fitting Grade D interlinked detectors when the licensing conditions require Grade A. This often means the entire system needs replacing.</li>
+<li><strong>Missing servicing deadlines:</strong> letting the 6-monthly service lapse. Local authorities can and do check service records during inspections.</li>
+<li><strong>No log book:</strong> failing to maintain weekly test records and service documentation.</li>
+<li><strong>Using domestic detectors:</strong> fitting consumer-grade battery-only detectors that do not meet BS 5839-1.</li>
+<li><strong>Forgetting emergency lighting:</strong> fire alarm compliance and emergency lighting are usually both required as part of the licensing conditions.</li>
+</ul>
+
+<h2>HMO Fire Alarm FAQs</h2>
+
+<h3>What fire alarm grade do I need for an HMO?</h3>
+
+<p>The grade required depends on the size of the HMO, the number of storeys, and your local authority's licence schedule. For most modern HMOs of 2 storeys with up to 5 occupants, councils accept a <strong>Grade D1</strong> system: mains-powered interlinked detectors with sealed 10-year lithium batteries, installed to Category LD2 or LD3 coverage. For HMOs of 3 or more storeys, or with 5 or more occupants under mandatory licensing, councils typically require a <strong>Grade A</strong> system: a panel-controlled fire alarm with dedicated wiring and commercial-grade detectors. Always check the licence schedule for your specific property before installation, because the wrong grade is one of the most expensive mistakes a landlord can make.</p>
+
+<h3>Is Grade D1 sufficient for an HMO?</h3>
+
+<p>Grade D1 is sufficient for many smaller HMOs. The key tests are: (1) does your council's HMO licence schedule accept a Grade D system, and (2) does the fire risk assessment for the property identify Grade D as appropriate? In Essex and Greater London, councils such as Brentwood, Havering, and Redbridge typically accept Grade D1 for 2-storey HMOs with up to 4 or 5 occupants. They do not generally accept Grade D for HMOs of 3 or more storeys, or for properties identified as higher-risk. If your fire risk assessor has specified a Grade D system in writing, and your council schedule accepts it, Grade D1 is sufficient. If either is in doubt, a Grade A system is the safe choice.</p>
+
+<h3>How often should HMO fire alarms be tested?</h3>
+
+<p>It depends on the type of system. <strong>Panel-controlled Grade A systems</strong> follow BS 5839-1: each week the responsible person (the landlord or managing agent) activates a manual call point and confirms the system sounds throughout the building, recording the result in the log book, and a competent fire alarm engineer services the system every 6 months, testing every detector, sounder, and call point, checking battery condition, and inspecting cabling. The 2025 update to BS 5839-1 introduced a 5-to-7-month flexibility window for scheduling. <strong>Grade D mains-powered alarms</strong> should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms. An annual inspection by a competent person is good practice, and HMO licences often require it.</p>
+
+<p>If one of the alarms in an HMO starts chirping between visits, our <a href="/blog/smoke-alarm-beeping-guide-by-make">smoke alarm beeping guide</a> explains what the common patterns mean and when it needs an engineer rather than a tenant pressing buttons.</p>
+
+<h3>Do I need a mains-wired alarm in an HMO?</h3>
+
+<p>Yes, in almost all cases. BS 5839-6 Grade D systems are by definition mains-powered with battery backup. Battery-only domestic smoke alarms (BS 5839-6 Grades F1 and F2) are not normally acceptable for licensable HMOs because they have no mains supply and fall below the Grade D1 that BS 5839-6 recommends for HMOs. If your council schedule accepts Grade D, this means Grade D1 (sealed lithium battery) or Grade D2 (replaceable battery), both of which are mains-wired. Battery-only Grade F1 or F2 detectors are only ever acceptable in the smallest, lowest-risk HMOs and even then only where the council schedule explicitly permits them; in practice most councils require mains-wired interlinked detectors as a minimum.</p>
+
+<h3>What is the difference between Grade A and Grade D fire alarms?</h3>
+
+<p>The principal differences are the architecture, the components, and the level of monitoring. A <strong>Grade A</strong> system uses a dedicated fire alarm control panel, fire-rated cabling (FP200 or equivalent), commercial-grade optical smoke and heat detectors, manual call points at each exit, and sounders or sounder-beacons. The panel monitors the system continuously for faults, logs alarm events, and can be connected to an Alarm Receiving Centre. A <strong>Grade D</strong> system has no central panel: each detector is mains-powered with a battery backup, and the detectors are interlinked so that when one triggers, all sound. Grade A provides more comprehensive coverage, fault monitoring, and zone identification; Grade D is significantly cheaper to install and is appropriate for smaller HMOs that the council accepts.</p>
+
+<h3>What is BS 5839-6 and does it apply to my HMO?</h3>
+
+<p>BS 5839-6 is the British Standard <em>Fire detection and fire alarm systems for buildings: Part 6: Code of practice for the design, installation, commissioning and maintenance of fire detection and fire alarm systems in domestic premises</em>. It is the standard that applies to most HMOs. BS 5839-6 defines the grades (A, C, D1, D2, F1 and F2 since the 2019 edition removed Grades B and E) and the categories (LD1 to LD3 for life safety, PD1 and PD2 for property protection). For larger HMOs, BS 5839-6 recommends a panel-controlled Grade A system in the communal areas, with detectors sited to BS 5839-1 (the standard for non-domestic premises), and separate Grade D1 alarms in each letting. Premises outside its scope, such as hostels and boarding houses, fall under BS 5839-1 instead. In practice, a fire risk assessment will identify the system your specific HMO needs, and most HMOs in England have a council-specified BS 5839-6 grade and category.</p>
+
+<h2>What We Provide for HMO Landlords</h2>
+
+<p>At J&L Security, we are BAFE certified and FIA members, and we have been installing BS 5839-6 and BS 5839-1 compliant fire alarm systems for HMO landlords across Essex and Greater London since 2011. Our service includes:</p>
+
+<ul>
+<li>Initial survey and fire alarm system design to BS 5839-6 or BS 5839-1, as the property requires</li>
+<li>Installation of Grade A and Grade D systems to the category specified in your fire risk assessment</li>
+<li>Full commissioning, testing, and handover documentation</li>
+<li>6-monthly servicing contracts with reminder notifications</li>
+<li>Emergency lighting installation and testing</li>
+<li>Fire alarm log books provided at handover</li>
+<li>Certificates suitable for submission to your local authority licensing team</li>
+</ul>
+
+<p>If you are unsure what system your HMO needs, <a href="/contact">contact us for a survey</a> or call <a href="tel:02045385925">0204 538 5925</a>. We can advise on the requirements for your specific property and local authority area.</p>
+
+<p>This article covers HMO licensing specifically. For the standards themselves, including the full set of categories, grades and servicing obligations, see our companion guide to <a href="/blog/bs5839-1-and-bs5839-6-explained-2026">BS 5839-1 and BS 5839-6</a>. That guide is the right starting point if you need to understand <a href="/blog/bs5839-1-and-bs5839-6-explained-2026">BS 5839-1</a> for non-domestic premises rather than the domestic and HMO requirements set out here.</p>
+
+<p>Where an HMO is large enough or commercial enough to fall under BS 5839-1 rather than BS 5839-6, the pricing works differently, because the category set by the fire risk assessment drives the device count. Our guide to <a href="/blog/commercial-fire-alarm-cost-uk-2026">what determines the cost of a commercial fire alarm system</a> explains how those quotes are built up and what to check before comparing them.</p>
+
+<p>Read more about our <a href="/services/fire-alarms">fire alarm installation and servicing</a>, or see how we work with HMO landlords in <a href="/fire-alarm-installation/brentwood">Brentwood</a>, <a href="/locations/romford">Romford</a>, and across <a href="/services">our full service area</a>.</p>
+`,
+    faqs: [
+      {
+        question: 'What fire alarm grade do I need for an HMO?',
+        answer: 'The grade required depends on the size of the HMO, the number of storeys, and your local authority\'s licence schedule. For most modern HMOs of 2 storeys with up to 5 occupants, councils accept a Grade D1 system: mains-powered interlinked detectors with sealed 10-year lithium batteries, installed to Category LD2 or LD3 coverage. For HMOs of 3 or more storeys, or with 5 or more occupants under mandatory licensing, councils typically require a Grade A system: a panel-controlled fire alarm with dedicated wiring and commercial-grade detectors. Always check the licence schedule for your specific property before installation, because the wrong grade is one of the most expensive mistakes a landlord can make.'
+      },
+      {
+        question: 'Is Grade D1 sufficient for an HMO?',
+        answer: 'Grade D1 is sufficient for many smaller HMOs. The key tests are: (1) does your council\'s HMO licence schedule accept a Grade D system, and (2) does the fire risk assessment for the property identify Grade D as appropriate? In Essex and Greater London, councils such as Brentwood, Havering, and Redbridge typically accept Grade D1 for 2-storey HMOs with up to 4 or 5 occupants. They do not generally accept Grade D for HMOs of 3 or more storeys, or for properties identified as higher-risk. If your fire risk assessor has specified a Grade D system in writing, and your council schedule accepts it, Grade D1 is sufficient. If either is in doubt, a Grade A system is the safe choice.'
+      },
+      {
+        question: 'How often should HMO fire alarms be tested?',
+        answer: 'It depends on the type of system. Panel-controlled Grade A systems follow BS 5839-1: each week the responsible person (the landlord or managing agent) activates a manual call point and confirms the system sounds throughout the building, recording the result in the log book, and a competent fire alarm engineer services the system every 6 months, testing every detector, sounder, and call point, checking battery condition, and inspecting cabling. The 2025 update to BS 5839-1 introduced a 5-to-7-month flexibility window for scheduling. Grade D mains-powered alarms should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms. An annual inspection by a competent person is good practice, and HMO licences often require it.'
+      },
+      {
+        question: 'Do I need a mains-wired alarm in an HMO?',
+        answer: 'Yes, in almost all cases. BS 5839-6 Grade D systems are by definition mains-powered with battery backup. Battery-only domestic smoke alarms (BS 5839-6 Grades F1 and F2) are not normally acceptable for licensable HMOs because they have no mains supply and fall below the Grade D1 that BS 5839-6 recommends for HMOs. If your council schedule accepts Grade D, this means Grade D1 (sealed lithium battery) or Grade D2 (replaceable battery), both of which are mains-wired. Battery-only Grade F1 or F2 detectors are only ever acceptable in the smallest, lowest-risk HMOs and even then only where the council schedule explicitly permits them; in practice most councils require mains-wired interlinked detectors as a minimum.'
+      },
+      {
+        question: 'What is the difference between Grade A and Grade D fire alarms?',
+        answer: 'The principal differences are the architecture, the components, and the level of monitoring. A Grade A system uses a dedicated fire alarm control panel, fire-rated cabling (FP200 or equivalent), commercial-grade optical smoke and heat detectors, manual call points at each exit, and sounders or sounder-beacons. The panel monitors the system continuously for faults, logs alarm events, and can be connected to an Alarm Receiving Centre. A Grade D system has no central panel: each detector is mains-powered with a battery backup, and the detectors are interlinked so that when one triggers, all sound. Grade A provides more comprehensive coverage, fault monitoring, and zone identification; Grade D is significantly cheaper to install and is appropriate for smaller HMOs that the council accepts.'
+      },
+      {
+        question: 'What is BS 5839-6 and does it apply to my HMO?',
+        answer: 'BS 5839-6 is the British Standard "Fire detection and fire alarm systems for buildings: Part 6: Code of practice for the design, installation, commissioning and maintenance of fire detection and fire alarm systems in domestic premises". It is the standard that applies to most HMOs. BS 5839-6 defines the grades (A, C, D1, D2, F1 and F2 since the 2019 edition removed Grades B and E) and the categories (LD1 to LD3 for life safety, PD1 and PD2 for property protection). For larger HMOs, BS 5839-6 recommends a panel-controlled Grade A system in the communal areas, with detectors sited to BS 5839-1 (the standard for non-domestic premises), and separate Grade D1 alarms in each letting. Premises outside its scope, such as hostels and boarding houses, fall under BS 5839-1 instead. In practice, a fire risk assessment will identify the system your specific HMO needs, and most HMOs in England have a council-specified BS 5839-6 grade and category.'
+      }
+    ]
+  },
   // PRICING NOTE: Ranges confirmed as indicative. Client to verify before publication if specific figures are used in marketing.
   {
     slug: 'burglar-alarm-cost-uk-2026',
@@ -731,316 +1041,6 @@ export const blogPosts: BlogPost[] = [
 
 <p>Read more about our <a href="/services/cctv-systems">CCTV installation services</a> or explore our <a href="/services">full range of security services</a>.</p>
 `
-  },
-  {
-    slug: 'hmo-fire-alarm-requirements-bs5839',
-    title: 'Fire Alarm Requirements for HMO Landlords: BS 5839 Explained',
-    metaTitle: 'HMO Fire Alarm Requirements: BS 5839 Guide (2026)',
-    description: 'HMO fire alarm requirements by storey: Grade D1 LD2 for most one and two storey HMOs, Grade A for larger ones. BS 5839-6 grades, costs and licensing.',
-    datePublished: '2026-04-07',
-    dateModified: '2026-11-30',
-    keywords: ['HMO fire alarm requirements', 'BS 5839-6', 'BS 5839-1', 'fire alarm HMO landlord', 'fire alarm servicing requirements', 'HMO fire alarm cost', 'Grade D1 HMO', 'Grade A HMO fire alarm'],
-    wordCount: 3918,
-    content: `
-<p>A House in Multiple Occupation (HMO) is a property rented to three or more tenants forming two or more separate households who share facilities such as a kitchen or bathroom. Under UK law, HMO landlords must install and maintain a fire alarm system that meets the relevant British Standard. For HMOs that is BS 5839-6, the standard for domestic premises: smaller HMOs normally have mains-powered Grade D1 alarms, and larger HMOs need a panel-controlled Grade A system in their communal areas, designed to BS 5839-1. The specific system category and grade required depends on the property layout, the number of storeys, the number of occupants, and the conditions set by your local authority's licensing team.</p>
-
-<p>This guide explains what BS 5839-6 recommends for HMOs, what the different system categories and grades mean, and what landlords must do to stay compliant.</p>
-
-<h2>HMO Fire Alarm Requirements at a Glance</h2>
-
-<ul>
-<li><strong>One- or two-storey HMO, no floor larger than 200 square metres:</strong> BS 5839-6 recommends a Grade D1 system, Category LD2, in existing premises, and Category LD1 where the HMO is new or materially altered. Grade D1 means mains-powered, interlinked smoke and heat alarms with sealed backup batteries.</li>
-<li><strong>Three or more storeys:</strong> typically a panel-controlled Grade A system, the same type of fire alarm used in commercial buildings, especially where the council's licence schedule specifies it.</li>
-<li><strong>Any HMO:</strong> the local authority's licence conditions and the fire risk assessment decide the final specification, so check them before choosing a system. The sections below explain each grade and category in detail.</li>
-</ul>
-
-<h2>Why Fire Alarms in HMOs Are Different</h2>
-
-<p>A standard domestic smoke alarm (the type you buy from a hardware shop and screw to the ceiling) is designed for a single household where everyone knows each other and can alert one another. In an HMO, the situation is fundamentally different: tenants may sleep with their doors closed, may not know each other, and may not hear an alarm sounding in another part of the building.</p>
-
-<p>This is why BS 5839-6, the domestic standard that covers HMOs, recommends a higher level of protection for an HMO than for an owner-occupied home, and why larger HMOs may need a panel-controlled Grade A system. The system must detect a fire wherever it starts, sound an alarm loud enough to wake everyone in the building, and be professionally installed and maintained.</p>
-
-<h2>BS 5839-6: System Categories</h2>
-
-<p>BS 5839-6, the standard for domestic premises including HMOs, defines several categories of fire detection system. The category determines where detectors are placed and what they are designed to protect. For HMOs, the three relevant categories are LD1, LD2, and LD3.</p>
-
-<h3>Category LD3: Escape Route Protection</h3>
-
-<p>LD3 is the minimum level of protection. Detectors are installed only on escape routes: hallways, landings, and stairwells. The purpose is to detect a fire that could block the escape route and give occupants enough warning to evacuate.</p>
-
-<ul>
-<li><strong>Where detectors go:</strong> entrance hallways, landings, stairwells</li>
-<li><strong>When it is acceptable:</strong> the current (2019) edition of BS 5839-6 accepts LD3 as a minimum only in existing owner-occupied homes of up to two storeys. For one- and two-storey HMOs with no floor larger than 200 square metres it recommends LD2 in existing premises and LD1 where the HMO is new or materially altered. Some local authorities accept LD3 for smaller, lower-risk HMOs (typically two-storey properties with fewer than five tenants), though this is becoming less common</li>
-<li><strong>Limitations:</strong> does not detect fires that start in rooms, only on escape routes</li>
-</ul>
-
-<h3>Category LD2: Escape Route Plus High-Risk Rooms</h3>
-
-<p>LD2 covers the escape routes, as LD3 does, plus the rooms and areas that present a high fire risk to occupants. BS 5839-6 names any kitchen and the principal habitable room, usually the living room. The kitchen takes a heat detector rather than a smoke detector, to avoid false alarms from cooking, and the principal habitable room takes a smoke detector. Any other room that the fire risk assessment identifies as high risk is added to the list.</p>
-
-<ul>
-<li><strong>Where detectors go:</strong> escape routes plus any kitchen, the principal habitable room, and any other room identified as high risk</li>
-<li><strong>When it is required:</strong> this is the most commonly specified category for HMOs, and BS 5839-6 recommends Grade D1, Category LD2 for existing one- and two-storey HMOs with no floor larger than 200 square metres. Most local authority licensing conditions require LD2 as a minimum.</li>
-</ul>
-
-<h3>Category LD1: Full Coverage</h3>
-
-<p>LD1 provides the highest level of protection. Detectors are installed in every room except bathrooms, shower rooms, and WCs. This means coverage of all bedrooms, kitchens, living rooms, storage areas, and escape routes.</p>
-
-<ul>
-<li><strong>Where detectors go:</strong> every habitable room, every escape route, and every storage area</li>
-<li><strong>When it is required:</strong> larger HMOs (typically three or more storeys, or those with five or more tenants), properties where the fire risk assessment identifies higher risk, and any HMO where the local authority specifically requires it</li>
-</ul>
-
-<p>When in doubt, LD1 is the safest option. The additional cost of full coverage compared to LD2 is relatively modest, and it provides substantially better protection for your tenants.</p>
-
-<h2>BS 5839-6: System Grades</h2>
-
-<p>As well as the category (where detectors go), BS 5839-6 specifies the grade (what type of equipment is used and how it is powered). Since the 2019 edition the grades are A, C, D1, D2, F1 and F2; Grades B and E were removed. The main grades relevant to HMOs are:</p>
-
-<h3>Grade A</h3>
-
-<p>A Grade A system uses a fire alarm panel, dedicated wiring, and separate detectors and sounders, with the equipment conforming to BS EN 54. This is a full conventional or addressable fire alarm system, the same type used in commercial buildings. The panel provides zone information, fault monitoring, and a fire log.</p>
-
-<ul>
-<li><strong>Required for:</strong> larger HMOs (typically three or more storeys), mandatory licensing HMOs with five or more tenants, and any property where the local authority specifies it</li>
-<li><strong>Cost:</strong> typically £1,500 to £4,000 depending on property size</li>
-<li><strong>Advantages:</strong> full fault monitoring, zone identification, meets all licensing conditions, can be connected to an ARC for remote monitoring</li>
-</ul>
-
-<h3>Grade D</h3>
-
-<p>A Grade D system uses mains-powered smoke and heat alarms, each with its own backup battery in case of power failure. There are two versions: in Grade D1 the backup battery is sealed and tamper-proof, and in Grade D2 it is user-replaceable. There is no fire alarm panel. Where more than one alarm is fitted they are interlinked, by wiring or by radio, so that when one triggers, they all sound.</p>
-
-<ul>
-<li><strong>Required for:</strong> smaller HMOs (typically two-storey, fewer than five tenants) where the local authority accepts this grade</li>
-<li><strong>Cost:</strong> typically £400 to £1,200 depending on the number of detectors</li>
-<li><strong>Limitations:</strong> no central panel, no fault monitoring, no zone information, may not meet the licensing conditions for larger HMOs</li>
-</ul>
-
-<p>Many landlords install Grade D systems to save money, only to find that their local authority requires a Grade A system for licensing. Always check your licensing conditions before choosing a system grade. If you are letting in Essex or East London, our local teams in <a href="/fire-alarm-installation/brentwood">Brentwood</a> and the wider <a href="/locations/romford">Romford</a> area regularly survey HMOs and confirm the correct grade against the relevant council's licence schedule before installation. We cover HMOs across Essex and East London, including <a href="/locations/ilford">Ilford</a>, <a href="/locations/redbridge">Redbridge</a>, <a href="/locations/dagenham">Dagenham</a>, <a href="/locations/harlow">Harlow</a> and <a href="/locations/epping">Epping</a>.</p>
-
-<h2>BS 5839-6 Grades and Categories: Comparison Table</h2>
-
-<p>BS 5839-6 is the British Standard for fire detection and fire alarm systems in domestic premises, including most HMOs. It defines a system using two attributes: a <strong>grade</strong> (the type of equipment: A, C, D1, D2, F1 or F2, since the 2019 edition removed Grades B and E) and a <strong>category</strong> (the scope of coverage, LD1 to LD3 for life safety, or PD for property protection). The table below summarises the grades and categories most commonly specified for HMOs.</p>
-
-<table>
-<thead>
-<tr>
-<th>Grade or Category</th>
-<th>System type</th>
-<th>Where required</th>
-<th>Typical install cost range<sup>1</sup></th>
-<th>Monitoring required</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Grade A</strong></td>
-<td>Full BS 5839-1 style fire alarm panel with dedicated wiring, commercial-grade detectors, sounders, manual call points, and standby power supply</td>
-<td>Larger HMOs (typically 3+ storeys, 5+ occupants), licensed HMOs where the council schedule specifies Grade A, or any property identified as higher-risk by the fire risk assessment</td>
-<td>From ~£800 (small system) to £2,500+ installed for a typical HMO; up to £4,000+ for larger properties</td>
-<td>Optional, can connect to an Alarm Receiving Centre (ARC) for remote monitoring</td>
-</tr>
-<tr>
-<td><strong>Grade D1</strong></td>
-<td>Mains-powered interlinked detectors, each with a tamper-proof, sealed-in standby battery (typically a 10-year sealed lithium cell)</td>
-<td>Most modern HMOs that the council accepts for Grade D rather than Grade A; BS 5839-6 recommends Grade D1 for most rented homes and for one- and two-storey HMOs</td>
-<td>From ~£150 supply-only for detectors; typical installed cost £350 to £900 for a 5-bedroom HMO depending on detector count and cable runs</td>
-<td>No (standalone)</td>
-</tr>
-<tr>
-<td><strong>Grade D2</strong></td>
-<td>Mains-powered interlinked detectors with a user-replaceable standby battery</td>
-<td>Permitted in some HMOs where the council schedule does not insist on D1; less common in new installations because the replaceable battery introduces a maintenance liability</td>
-<td>Similar to Grade D1, slightly lower equipment cost; typically £300 to £800 installed</td>
-<td>No (standalone)</td>
-</tr>
-<tr>
-<td><strong>Category LD1</strong></td>
-<td>Detection in <em>all</em> rooms and circulation areas (excluding bathrooms, shower rooms, and WCs). Combine with a grade (typically D1 or A).</td>
-<td>Highest-risk HMOs and any property where the fire risk assessment identifies LD1 as appropriate. Often required for larger or shared-cooking HMOs.</td>
-<td>Reflected in detector count: a 5-bed HMO under LD1 needs 7 to 10 detectors, adding £30 to £60 per detector to the base install</td>
-<td>Determined by grade</td>
-</tr>
-<tr>
-<td><strong>Category LD2</strong></td>
-<td>Detection on escape routes plus rooms presenting a high fire risk: any kitchen and the principal habitable room, plus any other room the risk assessment identifies. Combine with a grade.</td>
-<td>The most commonly specified category for licensable HMOs across England</td>
-<td>Mid-range: typically 5 to 8 detectors for a 5-bed HMO</td>
-<td>Determined by grade</td>
-</tr>
-<tr>
-<td><strong>Category LD3</strong></td>
-<td>Detection on escape routes only (hallways, landings, stairwells). Combine with a grade.</td>
-<td>Smaller, lower-risk HMOs where the council schedule accepts it. Becoming less common: the current edition of BS 5839-6 accepts LD3 as a minimum only in existing owner-occupied homes of up to two storeys.</td>
-<td>Lowest detector count, smallest install cost</td>
-<td>Determined by grade</td>
-</tr>
-</tbody>
-</table>
-
-<p><sup>1</sup> Cost ranges are indicative, based on typical Essex and Greater London installations carried out by J&L Security from 2024 to 2026, supply and installed inclusive of VAT. They assume a standard property layout, accessible cable routes, and no significant making-good or remedial electrical work. Final costs depend on detector count, number of floors, cable runs, and the condition of any existing wiring. <a href="/contact">Book a site survey</a> for a fixed-price quotation against your specific property.</p>
-
-<h2>What Does an HMO Fire Alarm System Cost?</h2>
-
-<p>Pricing for HMO fire alarm systems is one of the most common questions landlords ask. The honest answer is that it depends on the grade, the category, the property layout, and the number of detectors required. The figures below are indicative ranges drawn from typical installations across Essex and Greater London. Use them for budgeting only; your actual quote will be based on a site survey.</p>
-
-<h3>Typical 5-Bedroom HMO (Grade D1, Category LD2 or LD3)</h3>
-
-<p>For a standard 5-bedroom HMO that the council accepts under Grade D1 with a Category LD2 or LD3 layout (interlinked mains-powered detectors with sealed lithium batteries on escape routes and in higher-risk rooms), you should budget approximately <strong>£350 to £600 installed</strong>. This typically includes:</p>
-
-<ul>
-<li>5 to 8 interlinked detectors (smoke, heat, and CO as appropriate)</li>
-<li>First-fix and second-fix wiring</li>
-<li>Commissioning, testing, and a handover certificate suitable for the council licence file</li>
-<li>VAT</li>
-</ul>
-
-<h3>Larger HMO Requiring Grade A (3+ storeys, 5+ occupants, or licence-specified)</h3>
-
-<p>For a larger HMO where the council schedule or fire risk assessment requires a Grade A panel-controlled system, expect a typical installed cost of <strong>£1,200 to £2,500 installed</strong> for most properties, rising above £4,000 for larger or more complex sites. This includes:</p>
-
-<ul>
-<li>A conventional or addressable fire alarm control panel with standby battery</li>
-<li>Optical smoke detectors, heat detectors, and manual call points</li>
-<li>Sounders or sounder-beacons sized to the property</li>
-<li>Dedicated fire-alarm cable (FP200 or equivalent)</li>
-<li>Commissioning, testing, log book, and a BAFE-compliant handover certificate</li>
-</ul>
-
-<h3>Annual Servicing</h3>
-
-<p>Panel-controlled Grade A systems in HMOs are serviced twice a year, following BS 5839-1. For Grade D systems, an annual inspection by a competent person is good practice, and HMO licences often require it. <strong>Annual servicing typically starts from around £120 per year</strong> for a small Grade D HMO, rising to £180 to £300 per year for a Grade A system, depending on detector count and travel.</p>
-
-<p><em>Pricing note: these are indicative ranges based on representative Essex and Greater London installations. Exact costs depend on property layout, number of floors, number of detectors, cable accessibility, and any remedial electrical work. J&L Security provides <a href="/contact">site surveys</a> with fixed-price quotations before any work is committed.</em></p>
-
-<h2>Servicing Requirements</h2>
-
-<p>BS 5839-1 requires that panel-controlled fire alarm systems are serviced at regular intervals. For an HMO with a panel-controlled Grade A system, the key requirements are:</p>
-
-<h3>6-Monthly Professional Servicing</h3>
-
-<p>A qualified fire alarm engineer must service the system at least every six months. The 2025 update to BS 5839-1 introduced a degree of flexibility, allowing a window of 5 to 7 months between visits, but the principle remains: two professional services per year.</p>
-
-<p>During a service visit, the engineer will test every detector and sounder, check battery condition and replace if necessary, inspect all wiring and connections, test the fire alarm panel (Grade A systems), clean detectors, and record all findings in the fire alarm log book.</p>
-
-<h3>Weekly Testing</h3>
-
-<p>The responsible person (usually the landlord or their managing agent) must conduct a weekly test of the fire alarm system. This involves activating a manual call point (or test button on a detector) and confirming that the alarm sounds throughout the building. The test should be recorded in the log book with the date, time, and result. Grade D mains-powered alarms should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms.</p>
-
-<h3>Record Keeping</h3>
-
-<p>A fire alarm log book must be maintained for every HMO. It should record all service visits and their findings, weekly test results, any faults and the actions taken to resolve them, and any false alarms and their cause. If the panel is currently showing a fault, our guide to <a href="/blog/fire-alarm-panel-fault-guide-by-make">fire alarm panel faults by make</a> covers what to record and when it needs an engineer that day. Local authority inspectors will ask to see this log book during licensing inspections.</p>
-
-<h2>The Regulatory Reform (Fire Safety) Order 2005</h2>
-
-<p>The Regulatory Reform (Fire Safety) Order 2005 (commonly called the Fire Safety Order or FSO) applies to the common parts of HMOs: hallways, landings, stairwells, and shared kitchens and living areas. Under the FSO, the responsible person (the landlord) must carry out a fire risk assessment of the common parts, implement the findings of the risk assessment (which typically includes the fire alarm system), keep the risk assessment under review and update it if circumstances change, and maintain all fire safety measures in good working order.</p>
-
-<p>The grade and category of fire alarm system are set by the <a href="/services/fire-risk-assessments">fire risk assessment</a> and, for a licensable HMO, the council's licensing schedule.</p>
-
-<h2>Local Authority Licensing Conditions</h2>
-
-<p>If your HMO requires a licence (mandatory for properties with five or more tenants forming two or more households in England), the licence conditions will specify the fire alarm requirements. These vary by local authority, but common conditions include:</p>
-
-<ul>
-<li>A fire alarm system designed to BS 5839-1, to a category and grade specified in the fire risk assessment</li>
-<li>Installation by a competent person (many local authorities require an SSAIB or BAFE registered installer)</li>
-<li>6-monthly servicing by a competent fire alarm engineer, with service certificates retained</li>
-<li>A fire alarm log book maintained on the premises</li>
-<li>Emergency lighting on escape routes</li>
-</ul>
-
-<p>Failure to comply with licence conditions is a criminal offence and can result in prosecution, unlimited fines, or a banning order preventing you from letting property.</p>
-
-<h2>Common Mistakes Landlords Make</h2>
-
-<p>Based on our experience installing and servicing fire alarm systems in HMOs across Essex and London, the most common mistakes are:</p>
-
-<ul>
-<li><strong>Installing the wrong grade:</strong> fitting Grade D interlinked detectors when the licensing conditions require Grade A. This often means the entire system needs replacing.</li>
-<li><strong>Missing servicing deadlines:</strong> letting the 6-monthly service lapse. Local authorities can and do check service records during inspections.</li>
-<li><strong>No log book:</strong> failing to maintain weekly test records and service documentation.</li>
-<li><strong>Using domestic detectors:</strong> fitting consumer-grade battery-only detectors that do not meet BS 5839-1.</li>
-<li><strong>Forgetting emergency lighting:</strong> fire alarm compliance and emergency lighting are usually both required as part of the licensing conditions.</li>
-</ul>
-
-<h2>HMO Fire Alarm FAQs</h2>
-
-<h3>What fire alarm grade do I need for an HMO?</h3>
-
-<p>The grade required depends on the size of the HMO, the number of storeys, and your local authority's licence schedule. For most modern HMOs of 2 storeys with up to 5 occupants, councils accept a <strong>Grade D1</strong> system: mains-powered interlinked detectors with sealed 10-year lithium batteries, installed to Category LD2 or LD3 coverage. For HMOs of 3 or more storeys, or with 5 or more occupants under mandatory licensing, councils typically require a <strong>Grade A</strong> system: a panel-controlled fire alarm with dedicated wiring and commercial-grade detectors. Always check the licence schedule for your specific property before installation, because the wrong grade is one of the most expensive mistakes a landlord can make.</p>
-
-<h3>Is Grade D1 sufficient for an HMO?</h3>
-
-<p>Grade D1 is sufficient for many smaller HMOs. The key tests are: (1) does your council's HMO licence schedule accept a Grade D system, and (2) does the fire risk assessment for the property identify Grade D as appropriate? In Essex and Greater London, councils such as Brentwood, Havering, and Redbridge typically accept Grade D1 for 2-storey HMOs with up to 4 or 5 occupants. They do not generally accept Grade D for HMOs of 3 or more storeys, or for properties identified as higher-risk. If your fire risk assessor has specified a Grade D system in writing, and your council schedule accepts it, Grade D1 is sufficient. If either is in doubt, a Grade A system is the safe choice.</p>
-
-<h3>How often should HMO fire alarms be tested?</h3>
-
-<p>It depends on the type of system. <strong>Panel-controlled Grade A systems</strong> follow BS 5839-1: each week the responsible person (the landlord or managing agent) activates a manual call point and confirms the system sounds throughout the building, recording the result in the log book, and a competent fire alarm engineer services the system every 6 months, testing every detector, sounder, and call point, checking battery condition, and inspecting cabling. The 2025 update to BS 5839-1 introduced a 5-to-7-month flexibility window for scheduling. <strong>Grade D mains-powered alarms</strong> should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms. An annual inspection by a competent person is good practice, and HMO licences often require it.</p>
-
-<p>If one of the alarms in an HMO starts chirping between visits, our <a href="/blog/smoke-alarm-beeping-guide-by-make">smoke alarm beeping guide</a> explains what the common patterns mean and when it needs an engineer rather than a tenant pressing buttons.</p>
-
-<h3>Do I need a mains-wired alarm in an HMO?</h3>
-
-<p>Yes, in almost all cases. BS 5839-6 Grade D systems are by definition mains-powered with battery backup. Battery-only domestic smoke alarms (BS 5839-6 Grades F1 and F2) are not normally acceptable for licensable HMOs because they have no mains supply and fall below the Grade D1 that BS 5839-6 recommends for HMOs. If your council schedule accepts Grade D, this means Grade D1 (sealed lithium battery) or Grade D2 (replaceable battery), both of which are mains-wired. Battery-only Grade F1 or F2 detectors are only ever acceptable in the smallest, lowest-risk HMOs and even then only where the council schedule explicitly permits them; in practice most councils require mains-wired interlinked detectors as a minimum.</p>
-
-<h3>What is the difference between Grade A and Grade D fire alarms?</h3>
-
-<p>The principal differences are the architecture, the components, and the level of monitoring. A <strong>Grade A</strong> system uses a dedicated fire alarm control panel, fire-rated cabling (FP200 or equivalent), commercial-grade optical smoke and heat detectors, manual call points at each exit, and sounders or sounder-beacons. The panel monitors the system continuously for faults, logs alarm events, and can be connected to an Alarm Receiving Centre. A <strong>Grade D</strong> system has no central panel: each detector is mains-powered with a battery backup, and the detectors are interlinked so that when one triggers, all sound. Grade A provides more comprehensive coverage, fault monitoring, and zone identification; Grade D is significantly cheaper to install and is appropriate for smaller HMOs that the council accepts.</p>
-
-<h3>What is BS 5839-6 and does it apply to my HMO?</h3>
-
-<p>BS 5839-6 is the British Standard <em>Fire detection and fire alarm systems for buildings: Part 6: Code of practice for the design, installation, commissioning and maintenance of fire detection and fire alarm systems in domestic premises</em>. It is the standard that applies to most HMOs. BS 5839-6 defines the grades (A, C, D1, D2, F1 and F2 since the 2019 edition removed Grades B and E) and the categories (LD1 to LD3 for life safety, PD1 and PD2 for property protection). For larger HMOs, BS 5839-6 recommends a panel-controlled Grade A system in the communal areas, with detectors sited to BS 5839-1 (the standard for non-domestic premises), and separate Grade D1 alarms in each letting. Premises outside its scope, such as hostels and boarding houses, fall under BS 5839-1 instead. In practice, a fire risk assessment will identify the system your specific HMO needs, and most HMOs in England have a council-specified BS 5839-6 grade and category.</p>
-
-<h2>What We Provide for HMO Landlords</h2>
-
-<p>At J&L Security, we are BAFE certified and FIA members, and we have been installing BS 5839-6 and BS 5839-1 compliant fire alarm systems for HMO landlords across Essex and Greater London since 2011. Our service includes:</p>
-
-<ul>
-<li>Initial survey and fire alarm system design to BS 5839-6 or BS 5839-1, as the property requires</li>
-<li>Installation of Grade A and Grade D systems to the category specified in your fire risk assessment</li>
-<li>Full commissioning, testing, and handover documentation</li>
-<li>6-monthly servicing contracts with reminder notifications</li>
-<li>Emergency lighting installation and testing</li>
-<li>Fire alarm log books provided at handover</li>
-<li>Certificates suitable for submission to your local authority licensing team</li>
-</ul>
-
-<p>If you are unsure what system your HMO needs, <a href="/contact">contact us for a survey</a> or call <a href="tel:02045385925">0204 538 5925</a>. We can advise on the requirements for your specific property and local authority area.</p>
-
-<p>This article covers HMO licensing specifically. For the standards themselves, including the full set of categories, grades and servicing obligations, see our companion guide to <a href="/blog/bs5839-1-and-bs5839-6-explained-2026">BS 5839-1 and BS 5839-6</a>. That guide is the right starting point if you need to understand <a href="/blog/bs5839-1-and-bs5839-6-explained-2026">BS 5839-1</a> for non-domestic premises rather than the domestic and HMO requirements set out here.</p>
-
-<p>Where an HMO is large enough or commercial enough to fall under BS 5839-1 rather than BS 5839-6, the pricing works differently, because the category set by the fire risk assessment drives the device count. Our guide to <a href="/blog/commercial-fire-alarm-cost-uk-2026">what determines the cost of a commercial fire alarm system</a> explains how those quotes are built up and what to check before comparing them.</p>
-
-<p>Read more about our <a href="/services/fire-alarms">fire alarm installation and servicing</a>, or see how we work with HMO landlords in <a href="/fire-alarm-installation/brentwood">Brentwood</a>, <a href="/locations/romford">Romford</a>, and across <a href="/services">our full service area</a>.</p>
-`,
-    faqs: [
-      {
-        question: 'What fire alarm grade do I need for an HMO?',
-        answer: 'The grade required depends on the size of the HMO, the number of storeys, and your local authority\'s licence schedule. For most modern HMOs of 2 storeys with up to 5 occupants, councils accept a Grade D1 system: mains-powered interlinked detectors with sealed 10-year lithium batteries, installed to Category LD2 or LD3 coverage. For HMOs of 3 or more storeys, or with 5 or more occupants under mandatory licensing, councils typically require a Grade A system: a panel-controlled fire alarm with dedicated wiring and commercial-grade detectors. Always check the licence schedule for your specific property before installation, because the wrong grade is one of the most expensive mistakes a landlord can make.'
-      },
-      {
-        question: 'Is Grade D1 sufficient for an HMO?',
-        answer: 'Grade D1 is sufficient for many smaller HMOs. The key tests are: (1) does your council\'s HMO licence schedule accept a Grade D system, and (2) does the fire risk assessment for the property identify Grade D as appropriate? In Essex and Greater London, councils such as Brentwood, Havering, and Redbridge typically accept Grade D1 for 2-storey HMOs with up to 4 or 5 occupants. They do not generally accept Grade D for HMOs of 3 or more storeys, or for properties identified as higher-risk. If your fire risk assessor has specified a Grade D system in writing, and your council schedule accepts it, Grade D1 is sufficient. If either is in doubt, a Grade A system is the safe choice.'
-      },
-      {
-        question: 'How often should HMO fire alarms be tested?',
-        answer: 'It depends on the type of system. Panel-controlled Grade A systems follow BS 5839-1: each week the responsible person (the landlord or managing agent) activates a manual call point and confirms the system sounds throughout the building, recording the result in the log book, and a competent fire alarm engineer services the system every 6 months, testing every detector, sounder, and call point, checking battery condition, and inspecting cabling. The 2025 update to BS 5839-1 introduced a 5-to-7-month flexibility window for scheduling. Grade D mains-powered alarms should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms. An annual inspection by a competent person is good practice, and HMO licences often require it.'
-      },
-      {
-        question: 'Do I need a mains-wired alarm in an HMO?',
-        answer: 'Yes, in almost all cases. BS 5839-6 Grade D systems are by definition mains-powered with battery backup. Battery-only domestic smoke alarms (BS 5839-6 Grades F1 and F2) are not normally acceptable for licensable HMOs because they have no mains supply and fall below the Grade D1 that BS 5839-6 recommends for HMOs. If your council schedule accepts Grade D, this means Grade D1 (sealed lithium battery) or Grade D2 (replaceable battery), both of which are mains-wired. Battery-only Grade F1 or F2 detectors are only ever acceptable in the smallest, lowest-risk HMOs and even then only where the council schedule explicitly permits them; in practice most councils require mains-wired interlinked detectors as a minimum.'
-      },
-      {
-        question: 'What is the difference between Grade A and Grade D fire alarms?',
-        answer: 'The principal differences are the architecture, the components, and the level of monitoring. A Grade A system uses a dedicated fire alarm control panel, fire-rated cabling (FP200 or equivalent), commercial-grade optical smoke and heat detectors, manual call points at each exit, and sounders or sounder-beacons. The panel monitors the system continuously for faults, logs alarm events, and can be connected to an Alarm Receiving Centre. A Grade D system has no central panel: each detector is mains-powered with a battery backup, and the detectors are interlinked so that when one triggers, all sound. Grade A provides more comprehensive coverage, fault monitoring, and zone identification; Grade D is significantly cheaper to install and is appropriate for smaller HMOs that the council accepts.'
-      },
-      {
-        question: 'What is BS 5839-6 and does it apply to my HMO?',
-        answer: 'BS 5839-6 is the British Standard "Fire detection and fire alarm systems for buildings: Part 6: Code of practice for the design, installation, commissioning and maintenance of fire detection and fire alarm systems in domestic premises". It is the standard that applies to most HMOs. BS 5839-6 defines the grades (A, C, D1, D2, F1 and F2 since the 2019 edition removed Grades B and E) and the categories (LD1 to LD3 for life safety, PD1 and PD2 for property protection). For larger HMOs, BS 5839-6 recommends a panel-controlled Grade A system in the communal areas, with detectors sited to BS 5839-1 (the standard for non-domestic premises), and separate Grade D1 alarms in each letting. Premises outside its scope, such as hostels and boarding houses, fall under BS 5839-1 instead. In practice, a fire risk assessment will identify the system your specific HMO needs, and most HMOs in England have a council-specified BS 5839-6 grade and category.'
-      }
-    ]
   },
   {
     slug: 'bs5839-1-and-bs5839-6-explained-2026',

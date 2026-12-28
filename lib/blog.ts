@@ -33,7 +33,7 @@ export const blogPosts: BlogPost[] = [
       'do i need a landline for a house alarm',
       'dual path signalling',
     ],
-    wordCount: 2535,
+    wordCount: 2568,
     content: `
 <p><strong>It depends on how your alarm calls for help.</strong> If it only sounds a siren, the phone line switch-off does not affect it. If it sends alerts through an app or a mobile SIM, those alerts do not use the old phone network either. If it uses a landline to ring you or a monitoring centre, it may stop getting through, and you need to check it with your alarm company.</p>
 
@@ -167,7 +167,7 @@ export const blogPosts: BlogPost[] = [
 <li>Ask your fire alarm company to confirm in writing how the system signals and whether any part of it uses a phone line.</li>
 <li>Ask how a lost connection is reported, and how quickly. The FIA notes that with some types of signalling it can take up to 25 hours for a fault to be known.</li>
 <li>After any change to the phone line, broadband or router, test the signal with the monitoring centre and record the result in the fire alarm log book.</li>
-<li>Make sure staff know to call 999 if the alarm sounds, and not to assume the monitoring centre has already done it.</li>
+<li>Make sure staff know who calls 999 if there is a fire, and that nobody assumes the monitoring centre has already done it. This matters in London: <a href="https://www.london-fire.gov.uk/safety/the-workplace/automatic-fire-alarms/afa-policy/" rel="noopener noreferrer" target="_blank">London Fire Brigade does not attend automatic fire alarms between 7am and 8.30pm</a> unless someone calls to confirm there is a fire. Some types of building are exempt.</li>
 </ol>
 
 <p>If you find that the alarm is no longer signalling, tell your fire alarm company, whoever is responsible for fire safety and your insurer. Review how a fire would be reported when the building is empty until it is fixed. Our <a href="/blog/fire-alarm-panel-fault-guide-by-make">fire alarm panel fault guide</a> covers what to do if the panel shows a fault.</p>

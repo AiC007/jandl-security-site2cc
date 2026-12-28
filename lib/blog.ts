@@ -2518,10 +2518,10 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'martyns-law-premises-requirements-2026',
     title: "Martyn's Law: Which Premises Are in Scope and What You Actually Have to Do",
-    metaTitle: "Martyn's Law 2026: Premises in Scope, Tiers and Requirements",
-    description: "A plain-English guide to Martyn's Law, the Terrorism (Protection of Premises) Act 2025. Covers the 200 and 800 capacity thresholds, the standard and enhanced tiers, what duty holders must do, and where physical security measures actually fit.",
+    metaTitle: "Martyn's Law Requirements: Premises in Scope and Tiers",
+    description: "A plain-English guide to Martyn's Law, the Terrorism (Protection of Premises) Act 2025. Covers when it is expected to start, the 200 and 800 thresholds, what each tier must do, the free official tools, and where security equipment fits.",
     datePublished: '2026-07-31',
-    dateModified: '2026-07-31',
+    dateModified: '2026-12-28',
     keywords: [
       "martyn's law",
       'martyns law requirements',
@@ -2534,8 +2534,11 @@ export const blogPosts: BlogPost[] = [
       "martyn's law cctv",
       "martyn's law access control",
       'SIA regulator martyns law',
+      "when does martyn's law come into force",
+      'martyns law section 12 guidance',
+      'martyns law standard tier planning tool',
     ],
-    wordCount: 2113,
+    wordCount: 2637,
     image: {
       src: '/images/2026-07/martyns-law-premises.webp',
       alt: 'Members of the public entering a UK public venue through a main door, with a CCTV camera on the facade and an access control reader beside the entrance, illustrating the premises in scope of Martyn\'s Law',
@@ -2547,11 +2550,16 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Where the Law Stands Right Now</h2>
 
-<p>The Act received Royal Assent on 3 April 2025. The Government published statutory guidance in April 2026, and further provisions have been commenced since, including those that set up the Security Industry Authority's role as regulator.</p>
+<p><strong>The duties on premises had not started when we updated this guide on 28 December 2026.</strong> On 15 December 2026 the Security Industry Authority (SIA) said the law is <a href="https://www.gov.uk/government/news/sia-encourages-premises-and-events-to-get-ready-for-martyns-law" rel="noopener noreferrer" target="_blank">"expected to come into force in Spring 2027"</a>. That is an expectation, not a confirmed date. The SIA says it will <a href="https://www.gov.uk/guidance/understanding-martyns-law-and-the-sias-role-as-regulator" rel="noopener noreferrer" target="_blank">confirm the exact date</a> before it happens.</p>
 
-<p><strong>The duties on premises are not yet in force, and no date has been announced for when they will be.</strong> The Government has committed to an implementation period of at least 24 months following Royal Assent before the requirements for those in scope come into force, and the statutory guidance says that further details will be provided on commencement.</p>
+<p>The Act received Royal Assent on 3 April 2025, and the Government committed to an implementation period of at least 24 months. If you see an exact start date quoted, check it on GOV.UK first. We found no official source that gives one. Do not let a supplier use a date to rush you into buying something, but do use the time to prepare.</p>
 
-<p>This is worth being precise about, because various dates are circulating. You may have seen a specific deadline quoted. At the time of writing, no such deadline exists in law. What exists is a commitment to a minimum implementation period and a clear signal that enforcement will not begin before 2027. The sensible reading is that there is time to prepare properly, and that you should not treat any date you have seen as a statutory cut-off, nor let a supplier use one to create urgency.</p>
+<p>There are two sets of statutory guidance, and they do different jobs:</p>
+
+<ul>
+<li><strong><a href="https://www.gov.uk/government/publications/the-terrorism-protection-of-premises-act-2025" rel="noopener noreferrer" target="_blank">Section 27 guidance</a>, from the Home Office, published in April 2026.</strong> This explains what the Act requires of premises and events. It still stands, and it is the one to work from.</li>
+<li><strong><a href="https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance" rel="noopener noreferrer" target="_blank">Section 12 guidance</a>, from the SIA, published on 15 December 2026.</strong> This explains how the SIA will regulate, investigate and enforce the Act. It sits alongside the section 27 guidance and does not replace it.</li>
+</ul>
 
 <h2>Is Your Premises in Scope?</h2>
 
@@ -2565,7 +2573,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>There is an important exception. Places of worship, childcare premises, and certain educational premises remain in the standard tier even where 800 or more individuals may be present. A parish hall or a school does not move into the enhanced tier simply because of its capacity.</p>
 
-<p>The capacity figure is about how many people may be present, not how many are usually there on a quiet Tuesday. If you are unsure whether your use is on the qualifying list, or how to arrive at a defensible capacity figure, the statutory guidance is the place to start. That determination is yours to make, and it is not something a security installer can make for you.</p>
+<p>The capacity figure is about how many people may be present, not how many are usually there on a quiet Tuesday. If you are unsure whether your use is on the qualifying list, or how to arrive at a defensible capacity figure, the section 27 guidance is the place to start. If the premises has more than one use on the list, the Home Office has <a href="https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-principal-use-of-premises" rel="noopener noreferrer" target="_blank">separate guidance on deciding the main one</a>. That determination is yours to make, and it is not something a security installer can make for you.</p>
 
 <h2>Standard Tier: 200 to 799 Individuals</h2>
 
@@ -2585,7 +2593,9 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Communication:</strong> alerting people on the premises to the danger and telling them what to do.</li>
 </ul>
 
-<p><strong>There is no requirement at standard tier to install security equipment.</strong> The statutory guidance describes the standard tier requirements as centred on simple, low-cost activities, with the cost relating primarily to time spent rather than to capital expenditure. This is a planning and staff-awareness exercise. If a supplier tells you that standard tier compliance requires a new system, that is a sales position rather than a statement of the law.</p>
+<p>You will not have to send the SIA your procedures or any other documents with your notification, unless it asks for them.</p>
+
+<p><strong>There is no requirement at standard tier to install security equipment.</strong> The section 27 guidance says the Act does not require you to buy specific equipment or make physical alterations in order to put these procedures in place. It adds that a change may sometimes be reasonably practicable, and gives the example of how doors are locked. The Home Office's <a href="https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-factsheets/terrorism-protection-of-premises-act-2025-overarching-factsheet" rel="noopener noreferrer" target="_blank">factsheet on the Act</a> says standard tier requirements are expected to be simple and low cost. This is mainly a planning and staff-awareness exercise. If a supplier tells you that standard tier compliance requires a new system, that is a sales position rather than a statement of the law.</p>
 
 <h2>Enhanced Tier: 800 or More Individuals</h2>
 
@@ -2593,13 +2603,13 @@ export const blogPosts: BlogPost[] = [
 
 <ol>
 <li><strong>Put appropriate public protection measures in place</strong>, so far as is reasonably practicable. Where procedures are about what people do, measures are about what is in place at the premises to reduce its vulnerability to an attack and the risk of physical harm if one occurs.</li>
-<li><strong>Document the procedures and measures</strong> and provide that documentation to the Security Industry Authority, including an assessment of how they reduce vulnerability and risk.</li>
+<li><strong>Document the procedures and measures</strong>, including an assessment of how they reduce vulnerability and risk, and submit that document to the Security Industry Authority through GOV.UK once the requirement takes effect. The SIA asks people not to send anything before then.</li>
 <li><strong>Designate a senior individual</strong>, where the responsible person is an organisation, to ensure compliance.</li>
 </ol>
 
 <h3>The Four Categories of Public Protection Measure</h3>
 
-<p>The statutory guidance groups measures into four categories. This is the part of the Act where physical security systems become relevant, so it is worth setting out clearly.</p>
+<p>The section 27 guidance groups measures into four categories. This is the part of the Act where physical security systems become relevant, so it is worth setting out clearly.</p>
 
 <table>
 <thead>
@@ -2634,6 +2644,23 @@ export const blogPosts: BlogPost[] = [
 </table>
 
 <p>Everything in the Act is qualified by what is <strong>reasonably practicable</strong>. That means proportionate: balancing how effective a measure would be against its cost and the difficulty of putting it in place. It is not a requirement to install the maximum amount of equipment that money can buy, and a small enhanced tier venue is not expected to adopt the same measures as a major stadium.</p>
+
+<h2>What Happens When the Law Starts</h2>
+
+<p>If you are already responsible for premises in scope on the day the notification duty starts, you will have <strong>three months from that day</strong> to notify the SIA. The notification goes through an online portal on GOV.UK, which opens when the duty starts. The Home Office's <a href="https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-notification-requirement" rel="noopener noreferrer" target="_blank">notification guidance</a> lists what you will be asked for and the deadlines for later changes.</p>
+
+<p>The SIA says it will send a receipt for your notification, and that you do not need to wait for it before using your premises. It also says it <strong>will not issue ratings or certificates of compliance</strong>, so be wary of anyone who offers you an official one.</p>
+
+<h3>How it will be enforced</h3>
+
+<p>The section 12 guidance says the SIA may deal with minor problems, particularly at standard tier, by pointing people to published guidance. Its formal powers include:</p>
+
+<ul>
+<li><strong>Compliance notices</strong>, which require something to be put right by a set date.</li>
+<li><strong>Restriction notices</strong>, which can limit how premises are used. These apply to enhanced tier premises and qualifying events, not to the standard tier.</li>
+<li><strong>Penalty notices.</strong> The maximum for failing to comply is £10,000 at standard tier. At enhanced tier it is £18 million or 5% of qualifying worldwide revenue, whichever is higher. Daily penalties can be added if a compliance or restriction notice is ignored.</li>
+<li><strong>Prosecution</strong> for criminal offences under the Act.</li>
+</ul>
 
 <h2>Where Physical Security Systems Actually Fit</h2>
 
@@ -2679,18 +2706,30 @@ export const blogPosts: BlogPost[] = [
 <li>Act as a counter-terrorism or security consultancy</li>
 </ul>
 
-<p>J&amp;L Security is a security systems installer and maintainer, accredited by SSAIB for security systems and by BAFE for fire alarm installation and maintenance. We are not a security consultancy and we do not offer compliance services under the Act. If you need help with the assessment, the procedures or the notification, that is work for a specialist consultant or for your own management team, and the Government's statutory guidance and the ProtectUK service are the right starting points.</p>
+<p>J&amp;L Security is a security systems installer and maintainer, accredited by SSAIB for security systems and by BAFE for fire alarm installation and maintenance. We are not a security consultancy and we do not offer compliance services under the Act. If you need help with the assessment, the procedures or the notification, that is work for a specialist consultant or for your own management team, and the free official tools below are the right starting point.</p>
+
+<h2>Free Official Tools</h2>
+
+<p>Start with these before you pay anyone for help:</p>
+
+<ul>
+<li><a href="https://www.protectuk.police.uk/sites/default/files/2026-12/sia-martyns-law-your-next-steps.pdf" rel="noopener noreferrer" target="_blank">Martyn's Law: your next steps</a> (PDF): a two-page guide from the SIA that takes you through scope, tiers and duties in order, and points to the videos and guidance for each.</li>
+<li><a href="https://www.gov.uk/government/publications/martyns-law-standard-tier-planning-tool" rel="noopener noreferrer" target="_blank">Standard tier planning tool</a>: for premises where 200 to 799 people may be present. You keep the completed document and do not send it in.</li>
+<li><a href="https://www.gov.uk/government/publications/martyns-law-enhanced-tier-template" rel="noopener noreferrer" target="_blank">Enhanced tier template</a>: for premises where 800 or more may be present, and for qualifying events. This can become the document you submit to the SIA when the law starts.</li>
+</ul>
+
+<p>In December 2026 the SIA described the planning tool and the template as first drafts, with final versions to follow before the law starts. Check that you have the latest version before you finish yours.</p>
 
 <h2>Practical Steps to Take Now</h2>
 
 <ol>
 <li><strong>Establish your capacity figure.</strong> How many individuals may reasonably be expected to be present at the same time, from time to time. This determines everything else.</li>
-<li><strong>Check whether your use is a qualifying use</strong> under the Act, using the statutory guidance.</li>
+<li><strong>Check whether your use is a qualifying use</strong> under the Act, using the section 27 guidance.</li>
 <li><strong>Identify the responsible person.</strong> For an organisation, this also means deciding who the designated senior individual will be if you are in the enhanced tier.</li>
 <li><strong>Start on procedures.</strong> Evacuation, invacuation, lockdown and communication, written down and known to staff. This is the substance of the duty for standard tier premises and the foundation for enhanced tier ones.</li>
 <li><strong>Enhanced tier only: consider measures and documentation.</strong> Work out what is reasonably practicable for your premises and be able to explain why.</li>
 <li><strong>Audit what you already have.</strong> Before buying anything, find out whether the existing CCTV, access control and locking actually work and cover the right areas.</li>
-<li><strong>Watch for the commencement date</strong> rather than working to a date you have seen quoted.</li>
+<li><strong>Get ready to notify the SIA.</strong> You cannot do this until the law starts, but you can gather the details now. Check <a href="https://www.gov.uk/guidance/understanding-martyns-law-and-the-sias-role-as-regulator" rel="noopener noreferrer" target="_blank">the SIA page on GOV.UK</a> for the confirmed date.</li>
 </ol>
 
 <h2>Get a Survey of Your Existing Systems</h2>
@@ -2699,12 +2738,12 @@ export const blogPosts: BlogPost[] = [
 
 <p><a href="/contact">Contact us</a> or call <a href="tel:02045385925">0204 538 5925</a> or 0208 220 4770. We cover all of Essex and Greater London.</p>
 
-<p><em>This article is general guidance based on the Terrorism (Protection of Premises) Act 2025 and the Government's statutory guidance published in April 2026. It is not legal advice, and it is not a substitute for the statutory guidance itself. The implementation timetable may change. For advice on your specific premises, consult a qualified security or legal professional.</em></p>
+<p><em>This article is general guidance based on the Terrorism (Protection of Premises) Act 2025, the Home Office's section 27 guidance published in April 2026 and the Security Industry Authority's section 12 guidance published on 15 December 2026. We last checked it against official sources on 28 December 2026. It is not legal advice, and it is not a substitute for the statutory guidance itself. The start date had not been confirmed when we checked. For advice on your specific premises, consult a qualified security or legal professional.</em></p>
 `,
     faqs: [
       {
         question: "When does Martyn's Law come into force?",
-        answer: "No date has been announced for the duties on premises coming into force. The Terrorism (Protection of Premises) Act 2025 received Royal Assent on 3 April 2025, and the Government committed to an implementation period of at least 24 months from that date before the requirements come into force. Statutory guidance was published in April 2026 and some provisions have been commenced, including those establishing the Security Industry Authority as regulator, but the duties themselves are not yet live. Treat any specific deadline you have been quoted with caution.",
+        answer: "In December 2026 the Security Industry Authority (SIA) said the law was expected to come into force in spring 2027. No exact date had been confirmed when we checked official sources on 28 December 2026. The Act received Royal Assent on 3 April 2025, and the Government committed to at least 24 months before the duties start. The SIA says it will confirm the date beforehand, so check its page on GOV.UK rather than relying on a date quoted elsewhere.",
       },
       {
         question: "Does Martyn's Law mean I have to install CCTV?",
@@ -2720,7 +2759,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Who enforces Martyn's Law?",
-        answer: 'The Security Industry Authority is the regulator for the Terrorism (Protection of Premises) Act 2025. Provisions establishing its regulatory role have been commenced, and it is required to publish guidance on how it will exercise those functions, subject to the approval of the Secretary of State.',
+        answer: 'The Security Industry Authority (SIA) is the regulator. On 15 December 2026 it published its section 12 statutory guidance, which explains how it will regulate, investigate and enforce the Act. Its powers include compliance notices, penalty notices and prosecution, and restriction notices for enhanced tier premises and qualifying events. For minor problems, particularly at standard tier, it may simply point you to published guidance. It will not issue ratings or certificates of compliance.',
       },
       {
         question: "Does installing CCTV for Martyn's Law affect my data protection obligations?",

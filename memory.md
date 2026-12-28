@@ -304,7 +304,9 @@ Priority sequence:
 
 **January plan promised to Jag:** (1) request indexing for the new guide and the six pages still waiting (commercial fire alarm cost guide, Ilford, Dagenham, Redbridge, Harlow, Epping) and report which are picked up; (2) review the selling-a-flat guide's falling clicks; (3) build a fire alarm servicing page once the visits question is answered.
 
-**Next:** operator requests indexing for those seven pages in Search Console; check Gmail for Jag's reply after 30 December.
+**Indexing requested 2026-12-28:** the operator confirmed all seven were submitted in Search Console: `/blog/phone-line-switch-off-burglar-fire-alarms`, `/blog/commercial-fire-alarm-cost-uk-2026`, `/locations/ilford`, `/locations/dagenham`, `/locations/redbridge`, `/locations/harlow`, `/locations/epping`. All seven returned 200, were in the sitemap and had no noindex that day.
+
+**Next:** re-inspect the seven in one to two weeks and report which are picked up in the January report; check Gmail for Jag's reply after 30 December.
 
 ### 2026-11-30: November plan built and merged (PR #29, `3b65b1d`); November report SENT 2026-11-30 (message `1a22be5fda432b72`, thread `1a22bc9c8ed16083`).
 

@@ -13,6 +13,536 @@ export interface BlogPost {
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'phone-line-switch-off-burglar-fire-alarms',
+    title: 'Will Your Alarm Still Work After the Phone Line Switch-Off?',
+    metaTitle: 'PSTN Switch-Off: Will Your Burglar or Fire Alarm Still Work?',
+    description: 'How the UK phone line (PSTN) switch-off affects burglar and fire alarms: which types are affected, how to check yours, who to call and what can replace the line.',
+    datePublished: '2026-12-28',
+    dateModified: '2026-12-28',
+    keywords: [
+      'pstn switch off burglar alarm',
+      'pstn switch off fire alarm',
+      'will my burglar alarm work after the landline switch off',
+      'phone line switch off alarm',
+      'landline switch off house alarm',
+      'digital phone line burglar alarm',
+      'monitored alarm pstn',
+      'fire alarm monitoring pstn switch off',
+      'bt redcare closure',
+      'do i need a landline for a house alarm',
+      'dual path signalling',
+    ],
+    wordCount: 2568,
+    content: `
+<p><strong>It depends on how your alarm calls for help.</strong> If it only sounds a siren, the phone line switch-off does not affect it. If it sends alerts through an app or a mobile SIM, those alerts do not use the old phone network either. If it uses a landline to ring you or a monitoring centre, it may stop getting through, and you need to check it with your alarm company.</p>
+
+<p>If you do not know which type you have, this guide shows you how to find out, who to call and what can replace a phone line. It covers homes, rented property and small business premises, with a separate section on monitored fire alarms.</p>
+
+<h2>What Is Closing, and When</h2>
+
+<p>The UK's old analogue phone network is called the Public Switched Telephone Network, or PSTN. Openreach, which runs the network used by BT and many other phone providers, set <a href="https://www.openreach.com/big-switch-off" rel="noopener noreferrer" target="_blank">31 January 2027</a> as the date for closing it. Phone calls move to digital lines that run over a broadband connection. Some older web pages and leaflets still say December 2025. That date was replaced.</p>
+
+<p>Three details matter if you have an alarm:</p>
+
+<ul>
+<li><strong>Your own line may change before the network closes.</strong> Phone providers have been moving customers over in stages. For your alarm, the date that counts is the day your line changes.</li>
+<li><strong>Not every leftover line stops on the closing date.</strong> Openreach says lines that have not been moved may go onto a temporary service called EVAc. It carries basic voice calls for a limited time, and <a href="https://www.datacenterdynamics.com/en/news/openreach-issues-warning-over-januarys-pstn-switch-off/" rel="noopener noreferrer" target="_blank">places on it are limited and cost more</a>. It is a voice-only service, so do not rely on it for an alarm signal.</li>
+<li><strong>Not every provider uses the Openreach network.</strong> Virgin Media O2 has its own phone network. In December 2026 <a href="https://www.ofcom.org.uk/phones-and-broadband/landline-phones/future-of-landline-calls" rel="noopener noreferrer" target="_blank">Ofcom said</a> it also planned to retire that network but had not set a date.</li>
+</ul>
+
+<h2>Which Alarms Are Affected</h2>
+
+<p>What matters is the route the alarm uses to tell someone, not its age or make.</p>
+
+<table>
+<thead>
+<tr><th>Type of alarm</th><th>How it calls for help</th><th>Affected?</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Bell-only</strong></td><td>Sounds a siren at the property. Nobody is contacted.</td><td>No. It sends nothing over a phone line.</td></tr>
+<tr><td><strong>Speech dialler on a landline</strong></td><td>Rings or texts a list of people through the phone line.</td><td>Yes. Check it before your line changes, or now if it already has.</td></tr>
+<tr><td><strong>App-based</strong></td><td>Sends alerts through your broadband, a SIM card or both.</td><td>Not directly. If you are sent a new router, the alarm may need connecting to it.</td></tr>
+<tr><td><strong>SIM-based</strong></td><td>Calls, texts or signals over the mobile network.</td><td>Not by this change. Ask whether it relies on 2G, which is closing later.</td></tr>
+<tr><td><strong>Monitored burglar alarm</strong></td><td>Signals an Alarm Receiving Centre (ARC) by phone line, internet, mobile or a mix.</td><td>Yes, if any part of the route is a phone line.</td></tr>
+<tr><td><strong>Monitored fire alarm</strong></td><td>Signals an ARC in the same ways.</td><td>Yes, if any part of the route is a phone line.</td></tr>
+</tbody>
+</table>
+
+<p>Some monitored alarms use a SIM card as the main route and a phone line as the back-up. After the change an alarm like that can carry on signalling while its second route has gone, so ask about both.</p>
+
+<h2>How to Tell Which Type You Have</h2>
+
+<ol>
+<li><strong>Look at your paperwork.</strong> Check the installation certificate, specification or monitoring contract for the words "bell-only", "speech dialler", "digital communicator", "PSTN", "IP", "GSM" or "dual path". "Digital communicator" sounds modern, but it often means a unit that dials out over a phone line.</li>
+<li><strong>Ask what happens when it goes off.</strong> If nobody has ever been rung, texted or alerted, it is probably bell-only. If you pay a yearly or monthly monitoring charge, it signals to a monitoring centre.</li>
+<li><strong>Look for a phone cable.</strong> A cable running from the alarm panel to a phone socket suggests it uses the landline. Look only at what is visible. Do not open the panel, because it has mains wiring inside and opening it can set off the alarm.</li>
+<li><strong>Check your phone bill.</strong> A line you pay for and never use may be there for the alarm. Find out before you cancel it.</li>
+<li><strong>Ask your alarm company.</strong> This is the only way to be certain.</li>
+</ol>
+
+<h2>What to Ask Your Alarm Company and Phone Provider</h2>
+
+<p>Speak to both. GOV.UK points out that <a href="https://www.gov.uk/guidance/uk-transition-from-analogue-to-digital-landlines" rel="noopener noreferrer" target="_blank">phone providers will not know which devices are connected</a> to their lines, and your alarm company may not know that your line is changing.</p>
+
+<h3>Your alarm company</h3>
+
+<ul>
+<li>Does my alarm signal by phone line, internet, mobile or a mix? Is a phone line used as a back-up route?</li>
+<li>Has this signalling equipment been shown to work on a digital phone line?</li>
+<li>If it uses a SIM card, does it depend on 2G? The UK's mobile networks plan to <a href="https://www.fia.uk.com/news/blogs/government-urges-fire-industry-to-prepare-for-2g-switch-off.html" rel="noopener noreferrer" target="_blank">close 2G between 2029 and 2030</a>.</li>
+<li>If the signal fails, who is told, and how quickly?</li>
+<li>What still works in a power cut, and for how long?</li>
+<li>Can you change only the signalling part, or does the whole alarm need replacing? The National Security Inspectorate (NSI) advises getting <a href="https://www.nsi.org.uk/your-home/uk-transition-from-analogue-to-digital-landlines/" rel="noopener noreferrer" target="_blank">a detailed quote that explains why any change is needed</a>.</li>
+</ul>
+
+<h3>Your phone provider</h3>
+
+<ul>
+<li>Has my line already been changed? If not, what is the date?</li>
+<li>There is an alarm on this line. Can you note that, and hold the change until it has been checked?</li>
+<li>Will my extension sockets still work afterwards?</li>
+<li>What back-up do you offer for a power cut?</li>
+</ul>
+
+<p>Ofcom's advice is to tell your provider about a security alarm <strong>before</strong> the line is changed. If you have no broadband, ask about a landline-only service. GOV.UK says some providers offer one as a stopgap until 2030 or until a digital option is available, whichever is sooner.</p>
+
+<h2>What Happens If You Do Nothing</h2>
+
+<p>An alarm that relies on a phone line can lose its connection without looking any different. It may still set, unset and sound its siren as usual. The part that has failed is the call to you or the monitoring centre, and you may only find out when it is needed.</p>
+
+<p>NSI warned alarm companies about this in <a href="https://members.nsi.org.uk/document/tb-0061-preparations-for-pstn-to-all-ip-communications-network-migration/" rel="noopener noreferrer" target="_blank">a 2021 technical bulletin</a>. Many digital communicators are not checked for a lost connection, so the first sign of a failure could come after a break-in.</p>
+
+<p>There may be an insurance problem too. A <a href="https://nsi.org.uk/wp-content/uploads/2012/06/all-ip-switch-off.pdf" rel="noopener noreferrer" target="_blank">leaflet from the British Security Industry Association</a> says that if you told your insurer the alarm is monitored and it fails because nothing was done, your cover could be invalid. Our guide to <a href="/blog/insurance-approved-burglar-alarms-uk-2026">insurance-approved burglar alarms</a> explains what insurers usually ask for.</p>
+
+<h3>If your line has already changed</h3>
+
+<p>Do not take silence as proof that the alarm is working. Ask your alarm company to help you send a test signal, and get confirmation that the monitoring centre or your named contacts received it. If the panel shows a line or communication fault, report it straight away.</p>
+
+<h2>Why Having Broadband Is Not Enough</h2>
+
+<p>Having broadband does not move your alarm onto it. There are three common gaps:</p>
+
+<ul>
+<li><strong>The alarm may still be wired to the old socket.</strong> With many digital phone services, the phone plugs into the router. NSI's bulletin says extension wiring can be disconnected in the change, and the alarm with it.</li>
+<li><strong>Plugging the alarm into the router may not work.</strong> Digital phone lines are designed for voices. The Fire Industry Association (FIA) says correct transmission of alarm messages over them <a href="https://www.fia.uk.com/static/f8aba780-3fde-4c69-9add264c56ac8583/Guidance-Document-Objective-5-Guidance-on-PSTN-phase-out-All-IP-02-22.pdf" rel="noopener noreferrer" target="_blank">cannot be guaranteed</a>.</li>
+<li><strong>The alarm may not have the right equipment.</strong> To use broadband directly, it needs a signalling unit made for the internet, set up and tested with whoever receives the signal.</li>
+</ul>
+
+<h2>Power Cuts</h2>
+
+<p>The old phone network sent a small amount of power down the line, so a basic corded phone worked in a power cut. Digital lines do not. The router and the phone need mains power or a back-up.</p>
+
+<p>Your alarm and your router are separate here. NSI says all intruder and fire alarm systems have standby power, and that the battery keeps most of them running for <a href="https://www.nsi.org.uk/question/what-happens-if-there-is-a-power-cut/" rel="noopener noreferrer" target="_blank">at least 12 hours, or 8 hours on older systems</a>. So the alarm can still detect and sound its siren. If it signals through a router that has lost power, the message will not get out.</p>
+
+<p>Two things help: a back-up battery for the router, or an alarm that can also signal over the mobile network. If you depend on your landline and have no working mobile or signal, Ofcom says your provider must offer a free back-up that lasts at least one hour. That is there so you can call the emergency services. Do not assume it will keep your alarm connected.</p>
+
+<h2>What Can Replace the Phone Line</h2>
+
+<p>You may not need a new alarm. NSI says some systems will not be affected and others may carry on with minor changes. Where the signalling does need replacing, these are the general options:</p>
+
+<ul>
+<li><strong>Internet signalling (often called IP).</strong> The alarm signals through your router. It depends on the router having power, and a new router or changed settings can interrupt it.</li>
+<li><strong>Mobile signalling.</strong> The alarm uses its own SIM card, so it does not depend on your router. It needs a reliable signal where the unit is fitted. Ask for equipment that does not rely on 2G.</li>
+<li><strong>Dual-path signalling.</strong> The alarm has two routes, usually internet and mobile, so one can carry the signal if the other fails. The two must be independent. The FIA warns that <a href="https://www.fia.uk.com/static/535670e5-e25e-4d01-8841b56bbba425b1/Guidance-on-connection-to-an-ARC.pdf" rel="noopener noreferrer" target="_blank">two routes through the same local network can fail together</a>.</li>
+<li><strong>The phone port on the router.</strong> Some alarms work when plugged in here. BT suggests it for <a href="https://www.bt.com/help/home-phone/digital-voice-fix-a-problem/digital-voice-why-is-my-burglar-alarm-or-health-pendant-showing" rel="noopener noreferrer" target="_blank">alarms that are not monitored or maintained by a company</a>. Test it before you rely on it, and remember that it stops when the router loses power.</li>
+</ul>
+
+<p>Before you choose, check what your insurance policy and any police response agreement require. They may specify a type of signalling.</p>
+
+<h3>If you have BT Redcare</h3>
+
+<p>BT Redcare was a widely used alarm signalling service. BT says it <a href="https://business.forums.bt.com/t5/What-s-new/Our-Redcare-service-has-now-closed/td-p/96047" rel="noopener noreferrer" target="_blank">had closed all Redcare services as of 15 December 2025</a>. The newer Redcare products moved to a company called AddSecure, which <a href="https://www.addsecure.com/alarm-signalling/bt-redcare-closure/" rel="noopener noreferrer" target="_blank">says</a> those units still work but older Redcare Secure, Classic and GSM units do not. If your paperwork mentions Redcare, ask your alarm company which one you have and whether it is still signalling.</p>
+
+<h2>Monitored Fire Alarms in Business Premises</h2>
+
+<p>The switch-off does not stop a fire alarm detecting a fire or sounding in the building. What is at risk is the signal to the monitoring centre, which matters most when the building is empty.</p>
+
+<p>In October 2026 <a href="https://www.datacenterdynamics.com/en/news/openreach-issues-warning-over-januarys-pstn-switch-off/" rel="noopener noreferrer" target="_blank">Openreach said</a> about one million copper phone lines were still in use, 300,000 of them in business premises, and named fire alarm communication panels among the systems affected. It has also warned that <a href="https://www.openreach.com/news/critical-services-at-risk-as-openreach-sounds-final-warning-on-legacy-business-lines" rel="noopener noreferrer" target="_blank">ISDN and multiline services cannot move to EVAc</a>. These are older types of business line, and a fire alarm may be connected to one that nobody has thought about for years.</p>
+
+<p>If you are the Responsible Person for the premises, you have to keep fire safety measures in efficient working order. <a href="https://www.hwfire.org.uk/advice/business-fire-safety/pstn-switch-off-is-your-business-ready/" rel="noopener noreferrer" target="_blank">Hereford and Worcester Fire and Rescue Service</a> advises Responsible Persons to seek assurance from their fire alarm and monitoring providers. In practice:</p>
+
+<ol>
+<li>List every phone line the business pays for and what is connected to it. Include lift emergency phones, door entry and the burglar alarm.</li>
+<li>Ask your fire alarm company to confirm in writing how the system signals and whether any part of it uses a phone line.</li>
+<li>Ask how a lost connection is reported, and how quickly. The FIA notes that with some types of signalling it can take up to 25 hours for a fault to be known.</li>
+<li>After any change to the phone line, broadband or router, test the signal with the monitoring centre and record the result in the fire alarm log book.</li>
+<li>Make sure staff know who calls 999 if there is a fire, and that nobody assumes the monitoring centre has already done it. This matters in London: <a href="https://www.london-fire.gov.uk/safety/the-workplace/automatic-fire-alarms/afa-policy/" rel="noopener noreferrer" target="_blank">London Fire Brigade does not attend automatic fire alarms between 7am and 8.30pm</a> unless someone calls to confirm there is a fire. Some types of building are exempt.</li>
+</ol>
+
+<p>If you find that the alarm is no longer signalling, tell your fire alarm company, whoever is responsible for fire safety and your insurer. Review how a fire would be reported when the building is empty until it is fixed. Our <a href="/blog/fire-alarm-panel-fault-guide-by-make">fire alarm panel fault guide</a> covers what to do if the panel shows a fault.</p>
+
+<h2>FAQs</h2>
+
+<h3>Will my burglar alarm work after the landline switch-off?</h3>
+
+<p>It will if it does not use a phone line to call for help. A bell-only alarm still sounds its siren, and app or SIM-based alerts do not use the old phone network. An alarm that rings you or a monitoring centre over a landline may stop getting through once your line changes. Ask your alarm company how yours signals, then ask for a test after any change.</p>
+
+<h3>Do I need a landline for a house alarm?</h3>
+
+<p>No. A bell-only alarm does not need any connection, and other alarms can send alerts through broadband or a mobile SIM. If your alarm uses a landline now, do not cancel the line until your alarm company has confirmed what will replace it.</p>
+
+<h3>Do house alarms work when the power is out?</h3>
+
+<p>Usually, for a limited time. The National Security Inspectorate says a standby battery keeps most systems running for at least 12 hours, or 8 hours on older ones. Batteries wear out, so have yours checked at each service. The alarm can still sound, but alerts sent through your broadband will stop if the router has no power, unless the alarm has a mobile back-up.</p>
+
+<h3>I have broadband. Does that mean my alarm is ready?</h3>
+
+<p>Not by itself. The alarm may still be wired to an old phone socket, or may use equipment that was only designed for the old network. Ask your alarm company whether it signals over the internet, and to test that the signal arrives.</p>
+
+<h3>Will a monitored fire alarm still work after the PSTN switch-off?</h3>
+
+<p>It will still detect a fire and sound in the building. If it reaches the monitoring centre over a phone line, that signal may not get through. Ask your fire alarm company to confirm in writing how it signals, and test it with the monitoring centre after any change to the line, broadband or router.</p>
+
+<h3>What if I miss the switch-off date?</h3>
+
+<p>Contact your alarm company and phone provider as soon as you can. Openreach says lines that were not moved by 31 January 2027 may go onto a temporary voice service or lose service altogether. Until your alarm has been tested, assume that it may not be able to call for help.</p>
+
+<h2>Ask Us About Your Alarm</h2>
+
+<p>J&amp;L Security installs and maintains <a href="/services/burglar-alarms">burglar alarms</a> and <a href="/services/fire-alarms">fire alarms</a> across Essex and Greater London. We can take over most existing systems, and we offer monitoring through Alarm Receiving Centre partners.</p>
+
+<p>If you have a question about your existing alarm, call <a href="tel:02045385925">0204 538 5925</a> or <a href="tel:02082204770">0208 220 4770</a>, or <a href="/contact">send us a message</a>. It helps to have the make of the panel, the name of the company that maintains it and any monitoring paperwork to hand.</p>
+
+<p><em>This is general guidance, checked against the linked sources on 28 December 2026. Your alarm company and phone provider can confirm what applies to your alarm and your line.</em></p>
+`,
+    faqs: [
+      {
+        question: 'Will my burglar alarm work after the landline switch-off?',
+        answer: 'It will if it does not use a phone line to call for help. A bell-only alarm still sounds its siren, and app or SIM-based alerts do not use the old phone network. An alarm that rings you or a monitoring centre over a landline may stop getting through once your line changes. Ask your alarm company how yours signals, then ask for a test after any change.',
+      },
+      {
+        question: 'Do I need a landline for a house alarm?',
+        answer: 'No. A bell-only alarm does not need any connection, and other alarms can send alerts through broadband or a mobile SIM. If your alarm uses a landline now, do not cancel the line until your alarm company has confirmed what will replace it.',
+      },
+      {
+        question: 'Do house alarms work when the power is out?',
+        answer: 'Usually, for a limited time. The National Security Inspectorate says a standby battery keeps most systems running for at least 12 hours, or 8 hours on older ones. Batteries wear out, so have yours checked at each service. The alarm can still sound, but alerts sent through your broadband will stop if the router has no power, unless the alarm has a mobile back-up.',
+      },
+      {
+        question: 'I have broadband. Does that mean my alarm is ready?',
+        answer: 'Not by itself. The alarm may still be wired to an old phone socket, or may use equipment that was only designed for the old network. Ask your alarm company whether it signals over the internet, and to test that the signal arrives.',
+      },
+      {
+        question: 'Will a monitored fire alarm still work after the PSTN switch-off?',
+        answer: 'It will still detect a fire and sound in the building. If it reaches the monitoring centre over a phone line, that signal may not get through. Ask your fire alarm company to confirm in writing how it signals, and test it with the monitoring centre after any change to the line, broadband or router.',
+      },
+      {
+        question: 'What if I miss the switch-off date?',
+        answer: 'Contact your alarm company and phone provider as soon as you can. Openreach says lines that were not moved by 31 January 2027 may go onto a temporary voice service or lose service altogether. Until your alarm has been tested, assume that it may not be able to call for help.',
+      },
+    ],
+  },
+  {
+    slug: 'hmo-fire-alarm-requirements-bs5839',
+    title: 'Fire Alarm Requirements for HMO Landlords: BS 5839 Explained',
+    metaTitle: 'HMO Fire Alarm Requirements: BS 5839 Guide (2026)',
+    description: 'HMO fire alarm requirements by storey: Grade D1 LD2 for most one and two storey HMOs, Grade A for larger ones. BS 5839-6 grades, costs and licensing.',
+    datePublished: '2026-04-07',
+    dateModified: '2026-11-30',
+    keywords: ['HMO fire alarm requirements', 'BS 5839-6', 'BS 5839-1', 'fire alarm HMO landlord', 'fire alarm servicing requirements', 'HMO fire alarm cost', 'Grade D1 HMO', 'Grade A HMO fire alarm'],
+    wordCount: 3918,
+    content: `
+<p>A House in Multiple Occupation (HMO) is a property rented to three or more tenants forming two or more separate households who share facilities such as a kitchen or bathroom. Under UK law, HMO landlords must install and maintain a fire alarm system that meets the relevant British Standard. For HMOs that is BS 5839-6, the standard for domestic premises: smaller HMOs normally have mains-powered Grade D1 alarms, and larger HMOs need a panel-controlled Grade A system in their communal areas, designed to BS 5839-1. The specific system category and grade required depends on the property layout, the number of storeys, the number of occupants, and the conditions set by your local authority's licensing team.</p>
+
+<p>This guide explains what BS 5839-6 recommends for HMOs, what the different system categories and grades mean, and what landlords must do to stay compliant.</p>
+
+<h2>HMO Fire Alarm Requirements at a Glance</h2>
+
+<ul>
+<li><strong>One- or two-storey HMO, no floor larger than 200 square metres:</strong> BS 5839-6 recommends a Grade D1 system, Category LD2, in existing premises, and Category LD1 where the HMO is new or materially altered. Grade D1 means mains-powered, interlinked smoke and heat alarms with sealed backup batteries.</li>
+<li><strong>Three or more storeys:</strong> typically a panel-controlled Grade A system, the same type of fire alarm used in commercial buildings, especially where the council's licence schedule specifies it.</li>
+<li><strong>Any HMO:</strong> the local authority's licence conditions and the fire risk assessment decide the final specification, so check them before choosing a system. The sections below explain each grade and category in detail.</li>
+</ul>
+
+<h2>Why Fire Alarms in HMOs Are Different</h2>
+
+<p>A standard domestic smoke alarm (the type you buy from a hardware shop and screw to the ceiling) is designed for a single household where everyone knows each other and can alert one another. In an HMO, the situation is fundamentally different: tenants may sleep with their doors closed, may not know each other, and may not hear an alarm sounding in another part of the building.</p>
+
+<p>This is why BS 5839-6, the domestic standard that covers HMOs, recommends a higher level of protection for an HMO than for an owner-occupied home, and why larger HMOs may need a panel-controlled Grade A system. The system must detect a fire wherever it starts, sound an alarm loud enough to wake everyone in the building, and be professionally installed and maintained.</p>
+
+<h2>BS 5839-6: System Categories</h2>
+
+<p>BS 5839-6, the standard for domestic premises including HMOs, defines several categories of fire detection system. The category determines where detectors are placed and what they are designed to protect. For HMOs, the three relevant categories are LD1, LD2, and LD3.</p>
+
+<h3>Category LD3: Escape Route Protection</h3>
+
+<p>LD3 is the minimum level of protection. Detectors are installed only on escape routes: hallways, landings, and stairwells. The purpose is to detect a fire that could block the escape route and give occupants enough warning to evacuate.</p>
+
+<ul>
+<li><strong>Where detectors go:</strong> entrance hallways, landings, stairwells</li>
+<li><strong>When it is acceptable:</strong> the current (2019) edition of BS 5839-6 accepts LD3 as a minimum only in existing owner-occupied homes of up to two storeys. For one- and two-storey HMOs with no floor larger than 200 square metres it recommends LD2 in existing premises and LD1 where the HMO is new or materially altered. Some local authorities accept LD3 for smaller, lower-risk HMOs (typically two-storey properties with fewer than five tenants), though this is becoming less common</li>
+<li><strong>Limitations:</strong> does not detect fires that start in rooms, only on escape routes</li>
+</ul>
+
+<h3>Category LD2: Escape Route Plus High-Risk Rooms</h3>
+
+<p>LD2 covers the escape routes, as LD3 does, plus the rooms and areas that present a high fire risk to occupants. BS 5839-6 names any kitchen and the principal habitable room, usually the living room. The kitchen takes a heat detector rather than a smoke detector, to avoid false alarms from cooking, and the principal habitable room takes a smoke detector. Any other room that the fire risk assessment identifies as high risk is added to the list.</p>
+
+<ul>
+<li><strong>Where detectors go:</strong> escape routes plus any kitchen, the principal habitable room, and any other room identified as high risk</li>
+<li><strong>When it is required:</strong> this is the most commonly specified category for HMOs, and BS 5839-6 recommends Grade D1, Category LD2 for existing one- and two-storey HMOs with no floor larger than 200 square metres. Most local authority licensing conditions require LD2 as a minimum.</li>
+</ul>
+
+<h3>Category LD1: Full Coverage</h3>
+
+<p>LD1 provides the highest level of protection. Detectors are installed in every room except bathrooms, shower rooms, and WCs. This means coverage of all bedrooms, kitchens, living rooms, storage areas, and escape routes.</p>
+
+<ul>
+<li><strong>Where detectors go:</strong> every habitable room, every escape route, and every storage area</li>
+<li><strong>When it is required:</strong> larger HMOs (typically three or more storeys, or those with five or more tenants), properties where the fire risk assessment identifies higher risk, and any HMO where the local authority specifically requires it</li>
+</ul>
+
+<p>When in doubt, LD1 is the safest option. The additional cost of full coverage compared to LD2 is relatively modest, and it provides substantially better protection for your tenants.</p>
+
+<h2>BS 5839-6: System Grades</h2>
+
+<p>As well as the category (where detectors go), BS 5839-6 specifies the grade (what type of equipment is used and how it is powered). Since the 2019 edition the grades are A, C, D1, D2, F1 and F2; Grades B and E were removed. The main grades relevant to HMOs are:</p>
+
+<h3>Grade A</h3>
+
+<p>A Grade A system uses a fire alarm panel, dedicated wiring, and separate detectors and sounders, with the equipment conforming to BS EN 54. This is a full conventional or addressable fire alarm system, the same type used in commercial buildings. The panel provides zone information, fault monitoring, and a fire log.</p>
+
+<ul>
+<li><strong>Required for:</strong> larger HMOs (typically three or more storeys), mandatory licensing HMOs with five or more tenants, and any property where the local authority specifies it</li>
+<li><strong>Cost:</strong> typically £1,500 to £4,000 depending on property size</li>
+<li><strong>Advantages:</strong> full fault monitoring, zone identification, meets all licensing conditions, can be connected to an ARC for remote monitoring</li>
+</ul>
+
+<h3>Grade D</h3>
+
+<p>A Grade D system uses mains-powered smoke and heat alarms, each with its own backup battery in case of power failure. There are two versions: in Grade D1 the backup battery is sealed and tamper-proof, and in Grade D2 it is user-replaceable. There is no fire alarm panel. Where more than one alarm is fitted they are interlinked, by wiring or by radio, so that when one triggers, they all sound.</p>
+
+<ul>
+<li><strong>Required for:</strong> smaller HMOs (typically two-storey, fewer than five tenants) where the local authority accepts this grade</li>
+<li><strong>Cost:</strong> typically £400 to £1,200 depending on the number of detectors</li>
+<li><strong>Limitations:</strong> no central panel, no fault monitoring, no zone information, may not meet the licensing conditions for larger HMOs</li>
+</ul>
+
+<p>Many landlords install Grade D systems to save money, only to find that their local authority requires a Grade A system for licensing. Always check your licensing conditions before choosing a system grade. If you are letting in Essex or East London, our local teams in <a href="/fire-alarm-installation/brentwood">Brentwood</a> and the wider <a href="/locations/romford">Romford</a> area regularly survey HMOs and confirm the correct grade against the relevant council's licence schedule before installation. We cover HMOs across Essex and East London, including <a href="/locations/ilford">Ilford</a>, <a href="/locations/redbridge">Redbridge</a>, <a href="/locations/dagenham">Dagenham</a>, <a href="/locations/harlow">Harlow</a> and <a href="/locations/epping">Epping</a>.</p>
+
+<h2>BS 5839-6 Grades and Categories: Comparison Table</h2>
+
+<p>BS 5839-6 is the British Standard for fire detection and fire alarm systems in domestic premises, including most HMOs. It defines a system using two attributes: a <strong>grade</strong> (the type of equipment: A, C, D1, D2, F1 or F2, since the 2019 edition removed Grades B and E) and a <strong>category</strong> (the scope of coverage, LD1 to LD3 for life safety, or PD for property protection). The table below summarises the grades and categories most commonly specified for HMOs.</p>
+
+<table>
+<thead>
+<tr>
+<th>Grade or Category</th>
+<th>System type</th>
+<th>Where required</th>
+<th>Typical install cost range<sup>1</sup></th>
+<th>Monitoring required</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Grade A</strong></td>
+<td>Full BS 5839-1 style fire alarm panel with dedicated wiring, commercial-grade detectors, sounders, manual call points, and standby power supply</td>
+<td>Larger HMOs (typically 3+ storeys, 5+ occupants), licensed HMOs where the council schedule specifies Grade A, or any property identified as higher-risk by the fire risk assessment</td>
+<td>From ~£800 (small system) to £2,500+ installed for a typical HMO; up to £4,000+ for larger properties</td>
+<td>Optional, can connect to an Alarm Receiving Centre (ARC) for remote monitoring</td>
+</tr>
+<tr>
+<td><strong>Grade D1</strong></td>
+<td>Mains-powered interlinked detectors, each with a tamper-proof, sealed-in standby battery (typically a 10-year sealed lithium cell)</td>
+<td>Most modern HMOs that the council accepts for Grade D rather than Grade A; BS 5839-6 recommends Grade D1 for most rented homes and for one- and two-storey HMOs</td>
+<td>From ~£150 supply-only for detectors; typical installed cost £350 to £900 for a 5-bedroom HMO depending on detector count and cable runs</td>
+<td>No (standalone)</td>
+</tr>
+<tr>
+<td><strong>Grade D2</strong></td>
+<td>Mains-powered interlinked detectors with a user-replaceable standby battery</td>
+<td>Permitted in some HMOs where the council schedule does not insist on D1; less common in new installations because the replaceable battery introduces a maintenance liability</td>
+<td>Similar to Grade D1, slightly lower equipment cost; typically £300 to £800 installed</td>
+<td>No (standalone)</td>
+</tr>
+<tr>
+<td><strong>Category LD1</strong></td>
+<td>Detection in <em>all</em> rooms and circulation areas (excluding bathrooms, shower rooms, and WCs). Combine with a grade (typically D1 or A).</td>
+<td>Highest-risk HMOs and any property where the fire risk assessment identifies LD1 as appropriate. Often required for larger or shared-cooking HMOs.</td>
+<td>Reflected in detector count: a 5-bed HMO under LD1 needs 7 to 10 detectors, adding £30 to £60 per detector to the base install</td>
+<td>Determined by grade</td>
+</tr>
+<tr>
+<td><strong>Category LD2</strong></td>
+<td>Detection on escape routes plus rooms presenting a high fire risk: any kitchen and the principal habitable room, plus any other room the risk assessment identifies. Combine with a grade.</td>
+<td>The most commonly specified category for licensable HMOs across England</td>
+<td>Mid-range: typically 5 to 8 detectors for a 5-bed HMO</td>
+<td>Determined by grade</td>
+</tr>
+<tr>
+<td><strong>Category LD3</strong></td>
+<td>Detection on escape routes only (hallways, landings, stairwells). Combine with a grade.</td>
+<td>Smaller, lower-risk HMOs where the council schedule accepts it. Becoming less common: the current edition of BS 5839-6 accepts LD3 as a minimum only in existing owner-occupied homes of up to two storeys.</td>
+<td>Lowest detector count, smallest install cost</td>
+<td>Determined by grade</td>
+</tr>
+</tbody>
+</table>
+
+<p><sup>1</sup> Cost ranges are indicative, based on typical Essex and Greater London installations carried out by J&L Security from 2024 to 2026, supply and installed inclusive of VAT. They assume a standard property layout, accessible cable routes, and no significant making-good or remedial electrical work. Final costs depend on detector count, number of floors, cable runs, and the condition of any existing wiring. <a href="/contact">Book a site survey</a> for a fixed-price quotation against your specific property.</p>
+
+<h2>What Does an HMO Fire Alarm System Cost?</h2>
+
+<p>Pricing for HMO fire alarm systems is one of the most common questions landlords ask. The honest answer is that it depends on the grade, the category, the property layout, and the number of detectors required. The figures below are indicative ranges drawn from typical installations across Essex and Greater London. Use them for budgeting only; your actual quote will be based on a site survey.</p>
+
+<h3>Typical 5-Bedroom HMO (Grade D1, Category LD2 or LD3)</h3>
+
+<p>For a standard 5-bedroom HMO that the council accepts under Grade D1 with a Category LD2 or LD3 layout (interlinked mains-powered detectors with sealed lithium batteries on escape routes and in higher-risk rooms), you should budget approximately <strong>£350 to £600 installed</strong>. This typically includes:</p>
+
+<ul>
+<li>5 to 8 interlinked detectors (smoke, heat, and CO as appropriate)</li>
+<li>First-fix and second-fix wiring</li>
+<li>Commissioning, testing, and a handover certificate suitable for the council licence file</li>
+<li>VAT</li>
+</ul>
+
+<h3>Larger HMO Requiring Grade A (3+ storeys, 5+ occupants, or licence-specified)</h3>
+
+<p>For a larger HMO where the council schedule or fire risk assessment requires a Grade A panel-controlled system, expect a typical installed cost of <strong>£1,200 to £2,500 installed</strong> for most properties, rising above £4,000 for larger or more complex sites. This includes:</p>
+
+<ul>
+<li>A conventional or addressable fire alarm control panel with standby battery</li>
+<li>Optical smoke detectors, heat detectors, and manual call points</li>
+<li>Sounders or sounder-beacons sized to the property</li>
+<li>Dedicated fire-alarm cable (FP200 or equivalent)</li>
+<li>Commissioning, testing, log book, and a BAFE-compliant handover certificate</li>
+</ul>
+
+<h3>Annual Servicing</h3>
+
+<p>Panel-controlled Grade A systems in HMOs are serviced twice a year, following BS 5839-1. For Grade D systems, an annual inspection by a competent person is good practice, and HMO licences often require it. <strong>Annual servicing typically starts from around £120 per year</strong> for a small Grade D HMO, rising to £180 to £300 per year for a Grade A system, depending on detector count and travel.</p>
+
+<p><em>Pricing note: these are indicative ranges based on representative Essex and Greater London installations. Exact costs depend on property layout, number of floors, number of detectors, cable accessibility, and any remedial electrical work. J&L Security provides <a href="/contact">site surveys</a> with fixed-price quotations before any work is committed.</em></p>
+
+<h2>Servicing Requirements</h2>
+
+<p>BS 5839-1 requires that panel-controlled fire alarm systems are serviced at regular intervals. For an HMO with a panel-controlled Grade A system, the key requirements are:</p>
+
+<h3>6-Monthly Professional Servicing</h3>
+
+<p>A qualified fire alarm engineer must service the system at least every six months. The 2025 update to BS 5839-1 introduced a degree of flexibility, allowing a window of 5 to 7 months between visits, but the principle remains: two professional services per year.</p>
+
+<p>During a service visit, the engineer will test every detector and sounder, check battery condition and replace if necessary, inspect all wiring and connections, test the fire alarm panel (Grade A systems), clean detectors, and record all findings in the fire alarm log book.</p>
+
+<h3>Weekly Testing</h3>
+
+<p>The responsible person (usually the landlord or their managing agent) must conduct a weekly test of the fire alarm system. This involves activating a manual call point (or test button on a detector) and confirming that the alarm sounds throughout the building. The test should be recorded in the log book with the date, time, and result. Grade D mains-powered alarms should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms.</p>
+
+<h3>Record Keeping</h3>
+
+<p>A fire alarm log book must be maintained for every HMO. It should record all service visits and their findings, weekly test results, any faults and the actions taken to resolve them, and any false alarms and their cause. If the panel is currently showing a fault, our guide to <a href="/blog/fire-alarm-panel-fault-guide-by-make">fire alarm panel faults by make</a> covers what to record and when it needs an engineer that day. Local authority inspectors will ask to see this log book during licensing inspections.</p>
+
+<h2>The Regulatory Reform (Fire Safety) Order 2005</h2>
+
+<p>The Regulatory Reform (Fire Safety) Order 2005 (commonly called the Fire Safety Order or FSO) applies to the common parts of HMOs: hallways, landings, stairwells, and shared kitchens and living areas. Under the FSO, the responsible person (the landlord) must carry out a fire risk assessment of the common parts, implement the findings of the risk assessment (which typically includes the fire alarm system), keep the risk assessment under review and update it if circumstances change, and maintain all fire safety measures in good working order.</p>
+
+<p>The grade and category of fire alarm system are set by the <a href="/services/fire-risk-assessments">fire risk assessment</a> and, for a licensable HMO, the council's licensing schedule.</p>
+
+<h2>Local Authority Licensing Conditions</h2>
+
+<p>If your HMO requires a licence (mandatory for properties with five or more tenants forming two or more households in England), the licence conditions will specify the fire alarm requirements. These vary by local authority, but common conditions include:</p>
+
+<ul>
+<li>A fire alarm system designed to BS 5839-1, to a category and grade specified in the fire risk assessment</li>
+<li>Installation by a competent person (many local authorities require an SSAIB or BAFE registered installer)</li>
+<li>6-monthly servicing by a competent fire alarm engineer, with service certificates retained</li>
+<li>A fire alarm log book maintained on the premises</li>
+<li>Emergency lighting on escape routes</li>
+</ul>
+
+<p>Failure to comply with licence conditions is a criminal offence and can result in prosecution, unlimited fines, or a banning order preventing you from letting property.</p>
+
+<h2>Common Mistakes Landlords Make</h2>
+
+<p>Based on our experience installing and servicing fire alarm systems in HMOs across Essex and London, the most common mistakes are:</p>
+
+<ul>
+<li><strong>Installing the wrong grade:</strong> fitting Grade D interlinked detectors when the licensing conditions require Grade A. This often means the entire system needs replacing.</li>
+<li><strong>Missing servicing deadlines:</strong> letting the 6-monthly service lapse. Local authorities can and do check service records during inspections.</li>
+<li><strong>No log book:</strong> failing to maintain weekly test records and service documentation.</li>
+<li><strong>Using domestic detectors:</strong> fitting consumer-grade battery-only detectors that do not meet BS 5839-1.</li>
+<li><strong>Forgetting emergency lighting:</strong> fire alarm compliance and emergency lighting are usually both required as part of the licensing conditions.</li>
+</ul>
+
+<h2>HMO Fire Alarm FAQs</h2>
+
+<h3>What fire alarm grade do I need for an HMO?</h3>
+
+<p>The grade required depends on the size of the HMO, the number of storeys, and your local authority's licence schedule. For most modern HMOs of 2 storeys with up to 5 occupants, councils accept a <strong>Grade D1</strong> system: mains-powered interlinked detectors with sealed 10-year lithium batteries, installed to Category LD2 or LD3 coverage. For HMOs of 3 or more storeys, or with 5 or more occupants under mandatory licensing, councils typically require a <strong>Grade A</strong> system: a panel-controlled fire alarm with dedicated wiring and commercial-grade detectors. Always check the licence schedule for your specific property before installation, because the wrong grade is one of the most expensive mistakes a landlord can make.</p>
+
+<h3>Is Grade D1 sufficient for an HMO?</h3>
+
+<p>Grade D1 is sufficient for many smaller HMOs. The key tests are: (1) does your council's HMO licence schedule accept a Grade D system, and (2) does the fire risk assessment for the property identify Grade D as appropriate? In Essex and Greater London, councils such as Brentwood, Havering, and Redbridge typically accept Grade D1 for 2-storey HMOs with up to 4 or 5 occupants. They do not generally accept Grade D for HMOs of 3 or more storeys, or for properties identified as higher-risk. If your fire risk assessor has specified a Grade D system in writing, and your council schedule accepts it, Grade D1 is sufficient. If either is in doubt, a Grade A system is the safe choice.</p>
+
+<h3>How often should HMO fire alarms be tested?</h3>
+
+<p>It depends on the type of system. <strong>Panel-controlled Grade A systems</strong> follow BS 5839-1: each week the responsible person (the landlord or managing agent) activates a manual call point and confirms the system sounds throughout the building, recording the result in the log book, and a competent fire alarm engineer services the system every 6 months, testing every detector, sounder, and call point, checking battery condition, and inspecting cabling. The 2025 update to BS 5839-1 introduced a 5-to-7-month flexibility window for scheduling. <strong>Grade D mains-powered alarms</strong> should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms. An annual inspection by a competent person is good practice, and HMO licences often require it.</p>
+
+<p>If one of the alarms in an HMO starts chirping between visits, our <a href="/blog/smoke-alarm-beeping-guide-by-make">smoke alarm beeping guide</a> explains what the common patterns mean and when it needs an engineer rather than a tenant pressing buttons.</p>
+
+<h3>Do I need a mains-wired alarm in an HMO?</h3>
+
+<p>Yes, in almost all cases. BS 5839-6 Grade D systems are by definition mains-powered with battery backup. Battery-only domestic smoke alarms (BS 5839-6 Grades F1 and F2) are not normally acceptable for licensable HMOs because they have no mains supply and fall below the Grade D1 that BS 5839-6 recommends for HMOs. If your council schedule accepts Grade D, this means Grade D1 (sealed lithium battery) or Grade D2 (replaceable battery), both of which are mains-wired. Battery-only Grade F1 or F2 detectors are only ever acceptable in the smallest, lowest-risk HMOs and even then only where the council schedule explicitly permits them; in practice most councils require mains-wired interlinked detectors as a minimum.</p>
+
+<h3>What is the difference between Grade A and Grade D fire alarms?</h3>
+
+<p>The principal differences are the architecture, the components, and the level of monitoring. A <strong>Grade A</strong> system uses a dedicated fire alarm control panel, fire-rated cabling (FP200 or equivalent), commercial-grade optical smoke and heat detectors, manual call points at each exit, and sounders or sounder-beacons. The panel monitors the system continuously for faults, logs alarm events, and can be connected to an Alarm Receiving Centre. A <strong>Grade D</strong> system has no central panel: each detector is mains-powered with a battery backup, and the detectors are interlinked so that when one triggers, all sound. Grade A provides more comprehensive coverage, fault monitoring, and zone identification; Grade D is significantly cheaper to install and is appropriate for smaller HMOs that the council accepts.</p>
+
+<h3>What is BS 5839-6 and does it apply to my HMO?</h3>
+
+<p>BS 5839-6 is the British Standard <em>Fire detection and fire alarm systems for buildings: Part 6: Code of practice for the design, installation, commissioning and maintenance of fire detection and fire alarm systems in domestic premises</em>. It is the standard that applies to most HMOs. BS 5839-6 defines the grades (A, C, D1, D2, F1 and F2 since the 2019 edition removed Grades B and E) and the categories (LD1 to LD3 for life safety, PD1 and PD2 for property protection). For larger HMOs, BS 5839-6 recommends a panel-controlled Grade A system in the communal areas, with detectors sited to BS 5839-1 (the standard for non-domestic premises), and separate Grade D1 alarms in each letting. Premises outside its scope, such as hostels and boarding houses, fall under BS 5839-1 instead. In practice, a fire risk assessment will identify the system your specific HMO needs, and most HMOs in England have a council-specified BS 5839-6 grade and category.</p>
+
+<h2>What We Provide for HMO Landlords</h2>
+
+<p>At J&L Security, we are BAFE certified and FIA members, and we have been installing BS 5839-6 and BS 5839-1 compliant fire alarm systems for HMO landlords across Essex and Greater London since 2011. Our service includes:</p>
+
+<ul>
+<li>Initial survey and fire alarm system design to BS 5839-6 or BS 5839-1, as the property requires</li>
+<li>Installation of Grade A and Grade D systems to the category specified in your fire risk assessment</li>
+<li>Full commissioning, testing, and handover documentation</li>
+<li>6-monthly servicing contracts with reminder notifications</li>
+<li>Emergency lighting installation and testing</li>
+<li>Fire alarm log books provided at handover</li>
+<li>Certificates suitable for submission to your local authority licensing team</li>
+</ul>
+
+<p>If you are unsure what system your HMO needs, <a href="/contact">contact us for a survey</a> or call <a href="tel:02045385925">0204 538 5925</a>. We can advise on the requirements for your specific property and local authority area.</p>
+
+<p>This article covers HMO licensing specifically. For the standards themselves, including the full set of categories, grades and servicing obligations, see our companion guide to <a href="/blog/bs5839-1-and-bs5839-6-explained-2026">BS 5839-1 and BS 5839-6</a>. That guide is the right starting point if you need to understand <a href="/blog/bs5839-1-and-bs5839-6-explained-2026">BS 5839-1</a> for non-domestic premises rather than the domestic and HMO requirements set out here.</p>
+
+<p>Where an HMO is large enough or commercial enough to fall under BS 5839-1 rather than BS 5839-6, the pricing works differently, because the category set by the fire risk assessment drives the device count. Our guide to <a href="/blog/commercial-fire-alarm-cost-uk-2026">what determines the cost of a commercial fire alarm system</a> explains how those quotes are built up and what to check before comparing them.</p>
+
+<p>Read more about our <a href="/services/fire-alarms">fire alarm installation and servicing</a>, or see how we work with HMO landlords in <a href="/fire-alarm-installation/brentwood">Brentwood</a>, <a href="/locations/romford">Romford</a>, and across <a href="/services">our full service area</a>.</p>
+`,
+    faqs: [
+      {
+        question: 'What fire alarm grade do I need for an HMO?',
+        answer: 'The grade required depends on the size of the HMO, the number of storeys, and your local authority\'s licence schedule. For most modern HMOs of 2 storeys with up to 5 occupants, councils accept a Grade D1 system: mains-powered interlinked detectors with sealed 10-year lithium batteries, installed to Category LD2 or LD3 coverage. For HMOs of 3 or more storeys, or with 5 or more occupants under mandatory licensing, councils typically require a Grade A system: a panel-controlled fire alarm with dedicated wiring and commercial-grade detectors. Always check the licence schedule for your specific property before installation, because the wrong grade is one of the most expensive mistakes a landlord can make.'
+      },
+      {
+        question: 'Is Grade D1 sufficient for an HMO?',
+        answer: 'Grade D1 is sufficient for many smaller HMOs. The key tests are: (1) does your council\'s HMO licence schedule accept a Grade D system, and (2) does the fire risk assessment for the property identify Grade D as appropriate? In Essex and Greater London, councils such as Brentwood, Havering, and Redbridge typically accept Grade D1 for 2-storey HMOs with up to 4 or 5 occupants. They do not generally accept Grade D for HMOs of 3 or more storeys, or for properties identified as higher-risk. If your fire risk assessor has specified a Grade D system in writing, and your council schedule accepts it, Grade D1 is sufficient. If either is in doubt, a Grade A system is the safe choice.'
+      },
+      {
+        question: 'How often should HMO fire alarms be tested?',
+        answer: 'It depends on the type of system. Panel-controlled Grade A systems follow BS 5839-1: each week the responsible person (the landlord or managing agent) activates a manual call point and confirms the system sounds throughout the building, recording the result in the log book, and a competent fire alarm engineer services the system every 6 months, testing every detector, sounder, and call point, checking battery condition, and inspecting cabling. The 2025 update to BS 5839-1 introduced a 5-to-7-month flexibility window for scheduling. Grade D mains-powered alarms should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms. An annual inspection by a competent person is good practice, and HMO licences often require it.'
+      },
+      {
+        question: 'Do I need a mains-wired alarm in an HMO?',
+        answer: 'Yes, in almost all cases. BS 5839-6 Grade D systems are by definition mains-powered with battery backup. Battery-only domestic smoke alarms (BS 5839-6 Grades F1 and F2) are not normally acceptable for licensable HMOs because they have no mains supply and fall below the Grade D1 that BS 5839-6 recommends for HMOs. If your council schedule accepts Grade D, this means Grade D1 (sealed lithium battery) or Grade D2 (replaceable battery), both of which are mains-wired. Battery-only Grade F1 or F2 detectors are only ever acceptable in the smallest, lowest-risk HMOs and even then only where the council schedule explicitly permits them; in practice most councils require mains-wired interlinked detectors as a minimum.'
+      },
+      {
+        question: 'What is the difference between Grade A and Grade D fire alarms?',
+        answer: 'The principal differences are the architecture, the components, and the level of monitoring. A Grade A system uses a dedicated fire alarm control panel, fire-rated cabling (FP200 or equivalent), commercial-grade optical smoke and heat detectors, manual call points at each exit, and sounders or sounder-beacons. The panel monitors the system continuously for faults, logs alarm events, and can be connected to an Alarm Receiving Centre. A Grade D system has no central panel: each detector is mains-powered with a battery backup, and the detectors are interlinked so that when one triggers, all sound. Grade A provides more comprehensive coverage, fault monitoring, and zone identification; Grade D is significantly cheaper to install and is appropriate for smaller HMOs that the council accepts.'
+      },
+      {
+        question: 'What is BS 5839-6 and does it apply to my HMO?',
+        answer: 'BS 5839-6 is the British Standard "Fire detection and fire alarm systems for buildings: Part 6: Code of practice for the design, installation, commissioning and maintenance of fire detection and fire alarm systems in domestic premises". It is the standard that applies to most HMOs. BS 5839-6 defines the grades (A, C, D1, D2, F1 and F2 since the 2019 edition removed Grades B and E) and the categories (LD1 to LD3 for life safety, PD1 and PD2 for property protection). For larger HMOs, BS 5839-6 recommends a panel-controlled Grade A system in the communal areas, with detectors sited to BS 5839-1 (the standard for non-domestic premises), and separate Grade D1 alarms in each letting. Premises outside its scope, such as hostels and boarding houses, fall under BS 5839-1 instead. In practice, a fire risk assessment will identify the system your specific HMO needs, and most HMOs in England have a council-specified BS 5839-6 grade and category.'
+      }
+    ]
+  },
   // PRICING NOTE: Ranges confirmed as indicative. Client to verify before publication if specific figures are used in marketing.
   {
     slug: 'burglar-alarm-cost-uk-2026',
@@ -22,7 +552,7 @@ export const blogPosts: BlogPost[] = [
     datePublished: '2026-05-03',
     dateModified: '2026-05-06',
     keywords: ['burglar alarm cost uk', 'alarm installation cost', 'intruder alarm price uk', 'monitored alarm cost', 'home alarm system cost uk', 'pyronix enforcer cost', 'wireless burglar alarm price essex'],
-    wordCount: 3177,
+    wordCount: 3218,
     content: `
 <p>A professionally installed burglar alarm in the UK typically costs <strong>£450 to £2,500 for a domestic property in 2026</strong>, depending on the system type, the number of detectors, and whether monitoring is included. The figures in this guide are based on our experience installing intruder alarm systems across Essex and Greater London since 2011, including hundreds of installations across Brentwood, Romford, Ilford, Chelmsford, Upminster, and the wider M25 corridor.</p>
 
@@ -52,7 +582,7 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Limitations:</strong> no professional monitoring, no police response eligibility, you must act on the alert yourself</li>
 </ul>
 
-<p>Modern speech dialler systems use a SIM card rather than a landline. This matters because BT's PSTN switch-off (the move from copper phone lines to digital, currently scheduled to complete by January 2027) makes traditional dialler-over-landline systems unreliable.</p>
+<p>Modern speech dialler systems use a SIM card rather than a landline. This matters because the UK's old analogue phone network (PSTN) is being retired, with 31 January 2027 set as the closing date, and a dialler that relies on a landline may stop getting through. If you already have an alarm, our guide to the <a href="/blog/phone-line-switch-off-burglar-fire-alarms">phone line switch-off and alarms</a> explains how to check it.</p>
 
 <h3>Professionally Monitored (Grade 2 or 3, ARC): £700 to £1,800 installed plus £15 to £35/month</h3>
 
@@ -513,316 +1043,6 @@ export const blogPosts: BlogPost[] = [
 `
   },
   {
-    slug: 'hmo-fire-alarm-requirements-bs5839',
-    title: 'Fire Alarm Requirements for HMO Landlords: BS 5839 Explained',
-    metaTitle: 'HMO Fire Alarm Requirements: BS 5839 Guide (2026)',
-    description: 'HMO fire alarm requirements by storey: Grade D1 LD2 for most one and two storey HMOs, Grade A for larger ones. BS 5839-6 grades, costs and licensing.',
-    datePublished: '2026-04-07',
-    dateModified: '2026-11-30',
-    keywords: ['HMO fire alarm requirements', 'BS 5839-6', 'BS 5839-1', 'fire alarm HMO landlord', 'fire alarm servicing requirements', 'HMO fire alarm cost', 'Grade D1 HMO', 'Grade A HMO fire alarm'],
-    wordCount: 3918,
-    content: `
-<p>A House in Multiple Occupation (HMO) is a property rented to three or more tenants forming two or more separate households who share facilities such as a kitchen or bathroom. Under UK law, HMO landlords must install and maintain a fire alarm system that meets the relevant British Standard. For HMOs that is BS 5839-6, the standard for domestic premises: smaller HMOs normally have mains-powered Grade D1 alarms, and larger HMOs need a panel-controlled Grade A system in their communal areas, designed to BS 5839-1. The specific system category and grade required depends on the property layout, the number of storeys, the number of occupants, and the conditions set by your local authority's licensing team.</p>
-
-<p>This guide explains what BS 5839-6 recommends for HMOs, what the different system categories and grades mean, and what landlords must do to stay compliant.</p>
-
-<h2>HMO Fire Alarm Requirements at a Glance</h2>
-
-<ul>
-<li><strong>One- or two-storey HMO, no floor larger than 200 square metres:</strong> BS 5839-6 recommends a Grade D1 system, Category LD2, in existing premises, and Category LD1 where the HMO is new or materially altered. Grade D1 means mains-powered, interlinked smoke and heat alarms with sealed backup batteries.</li>
-<li><strong>Three or more storeys:</strong> typically a panel-controlled Grade A system, the same type of fire alarm used in commercial buildings, especially where the council's licence schedule specifies it.</li>
-<li><strong>Any HMO:</strong> the local authority's licence conditions and the fire risk assessment decide the final specification, so check them before choosing a system. The sections below explain each grade and category in detail.</li>
-</ul>
-
-<h2>Why Fire Alarms in HMOs Are Different</h2>
-
-<p>A standard domestic smoke alarm (the type you buy from a hardware shop and screw to the ceiling) is designed for a single household where everyone knows each other and can alert one another. In an HMO, the situation is fundamentally different: tenants may sleep with their doors closed, may not know each other, and may not hear an alarm sounding in another part of the building.</p>
-
-<p>This is why BS 5839-6, the domestic standard that covers HMOs, recommends a higher level of protection for an HMO than for an owner-occupied home, and why larger HMOs may need a panel-controlled Grade A system. The system must detect a fire wherever it starts, sound an alarm loud enough to wake everyone in the building, and be professionally installed and maintained.</p>
-
-<h2>BS 5839-6: System Categories</h2>
-
-<p>BS 5839-6, the standard for domestic premises including HMOs, defines several categories of fire detection system. The category determines where detectors are placed and what they are designed to protect. For HMOs, the three relevant categories are LD1, LD2, and LD3.</p>
-
-<h3>Category LD3: Escape Route Protection</h3>
-
-<p>LD3 is the minimum level of protection. Detectors are installed only on escape routes: hallways, landings, and stairwells. The purpose is to detect a fire that could block the escape route and give occupants enough warning to evacuate.</p>
-
-<ul>
-<li><strong>Where detectors go:</strong> entrance hallways, landings, stairwells</li>
-<li><strong>When it is acceptable:</strong> the current (2019) edition of BS 5839-6 accepts LD3 as a minimum only in existing owner-occupied homes of up to two storeys. For one- and two-storey HMOs with no floor larger than 200 square metres it recommends LD2 in existing premises and LD1 where the HMO is new or materially altered. Some local authorities accept LD3 for smaller, lower-risk HMOs (typically two-storey properties with fewer than five tenants), though this is becoming less common</li>
-<li><strong>Limitations:</strong> does not detect fires that start in rooms, only on escape routes</li>
-</ul>
-
-<h3>Category LD2: Escape Route Plus High-Risk Rooms</h3>
-
-<p>LD2 covers the escape routes, as LD3 does, plus the rooms and areas that present a high fire risk to occupants. BS 5839-6 names any kitchen and the principal habitable room, usually the living room. The kitchen takes a heat detector rather than a smoke detector, to avoid false alarms from cooking, and the principal habitable room takes a smoke detector. Any other room that the fire risk assessment identifies as high risk is added to the list.</p>
-
-<ul>
-<li><strong>Where detectors go:</strong> escape routes plus any kitchen, the principal habitable room, and any other room identified as high risk</li>
-<li><strong>When it is required:</strong> this is the most commonly specified category for HMOs, and BS 5839-6 recommends Grade D1, Category LD2 for existing one- and two-storey HMOs with no floor larger than 200 square metres. Most local authority licensing conditions require LD2 as a minimum.</li>
-</ul>
-
-<h3>Category LD1: Full Coverage</h3>
-
-<p>LD1 provides the highest level of protection. Detectors are installed in every room except bathrooms, shower rooms, and WCs. This means coverage of all bedrooms, kitchens, living rooms, storage areas, and escape routes.</p>
-
-<ul>
-<li><strong>Where detectors go:</strong> every habitable room, every escape route, and every storage area</li>
-<li><strong>When it is required:</strong> larger HMOs (typically three or more storeys, or those with five or more tenants), properties where the fire risk assessment identifies higher risk, and any HMO where the local authority specifically requires it</li>
-</ul>
-
-<p>When in doubt, LD1 is the safest option. The additional cost of full coverage compared to LD2 is relatively modest, and it provides substantially better protection for your tenants.</p>
-
-<h2>BS 5839-6: System Grades</h2>
-
-<p>As well as the category (where detectors go), BS 5839-6 specifies the grade (what type of equipment is used and how it is powered). Since the 2019 edition the grades are A, C, D1, D2, F1 and F2; Grades B and E were removed. The main grades relevant to HMOs are:</p>
-
-<h3>Grade A</h3>
-
-<p>A Grade A system uses a fire alarm panel, dedicated wiring, and separate detectors and sounders, with the equipment conforming to BS EN 54. This is a full conventional or addressable fire alarm system, the same type used in commercial buildings. The panel provides zone information, fault monitoring, and a fire log.</p>
-
-<ul>
-<li><strong>Required for:</strong> larger HMOs (typically three or more storeys), mandatory licensing HMOs with five or more tenants, and any property where the local authority specifies it</li>
-<li><strong>Cost:</strong> typically £1,500 to £4,000 depending on property size</li>
-<li><strong>Advantages:</strong> full fault monitoring, zone identification, meets all licensing conditions, can be connected to an ARC for remote monitoring</li>
-</ul>
-
-<h3>Grade D</h3>
-
-<p>A Grade D system uses mains-powered smoke and heat alarms, each with its own backup battery in case of power failure. There are two versions: in Grade D1 the backup battery is sealed and tamper-proof, and in Grade D2 it is user-replaceable. There is no fire alarm panel. Where more than one alarm is fitted they are interlinked, by wiring or by radio, so that when one triggers, they all sound.</p>
-
-<ul>
-<li><strong>Required for:</strong> smaller HMOs (typically two-storey, fewer than five tenants) where the local authority accepts this grade</li>
-<li><strong>Cost:</strong> typically £400 to £1,200 depending on the number of detectors</li>
-<li><strong>Limitations:</strong> no central panel, no fault monitoring, no zone information, may not meet the licensing conditions for larger HMOs</li>
-</ul>
-
-<p>Many landlords install Grade D systems to save money, only to find that their local authority requires a Grade A system for licensing. Always check your licensing conditions before choosing a system grade. If you are letting in Essex or East London, our local teams in <a href="/fire-alarm-installation/brentwood">Brentwood</a> and the wider <a href="/locations/romford">Romford</a> area regularly survey HMOs and confirm the correct grade against the relevant council's licence schedule before installation. We cover HMOs across Essex and East London, including <a href="/locations/ilford">Ilford</a>, <a href="/locations/redbridge">Redbridge</a>, <a href="/locations/dagenham">Dagenham</a>, <a href="/locations/harlow">Harlow</a> and <a href="/locations/epping">Epping</a>.</p>
-
-<h2>BS 5839-6 Grades and Categories: Comparison Table</h2>
-
-<p>BS 5839-6 is the British Standard for fire detection and fire alarm systems in domestic premises, including most HMOs. It defines a system using two attributes: a <strong>grade</strong> (the type of equipment: A, C, D1, D2, F1 or F2, since the 2019 edition removed Grades B and E) and a <strong>category</strong> (the scope of coverage, LD1 to LD3 for life safety, or PD for property protection). The table below summarises the grades and categories most commonly specified for HMOs.</p>
-
-<table>
-<thead>
-<tr>
-<th>Grade or Category</th>
-<th>System type</th>
-<th>Where required</th>
-<th>Typical install cost range<sup>1</sup></th>
-<th>Monitoring required</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>Grade A</strong></td>
-<td>Full BS 5839-1 style fire alarm panel with dedicated wiring, commercial-grade detectors, sounders, manual call points, and standby power supply</td>
-<td>Larger HMOs (typically 3+ storeys, 5+ occupants), licensed HMOs where the council schedule specifies Grade A, or any property identified as higher-risk by the fire risk assessment</td>
-<td>From ~£800 (small system) to £2,500+ installed for a typical HMO; up to £4,000+ for larger properties</td>
-<td>Optional, can connect to an Alarm Receiving Centre (ARC) for remote monitoring</td>
-</tr>
-<tr>
-<td><strong>Grade D1</strong></td>
-<td>Mains-powered interlinked detectors, each with a tamper-proof, sealed-in standby battery (typically a 10-year sealed lithium cell)</td>
-<td>Most modern HMOs that the council accepts for Grade D rather than Grade A; BS 5839-6 recommends Grade D1 for most rented homes and for one- and two-storey HMOs</td>
-<td>From ~£150 supply-only for detectors; typical installed cost £350 to £900 for a 5-bedroom HMO depending on detector count and cable runs</td>
-<td>No (standalone)</td>
-</tr>
-<tr>
-<td><strong>Grade D2</strong></td>
-<td>Mains-powered interlinked detectors with a user-replaceable standby battery</td>
-<td>Permitted in some HMOs where the council schedule does not insist on D1; less common in new installations because the replaceable battery introduces a maintenance liability</td>
-<td>Similar to Grade D1, slightly lower equipment cost; typically £300 to £800 installed</td>
-<td>No (standalone)</td>
-</tr>
-<tr>
-<td><strong>Category LD1</strong></td>
-<td>Detection in <em>all</em> rooms and circulation areas (excluding bathrooms, shower rooms, and WCs). Combine with a grade (typically D1 or A).</td>
-<td>Highest-risk HMOs and any property where the fire risk assessment identifies LD1 as appropriate. Often required for larger or shared-cooking HMOs.</td>
-<td>Reflected in detector count: a 5-bed HMO under LD1 needs 7 to 10 detectors, adding £30 to £60 per detector to the base install</td>
-<td>Determined by grade</td>
-</tr>
-<tr>
-<td><strong>Category LD2</strong></td>
-<td>Detection on escape routes plus rooms presenting a high fire risk: any kitchen and the principal habitable room, plus any other room the risk assessment identifies. Combine with a grade.</td>
-<td>The most commonly specified category for licensable HMOs across England</td>
-<td>Mid-range: typically 5 to 8 detectors for a 5-bed HMO</td>
-<td>Determined by grade</td>
-</tr>
-<tr>
-<td><strong>Category LD3</strong></td>
-<td>Detection on escape routes only (hallways, landings, stairwells). Combine with a grade.</td>
-<td>Smaller, lower-risk HMOs where the council schedule accepts it. Becoming less common: the current edition of BS 5839-6 accepts LD3 as a minimum only in existing owner-occupied homes of up to two storeys.</td>
-<td>Lowest detector count, smallest install cost</td>
-<td>Determined by grade</td>
-</tr>
-</tbody>
-</table>
-
-<p><sup>1</sup> Cost ranges are indicative, based on typical Essex and Greater London installations carried out by J&L Security from 2024 to 2026, supply and installed inclusive of VAT. They assume a standard property layout, accessible cable routes, and no significant making-good or remedial electrical work. Final costs depend on detector count, number of floors, cable runs, and the condition of any existing wiring. <a href="/contact">Book a site survey</a> for a fixed-price quotation against your specific property.</p>
-
-<h2>What Does an HMO Fire Alarm System Cost?</h2>
-
-<p>Pricing for HMO fire alarm systems is one of the most common questions landlords ask. The honest answer is that it depends on the grade, the category, the property layout, and the number of detectors required. The figures below are indicative ranges drawn from typical installations across Essex and Greater London. Use them for budgeting only; your actual quote will be based on a site survey.</p>
-
-<h3>Typical 5-Bedroom HMO (Grade D1, Category LD2 or LD3)</h3>
-
-<p>For a standard 5-bedroom HMO that the council accepts under Grade D1 with a Category LD2 or LD3 layout (interlinked mains-powered detectors with sealed lithium batteries on escape routes and in higher-risk rooms), you should budget approximately <strong>£350 to £600 installed</strong>. This typically includes:</p>
-
-<ul>
-<li>5 to 8 interlinked detectors (smoke, heat, and CO as appropriate)</li>
-<li>First-fix and second-fix wiring</li>
-<li>Commissioning, testing, and a handover certificate suitable for the council licence file</li>
-<li>VAT</li>
-</ul>
-
-<h3>Larger HMO Requiring Grade A (3+ storeys, 5+ occupants, or licence-specified)</h3>
-
-<p>For a larger HMO where the council schedule or fire risk assessment requires a Grade A panel-controlled system, expect a typical installed cost of <strong>£1,200 to £2,500 installed</strong> for most properties, rising above £4,000 for larger or more complex sites. This includes:</p>
-
-<ul>
-<li>A conventional or addressable fire alarm control panel with standby battery</li>
-<li>Optical smoke detectors, heat detectors, and manual call points</li>
-<li>Sounders or sounder-beacons sized to the property</li>
-<li>Dedicated fire-alarm cable (FP200 or equivalent)</li>
-<li>Commissioning, testing, log book, and a BAFE-compliant handover certificate</li>
-</ul>
-
-<h3>Annual Servicing</h3>
-
-<p>Panel-controlled Grade A systems in HMOs are serviced twice a year, following BS 5839-1. For Grade D systems, an annual inspection by a competent person is good practice, and HMO licences often require it. <strong>Annual servicing typically starts from around £120 per year</strong> for a small Grade D HMO, rising to £180 to £300 per year for a Grade A system, depending on detector count and travel.</p>
-
-<p><em>Pricing note: these are indicative ranges based on representative Essex and Greater London installations. Exact costs depend on property layout, number of floors, number of detectors, cable accessibility, and any remedial electrical work. J&L Security provides <a href="/contact">site surveys</a> with fixed-price quotations before any work is committed.</em></p>
-
-<h2>Servicing Requirements</h2>
-
-<p>BS 5839-1 requires that panel-controlled fire alarm systems are serviced at regular intervals. For an HMO with a panel-controlled Grade A system, the key requirements are:</p>
-
-<h3>6-Monthly Professional Servicing</h3>
-
-<p>A qualified fire alarm engineer must service the system at least every six months. The 2025 update to BS 5839-1 introduced a degree of flexibility, allowing a window of 5 to 7 months between visits, but the principle remains: two professional services per year.</p>
-
-<p>During a service visit, the engineer will test every detector and sounder, check battery condition and replace if necessary, inspect all wiring and connections, test the fire alarm panel (Grade A systems), clean detectors, and record all findings in the fire alarm log book.</p>
-
-<h3>Weekly Testing</h3>
-
-<p>The responsible person (usually the landlord or their managing agent) must conduct a weekly test of the fire alarm system. This involves activating a manual call point (or test button on a detector) and confirming that the alarm sounds throughout the building. The test should be recorded in the log book with the date, time, and result. Grade D mains-powered alarms should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms.</p>
-
-<h3>Record Keeping</h3>
-
-<p>A fire alarm log book must be maintained for every HMO. It should record all service visits and their findings, weekly test results, any faults and the actions taken to resolve them, and any false alarms and their cause. If the panel is currently showing a fault, our guide to <a href="/blog/fire-alarm-panel-fault-guide-by-make">fire alarm panel faults by make</a> covers what to record and when it needs an engineer that day. Local authority inspectors will ask to see this log book during licensing inspections.</p>
-
-<h2>The Regulatory Reform (Fire Safety) Order 2005</h2>
-
-<p>The Regulatory Reform (Fire Safety) Order 2005 (commonly called the Fire Safety Order or FSO) applies to the common parts of HMOs: hallways, landings, stairwells, and shared kitchens and living areas. Under the FSO, the responsible person (the landlord) must carry out a fire risk assessment of the common parts, implement the findings of the risk assessment (which typically includes the fire alarm system), keep the risk assessment under review and update it if circumstances change, and maintain all fire safety measures in good working order.</p>
-
-<p>The grade and category of fire alarm system are set by the <a href="/services/fire-risk-assessments">fire risk assessment</a> and, for a licensable HMO, the council's licensing schedule.</p>
-
-<h2>Local Authority Licensing Conditions</h2>
-
-<p>If your HMO requires a licence (mandatory for properties with five or more tenants forming two or more households in England), the licence conditions will specify the fire alarm requirements. These vary by local authority, but common conditions include:</p>
-
-<ul>
-<li>A fire alarm system designed to BS 5839-1, to a category and grade specified in the fire risk assessment</li>
-<li>Installation by a competent person (many local authorities require an SSAIB or BAFE registered installer)</li>
-<li>6-monthly servicing by a competent fire alarm engineer, with service certificates retained</li>
-<li>A fire alarm log book maintained on the premises</li>
-<li>Emergency lighting on escape routes</li>
-</ul>
-
-<p>Failure to comply with licence conditions is a criminal offence and can result in prosecution, unlimited fines, or a banning order preventing you from letting property.</p>
-
-<h2>Common Mistakes Landlords Make</h2>
-
-<p>Based on our experience installing and servicing fire alarm systems in HMOs across Essex and London, the most common mistakes are:</p>
-
-<ul>
-<li><strong>Installing the wrong grade:</strong> fitting Grade D interlinked detectors when the licensing conditions require Grade A. This often means the entire system needs replacing.</li>
-<li><strong>Missing servicing deadlines:</strong> letting the 6-monthly service lapse. Local authorities can and do check service records during inspections.</li>
-<li><strong>No log book:</strong> failing to maintain weekly test records and service documentation.</li>
-<li><strong>Using domestic detectors:</strong> fitting consumer-grade battery-only detectors that do not meet BS 5839-1.</li>
-<li><strong>Forgetting emergency lighting:</strong> fire alarm compliance and emergency lighting are usually both required as part of the licensing conditions.</li>
-</ul>
-
-<h2>HMO Fire Alarm FAQs</h2>
-
-<h3>What fire alarm grade do I need for an HMO?</h3>
-
-<p>The grade required depends on the size of the HMO, the number of storeys, and your local authority's licence schedule. For most modern HMOs of 2 storeys with up to 5 occupants, councils accept a <strong>Grade D1</strong> system: mains-powered interlinked detectors with sealed 10-year lithium batteries, installed to Category LD2 or LD3 coverage. For HMOs of 3 or more storeys, or with 5 or more occupants under mandatory licensing, councils typically require a <strong>Grade A</strong> system: a panel-controlled fire alarm with dedicated wiring and commercial-grade detectors. Always check the licence schedule for your specific property before installation, because the wrong grade is one of the most expensive mistakes a landlord can make.</p>
-
-<h3>Is Grade D1 sufficient for an HMO?</h3>
-
-<p>Grade D1 is sufficient for many smaller HMOs. The key tests are: (1) does your council's HMO licence schedule accept a Grade D system, and (2) does the fire risk assessment for the property identify Grade D as appropriate? In Essex and Greater London, councils such as Brentwood, Havering, and Redbridge typically accept Grade D1 for 2-storey HMOs with up to 4 or 5 occupants. They do not generally accept Grade D for HMOs of 3 or more storeys, or for properties identified as higher-risk. If your fire risk assessor has specified a Grade D system in writing, and your council schedule accepts it, Grade D1 is sufficient. If either is in doubt, a Grade A system is the safe choice.</p>
-
-<h3>How often should HMO fire alarms be tested?</h3>
-
-<p>It depends on the type of system. <strong>Panel-controlled Grade A systems</strong> follow BS 5839-1: each week the responsible person (the landlord or managing agent) activates a manual call point and confirms the system sounds throughout the building, recording the result in the log book, and a competent fire alarm engineer services the system every 6 months, testing every detector, sounder, and call point, checking battery condition, and inspecting cabling. The 2025 update to BS 5839-1 introduced a 5-to-7-month flexibility window for scheduling. <strong>Grade D mains-powered alarms</strong> should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms. An annual inspection by a competent person is good practice, and HMO licences often require it.</p>
-
-<p>If one of the alarms in an HMO starts chirping between visits, our <a href="/blog/smoke-alarm-beeping-guide-by-make">smoke alarm beeping guide</a> explains what the common patterns mean and when it needs an engineer rather than a tenant pressing buttons.</p>
-
-<h3>Do I need a mains-wired alarm in an HMO?</h3>
-
-<p>Yes, in almost all cases. BS 5839-6 Grade D systems are by definition mains-powered with battery backup. Battery-only domestic smoke alarms (BS 5839-6 Grades F1 and F2) are not normally acceptable for licensable HMOs because they have no mains supply and fall below the Grade D1 that BS 5839-6 recommends for HMOs. If your council schedule accepts Grade D, this means Grade D1 (sealed lithium battery) or Grade D2 (replaceable battery), both of which are mains-wired. Battery-only Grade F1 or F2 detectors are only ever acceptable in the smallest, lowest-risk HMOs and even then only where the council schedule explicitly permits them; in practice most councils require mains-wired interlinked detectors as a minimum.</p>
-
-<h3>What is the difference between Grade A and Grade D fire alarms?</h3>
-
-<p>The principal differences are the architecture, the components, and the level of monitoring. A <strong>Grade A</strong> system uses a dedicated fire alarm control panel, fire-rated cabling (FP200 or equivalent), commercial-grade optical smoke and heat detectors, manual call points at each exit, and sounders or sounder-beacons. The panel monitors the system continuously for faults, logs alarm events, and can be connected to an Alarm Receiving Centre. A <strong>Grade D</strong> system has no central panel: each detector is mains-powered with a battery backup, and the detectors are interlinked so that when one triggers, all sound. Grade A provides more comprehensive coverage, fault monitoring, and zone identification; Grade D is significantly cheaper to install and is appropriate for smaller HMOs that the council accepts.</p>
-
-<h3>What is BS 5839-6 and does it apply to my HMO?</h3>
-
-<p>BS 5839-6 is the British Standard <em>Fire detection and fire alarm systems for buildings: Part 6: Code of practice for the design, installation, commissioning and maintenance of fire detection and fire alarm systems in domestic premises</em>. It is the standard that applies to most HMOs. BS 5839-6 defines the grades (A, C, D1, D2, F1 and F2 since the 2019 edition removed Grades B and E) and the categories (LD1 to LD3 for life safety, PD1 and PD2 for property protection). For larger HMOs, BS 5839-6 recommends a panel-controlled Grade A system in the communal areas, with detectors sited to BS 5839-1 (the standard for non-domestic premises), and separate Grade D1 alarms in each letting. Premises outside its scope, such as hostels and boarding houses, fall under BS 5839-1 instead. In practice, a fire risk assessment will identify the system your specific HMO needs, and most HMOs in England have a council-specified BS 5839-6 grade and category.</p>
-
-<h2>What We Provide for HMO Landlords</h2>
-
-<p>At J&L Security, we are BAFE certified and FIA members, and we have been installing BS 5839-6 and BS 5839-1 compliant fire alarm systems for HMO landlords across Essex and Greater London since 2011. Our service includes:</p>
-
-<ul>
-<li>Initial survey and fire alarm system design to BS 5839-6 or BS 5839-1, as the property requires</li>
-<li>Installation of Grade A and Grade D systems to the category specified in your fire risk assessment</li>
-<li>Full commissioning, testing, and handover documentation</li>
-<li>6-monthly servicing contracts with reminder notifications</li>
-<li>Emergency lighting installation and testing</li>
-<li>Fire alarm log books provided at handover</li>
-<li>Certificates suitable for submission to your local authority licensing team</li>
-</ul>
-
-<p>If you are unsure what system your HMO needs, <a href="/contact">contact us for a survey</a> or call <a href="tel:02045385925">0204 538 5925</a>. We can advise on the requirements for your specific property and local authority area.</p>
-
-<p>This article covers HMO licensing specifically. For the standards themselves, including the full set of categories, grades and servicing obligations, see our companion guide to <a href="/blog/bs5839-1-and-bs5839-6-explained-2026">BS 5839-1 and BS 5839-6</a>. That guide is the right starting point if you need to understand <a href="/blog/bs5839-1-and-bs5839-6-explained-2026">BS 5839-1</a> for non-domestic premises rather than the domestic and HMO requirements set out here.</p>
-
-<p>Where an HMO is large enough or commercial enough to fall under BS 5839-1 rather than BS 5839-6, the pricing works differently, because the category set by the fire risk assessment drives the device count. Our guide to <a href="/blog/commercial-fire-alarm-cost-uk-2026">what determines the cost of a commercial fire alarm system</a> explains how those quotes are built up and what to check before comparing them.</p>
-
-<p>Read more about our <a href="/services/fire-alarms">fire alarm installation and servicing</a>, or see how we work with HMO landlords in <a href="/fire-alarm-installation/brentwood">Brentwood</a>, <a href="/locations/romford">Romford</a>, and across <a href="/services">our full service area</a>.</p>
-`,
-    faqs: [
-      {
-        question: 'What fire alarm grade do I need for an HMO?',
-        answer: 'The grade required depends on the size of the HMO, the number of storeys, and your local authority\'s licence schedule. For most modern HMOs of 2 storeys with up to 5 occupants, councils accept a Grade D1 system: mains-powered interlinked detectors with sealed 10-year lithium batteries, installed to Category LD2 or LD3 coverage. For HMOs of 3 or more storeys, or with 5 or more occupants under mandatory licensing, councils typically require a Grade A system: a panel-controlled fire alarm with dedicated wiring and commercial-grade detectors. Always check the licence schedule for your specific property before installation, because the wrong grade is one of the most expensive mistakes a landlord can make.'
-      },
-      {
-        question: 'Is Grade D1 sufficient for an HMO?',
-        answer: 'Grade D1 is sufficient for many smaller HMOs. The key tests are: (1) does your council\'s HMO licence schedule accept a Grade D system, and (2) does the fire risk assessment for the property identify Grade D as appropriate? In Essex and Greater London, councils such as Brentwood, Havering, and Redbridge typically accept Grade D1 for 2-storey HMOs with up to 4 or 5 occupants. They do not generally accept Grade D for HMOs of 3 or more storeys, or for properties identified as higher-risk. If your fire risk assessor has specified a Grade D system in writing, and your council schedule accepts it, Grade D1 is sufficient. If either is in doubt, a Grade A system is the safe choice.'
-      },
-      {
-        question: 'How often should HMO fire alarms be tested?',
-        answer: 'It depends on the type of system. Panel-controlled Grade A systems follow BS 5839-1: each week the responsible person (the landlord or managing agent) activates a manual call point and confirms the system sounds throughout the building, recording the result in the log book, and a competent fire alarm engineer services the system every 6 months, testing every detector, sounder, and call point, checking battery condition, and inspecting cabling. The 2025 update to BS 5839-1 introduced a 5-to-7-month flexibility window for scheduling. Grade D mains-powered alarms should be tested regularly with the test button on each alarm, as the manufacturers advise: follow the instructions for your alarms. An annual inspection by a competent person is good practice, and HMO licences often require it.'
-      },
-      {
-        question: 'Do I need a mains-wired alarm in an HMO?',
-        answer: 'Yes, in almost all cases. BS 5839-6 Grade D systems are by definition mains-powered with battery backup. Battery-only domestic smoke alarms (BS 5839-6 Grades F1 and F2) are not normally acceptable for licensable HMOs because they have no mains supply and fall below the Grade D1 that BS 5839-6 recommends for HMOs. If your council schedule accepts Grade D, this means Grade D1 (sealed lithium battery) or Grade D2 (replaceable battery), both of which are mains-wired. Battery-only Grade F1 or F2 detectors are only ever acceptable in the smallest, lowest-risk HMOs and even then only where the council schedule explicitly permits them; in practice most councils require mains-wired interlinked detectors as a minimum.'
-      },
-      {
-        question: 'What is the difference between Grade A and Grade D fire alarms?',
-        answer: 'The principal differences are the architecture, the components, and the level of monitoring. A Grade A system uses a dedicated fire alarm control panel, fire-rated cabling (FP200 or equivalent), commercial-grade optical smoke and heat detectors, manual call points at each exit, and sounders or sounder-beacons. The panel monitors the system continuously for faults, logs alarm events, and can be connected to an Alarm Receiving Centre. A Grade D system has no central panel: each detector is mains-powered with a battery backup, and the detectors are interlinked so that when one triggers, all sound. Grade A provides more comprehensive coverage, fault monitoring, and zone identification; Grade D is significantly cheaper to install and is appropriate for smaller HMOs that the council accepts.'
-      },
-      {
-        question: 'What is BS 5839-6 and does it apply to my HMO?',
-        answer: 'BS 5839-6 is the British Standard "Fire detection and fire alarm systems for buildings: Part 6: Code of practice for the design, installation, commissioning and maintenance of fire detection and fire alarm systems in domestic premises". It is the standard that applies to most HMOs. BS 5839-6 defines the grades (A, C, D1, D2, F1 and F2 since the 2019 edition removed Grades B and E) and the categories (LD1 to LD3 for life safety, PD1 and PD2 for property protection). For larger HMOs, BS 5839-6 recommends a panel-controlled Grade A system in the communal areas, with detectors sited to BS 5839-1 (the standard for non-domestic premises), and separate Grade D1 alarms in each letting. Premises outside its scope, such as hostels and boarding houses, fall under BS 5839-1 instead. In practice, a fire risk assessment will identify the system your specific HMO needs, and most HMOs in England have a council-specified BS 5839-6 grade and category.'
-      }
-    ]
-  },
-  {
     slug: 'bs5839-1-and-bs5839-6-explained-2026',
     title: 'BS 5839-1 and BS 5839-6: A Plain-English Guide for UK Buyers in 2026',
     metaTitle: 'BS 5839-1 vs BS 5839-6: UK Fire Alarm Standards Explained 2026',
@@ -1254,7 +1474,7 @@ export const blogPosts: BlogPost[] = [
     datePublished: '2026-04-15',
     dateModified: '2026-04-15',
     keywords: ['insurance approved alarm UK', 'insurance approved burglar alarm', 'SSAIB alarm insurance', 'NSI alarm requirements', 'alarm grading insurance'],
-    wordCount: 1475,
+    wordCount: 1521,
     content: `
 <p>If your home or business insurer has told you that you need an "insurance-approved" alarm, you may have been left wondering what that actually means in practice. It is not a single certificate you can buy, and it is not a make or model of alarm. It is a combination of four things: who installed it, what standard it was installed to, what grade of system it is, and whether the installing company belongs to a recognised inspectorate body.</p>
 
@@ -1307,6 +1527,8 @@ export const blogPosts: BlogPost[] = [
 </ul>
 
 <p>Police response in the UK is governed by the ACPO (now NPCC) Security Systems Policy, which means a monitored alarm needs to be installed by an inspectorate-approved company and must have a Unique Reference Number (URN) from the relevant police force to receive a Level 1 (immediate) response. A bell-only alarm does not get a police response at all.</p>
+
+<p>If your policy asks for a speech dialler or a monitored alarm, check how yours sends its signal. Older systems may use a landline, and the UK's analogue phone network is being retired. Our guide to the <a href="/blog/phone-line-switch-off-burglar-fire-alarms">phone line switch-off and alarms</a> covers what to ask your alarm company.</p>
 
 <h2>The Paperwork Your Insurer Will Ask For</h2>
 
@@ -2296,10 +2518,10 @@ export const blogPosts: BlogPost[] = [
   {
     slug: 'martyns-law-premises-requirements-2026',
     title: "Martyn's Law: Which Premises Are in Scope and What You Actually Have to Do",
-    metaTitle: "Martyn's Law 2026: Premises in Scope, Tiers and Requirements",
-    description: "A plain-English guide to Martyn's Law, the Terrorism (Protection of Premises) Act 2025. Covers the 200 and 800 capacity thresholds, the standard and enhanced tiers, what duty holders must do, and where physical security measures actually fit.",
+    metaTitle: "Martyn's Law Requirements: Premises in Scope and Tiers",
+    description: "A plain-English guide to Martyn's Law, the Terrorism (Protection of Premises) Act 2025. Covers when it is expected to start, the 200 and 800 thresholds, what each tier must do, the free official tools, and where security equipment fits.",
     datePublished: '2026-07-31',
-    dateModified: '2026-07-31',
+    dateModified: '2026-12-28',
     keywords: [
       "martyn's law",
       'martyns law requirements',
@@ -2312,8 +2534,11 @@ export const blogPosts: BlogPost[] = [
       "martyn's law cctv",
       "martyn's law access control",
       'SIA regulator martyns law',
+      "when does martyn's law come into force",
+      'martyns law section 12 guidance',
+      'martyns law standard tier planning tool',
     ],
-    wordCount: 2113,
+    wordCount: 2637,
     image: {
       src: '/images/2026-07/martyns-law-premises.webp',
       alt: 'Members of the public entering a UK public venue through a main door, with a CCTV camera on the facade and an access control reader beside the entrance, illustrating the premises in scope of Martyn\'s Law',
@@ -2325,11 +2550,16 @@ export const blogPosts: BlogPost[] = [
 
 <h2>Where the Law Stands Right Now</h2>
 
-<p>The Act received Royal Assent on 3 April 2025. The Government published statutory guidance in April 2026, and further provisions have been commenced since, including those that set up the Security Industry Authority's role as regulator.</p>
+<p><strong>The duties on premises had not started when we updated this guide on 28 December 2026.</strong> On 15 December 2026 the Security Industry Authority (SIA) said the law is <a href="https://www.gov.uk/government/news/sia-encourages-premises-and-events-to-get-ready-for-martyns-law" rel="noopener noreferrer" target="_blank">"expected to come into force in Spring 2027"</a>. That is an expectation, not a confirmed date. The SIA says it will <a href="https://www.gov.uk/guidance/understanding-martyns-law-and-the-sias-role-as-regulator" rel="noopener noreferrer" target="_blank">confirm the exact date</a> before it happens.</p>
 
-<p><strong>The duties on premises are not yet in force, and no date has been announced for when they will be.</strong> The Government has committed to an implementation period of at least 24 months following Royal Assent before the requirements for those in scope come into force, and the statutory guidance says that further details will be provided on commencement.</p>
+<p>The Act received Royal Assent on 3 April 2025, and the Government committed to an implementation period of at least 24 months. If you see an exact start date quoted, check it on GOV.UK first. We found no official source that gives one. Do not let a supplier use a date to rush you into buying something, but do use the time to prepare.</p>
 
-<p>This is worth being precise about, because various dates are circulating. You may have seen a specific deadline quoted. At the time of writing, no such deadline exists in law. What exists is a commitment to a minimum implementation period and a clear signal that enforcement will not begin before 2027. The sensible reading is that there is time to prepare properly, and that you should not treat any date you have seen as a statutory cut-off, nor let a supplier use one to create urgency.</p>
+<p>There are two sets of statutory guidance, and they do different jobs:</p>
+
+<ul>
+<li><strong><a href="https://www.gov.uk/government/publications/the-terrorism-protection-of-premises-act-2025" rel="noopener noreferrer" target="_blank">Section 27 guidance</a>, from the Home Office, published in April 2026.</strong> This explains what the Act requires of premises and events. It still stands, and it is the one to work from.</li>
+<li><strong><a href="https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-section-12-guidance" rel="noopener noreferrer" target="_blank">Section 12 guidance</a>, from the SIA, published on 15 December 2026.</strong> This explains how the SIA will regulate, investigate and enforce the Act. It sits alongside the section 27 guidance and does not replace it.</li>
+</ul>
 
 <h2>Is Your Premises in Scope?</h2>
 
@@ -2343,7 +2573,7 @@ export const blogPosts: BlogPost[] = [
 
 <p>There is an important exception. Places of worship, childcare premises, and certain educational premises remain in the standard tier even where 800 or more individuals may be present. A parish hall or a school does not move into the enhanced tier simply because of its capacity.</p>
 
-<p>The capacity figure is about how many people may be present, not how many are usually there on a quiet Tuesday. If you are unsure whether your use is on the qualifying list, or how to arrive at a defensible capacity figure, the statutory guidance is the place to start. That determination is yours to make, and it is not something a security installer can make for you.</p>
+<p>The capacity figure is about how many people may be present, not how many are usually there on a quiet Tuesday. If you are unsure whether your use is on the qualifying list, or how to arrive at a defensible capacity figure, the section 27 guidance is the place to start. If the premises has more than one use on the list, the Home Office has <a href="https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-principal-use-of-premises" rel="noopener noreferrer" target="_blank">separate guidance on deciding the main one</a>. That determination is yours to make, and it is not something a security installer can make for you.</p>
 
 <h2>Standard Tier: 200 to 799 Individuals</h2>
 
@@ -2363,7 +2593,9 @@ export const blogPosts: BlogPost[] = [
 <li><strong>Communication:</strong> alerting people on the premises to the danger and telling them what to do.</li>
 </ul>
 
-<p><strong>There is no requirement at standard tier to install security equipment.</strong> The statutory guidance describes the standard tier requirements as centred on simple, low-cost activities, with the cost relating primarily to time spent rather than to capital expenditure. This is a planning and staff-awareness exercise. If a supplier tells you that standard tier compliance requires a new system, that is a sales position rather than a statement of the law.</p>
+<p>You will not have to send the SIA your procedures or any other documents with your notification, unless it asks for them.</p>
+
+<p><strong>There is no requirement at standard tier to install security equipment.</strong> The section 27 guidance says the Act does not require you to buy specific equipment or make physical alterations in order to put these procedures in place. It adds that a change may sometimes be reasonably practicable, and gives the example of how doors are locked. The Home Office's <a href="https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-factsheets/terrorism-protection-of-premises-act-2025-overarching-factsheet" rel="noopener noreferrer" target="_blank">factsheet on the Act</a> says standard tier requirements are expected to be simple and low cost. This is mainly a planning and staff-awareness exercise. If a supplier tells you that standard tier compliance requires a new system, that is a sales position rather than a statement of the law.</p>
 
 <h2>Enhanced Tier: 800 or More Individuals</h2>
 
@@ -2371,13 +2603,13 @@ export const blogPosts: BlogPost[] = [
 
 <ol>
 <li><strong>Put appropriate public protection measures in place</strong>, so far as is reasonably practicable. Where procedures are about what people do, measures are about what is in place at the premises to reduce its vulnerability to an attack and the risk of physical harm if one occurs.</li>
-<li><strong>Document the procedures and measures</strong> and provide that documentation to the Security Industry Authority, including an assessment of how they reduce vulnerability and risk.</li>
+<li><strong>Document the procedures and measures</strong>, including an assessment of how they reduce vulnerability and risk, and submit that document to the Security Industry Authority through GOV.UK once the requirement takes effect. The SIA asks people not to send anything before then.</li>
 <li><strong>Designate a senior individual</strong>, where the responsible person is an organisation, to ensure compliance.</li>
 </ol>
 
 <h3>The Four Categories of Public Protection Measure</h3>
 
-<p>The statutory guidance groups measures into four categories. This is the part of the Act where physical security systems become relevant, so it is worth setting out clearly.</p>
+<p>The section 27 guidance groups measures into four categories. This is the part of the Act where physical security systems become relevant, so it is worth setting out clearly.</p>
 
 <table>
 <thead>
@@ -2412,6 +2644,23 @@ export const blogPosts: BlogPost[] = [
 </table>
 
 <p>Everything in the Act is qualified by what is <strong>reasonably practicable</strong>. That means proportionate: balancing how effective a measure would be against its cost and the difficulty of putting it in place. It is not a requirement to install the maximum amount of equipment that money can buy, and a small enhanced tier venue is not expected to adopt the same measures as a major stadium.</p>
+
+<h2>What Happens When the Law Starts</h2>
+
+<p>If you are already responsible for premises in scope on the day the notification duty starts, you will have <strong>three months from that day</strong> to notify the SIA. The notification goes through an online portal on GOV.UK, which opens when the duty starts. The Home Office's <a href="https://www.gov.uk/government/publications/terrorism-protection-of-premises-act-2025-notification-requirement" rel="noopener noreferrer" target="_blank">notification guidance</a> lists what you will be asked for and the deadlines for later changes.</p>
+
+<p>The SIA says it will send a receipt for your notification, and that you do not need to wait for it before using your premises. It also says it <strong>will not issue ratings or certificates of compliance</strong>, so be wary of anyone who offers you an official one.</p>
+
+<h3>How it will be enforced</h3>
+
+<p>The section 12 guidance says the SIA may deal with minor problems, particularly at standard tier, by pointing people to published guidance. Its formal powers include:</p>
+
+<ul>
+<li><strong>Compliance notices</strong>, which require something to be put right by a set date.</li>
+<li><strong>Restriction notices</strong>, which can limit how premises are used. These apply to enhanced tier premises and qualifying events, not to the standard tier.</li>
+<li><strong>Penalty notices.</strong> The maximum for failing to comply is £10,000 at standard tier. At enhanced tier it is £18 million or 5% of qualifying worldwide revenue, whichever is higher. Daily penalties can be added if a compliance or restriction notice is ignored.</li>
+<li><strong>Prosecution</strong> for criminal offences under the Act.</li>
+</ul>
 
 <h2>Where Physical Security Systems Actually Fit</h2>
 
@@ -2457,18 +2706,30 @@ export const blogPosts: BlogPost[] = [
 <li>Act as a counter-terrorism or security consultancy</li>
 </ul>
 
-<p>J&amp;L Security is a security systems installer and maintainer, accredited by SSAIB for security systems and by BAFE for fire alarm installation and maintenance. We are not a security consultancy and we do not offer compliance services under the Act. If you need help with the assessment, the procedures or the notification, that is work for a specialist consultant or for your own management team, and the Government's statutory guidance and the ProtectUK service are the right starting points.</p>
+<p>J&amp;L Security is a security systems installer and maintainer, accredited by SSAIB for security systems and by BAFE for fire alarm installation and maintenance. We are not a security consultancy and we do not offer compliance services under the Act. If you need help with the assessment, the procedures or the notification, that is work for a specialist consultant or for your own management team, and the free official tools below are the right starting point.</p>
+
+<h2>Free Official Tools</h2>
+
+<p>Start with these before you pay anyone for help:</p>
+
+<ul>
+<li><a href="https://www.protectuk.police.uk/sites/default/files/2026-12/sia-martyns-law-your-next-steps.pdf" rel="noopener noreferrer" target="_blank">Martyn's Law: your next steps</a> (PDF): a two-page guide from the SIA that takes you through scope, tiers and duties in order, and points to the videos and guidance for each.</li>
+<li><a href="https://www.gov.uk/government/publications/martyns-law-standard-tier-planning-tool" rel="noopener noreferrer" target="_blank">Standard tier planning tool</a>: for premises where 200 to 799 people may be present. You keep the completed document and do not send it in.</li>
+<li><a href="https://www.gov.uk/government/publications/martyns-law-enhanced-tier-template" rel="noopener noreferrer" target="_blank">Enhanced tier template</a>: for premises where 800 or more may be present, and for qualifying events. This can become the document you submit to the SIA when the law starts.</li>
+</ul>
+
+<p>In December 2026 the SIA described the planning tool and the template as first drafts, with final versions to follow before the law starts. Check that you have the latest version before you finish yours.</p>
 
 <h2>Practical Steps to Take Now</h2>
 
 <ol>
 <li><strong>Establish your capacity figure.</strong> How many individuals may reasonably be expected to be present at the same time, from time to time. This determines everything else.</li>
-<li><strong>Check whether your use is a qualifying use</strong> under the Act, using the statutory guidance.</li>
+<li><strong>Check whether your use is a qualifying use</strong> under the Act, using the section 27 guidance.</li>
 <li><strong>Identify the responsible person.</strong> For an organisation, this also means deciding who the designated senior individual will be if you are in the enhanced tier.</li>
 <li><strong>Start on procedures.</strong> Evacuation, invacuation, lockdown and communication, written down and known to staff. This is the substance of the duty for standard tier premises and the foundation for enhanced tier ones.</li>
 <li><strong>Enhanced tier only: consider measures and documentation.</strong> Work out what is reasonably practicable for your premises and be able to explain why.</li>
 <li><strong>Audit what you already have.</strong> Before buying anything, find out whether the existing CCTV, access control and locking actually work and cover the right areas.</li>
-<li><strong>Watch for the commencement date</strong> rather than working to a date you have seen quoted.</li>
+<li><strong>Get ready to notify the SIA.</strong> You cannot do this until the law starts, but you can gather the details now. Check <a href="https://www.gov.uk/guidance/understanding-martyns-law-and-the-sias-role-as-regulator" rel="noopener noreferrer" target="_blank">the SIA page on GOV.UK</a> for the confirmed date.</li>
 </ol>
 
 <h2>Get a Survey of Your Existing Systems</h2>
@@ -2477,12 +2738,12 @@ export const blogPosts: BlogPost[] = [
 
 <p><a href="/contact">Contact us</a> or call <a href="tel:02045385925">0204 538 5925</a> or 0208 220 4770. We cover all of Essex and Greater London.</p>
 
-<p><em>This article is general guidance based on the Terrorism (Protection of Premises) Act 2025 and the Government's statutory guidance published in April 2026. It is not legal advice, and it is not a substitute for the statutory guidance itself. The implementation timetable may change. For advice on your specific premises, consult a qualified security or legal professional.</em></p>
+<p><em>This article is general guidance based on the Terrorism (Protection of Premises) Act 2025, the Home Office's section 27 guidance published in April 2026 and the Security Industry Authority's section 12 guidance published on 15 December 2026. We last checked it against official sources on 28 December 2026. It is not legal advice, and it is not a substitute for the statutory guidance itself. The start date had not been confirmed when we checked. For advice on your specific premises, consult a qualified security or legal professional.</em></p>
 `,
     faqs: [
       {
         question: "When does Martyn's Law come into force?",
-        answer: "No date has been announced for the duties on premises coming into force. The Terrorism (Protection of Premises) Act 2025 received Royal Assent on 3 April 2025, and the Government committed to an implementation period of at least 24 months from that date before the requirements come into force. Statutory guidance was published in April 2026 and some provisions have been commenced, including those establishing the Security Industry Authority as regulator, but the duties themselves are not yet live. Treat any specific deadline you have been quoted with caution.",
+        answer: "In December 2026 the Security Industry Authority (SIA) said the law was expected to come into force in spring 2027. No exact date had been confirmed when we checked official sources on 28 December 2026. The Act received Royal Assent on 3 April 2025, and the Government committed to at least 24 months before the duties start. The SIA says it will confirm the date beforehand, so check its page on GOV.UK rather than relying on a date quoted elsewhere.",
       },
       {
         question: "Does Martyn's Law mean I have to install CCTV?",
@@ -2498,7 +2759,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         question: "Who enforces Martyn's Law?",
-        answer: 'The Security Industry Authority is the regulator for the Terrorism (Protection of Premises) Act 2025. Provisions establishing its regulatory role have been commenced, and it is required to publish guidance on how it will exercise those functions, subject to the approval of the Secretary of State.',
+        answer: 'The Security Industry Authority (SIA) is the regulator. On 15 December 2026 it published its section 12 statutory guidance, which explains how it will regulate, investigate and enforce the Act. Its powers include compliance notices, penalty notices and prosecution, and restriction notices for enhanced tier premises and qualifying events. For minor problems, particularly at standard tier, it may simply point you to published guidance. It will not issue ratings or certificates of compliance.',
       },
       {
         question: "Does installing CCTV for Martyn's Law affect my data protection obligations?",
@@ -2524,7 +2785,7 @@ export const blogPosts: BlogPost[] = [
       'fire alarm quote comparison',
       'commercial fire alarm installation price',
     ],
-    wordCount: 1762,
+    wordCount: 1812,
     image: {
       src: '/images/2026-07/commercial-security-cost.webp',
       alt: 'Engineer commissioning a wall-mounted fire alarm control panel in a UK commercial premises, with a checklist and a ceiling-mounted camera alongside, illustrating what determines commercial fire alarm cost',
@@ -2608,7 +2869,7 @@ export const blogPosts: BlogPost[] = [
 <ul>
 <li><strong>Servicing.</strong> Our annual servicing contracts start at £180 + VAT for commercial premises, covering a routine service and an emergency callout within the contract year. The figure for a specific building depends on the device count and how accessible the devices are.</li>
 <li><strong>Battery replacement.</strong> Panel standby batteries and, on some systems, device batteries are consumables on a predictable replacement cycle.</li>
-<li><strong>Remote monitoring,</strong> where the system signals to an alarm receiving centre, which carries a monthly or annual charge.</li>
+<li><strong>Remote monitoring,</strong> where the system signals to an alarm receiving centre, which carries a monthly or annual charge. Ask which route the signal takes, because the <a href="/blog/phone-line-switch-off-burglar-fire-alarms">phone line switch-off</a> affects systems that rely on a landline.</li>
 <li><strong>Remedials</strong> arising from a service visit or a fire risk assessment.</li>
 </ul>
 

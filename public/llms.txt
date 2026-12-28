@@ -68,6 +68,7 @@ These are starting prices excluding VAT. Final quotations follow a site survey.
 
 ## Blog
 
+- [Will Your Alarm Still Work After the Phone Line Switch-Off?](https://jandlsecurity.co.uk/blog/phone-line-switch-off-burglar-fire-alarms): How the UK phone line (PSTN) switch-off affects bell-only, speech dialler, app-based, SIM-based and monitored burglar and fire alarms, how to check which type you have, what to ask your alarm company and phone provider, and the general options for replacing a phone line.
 - [Burglar Alarm Cost UK 2026: Installation Prices Explained](https://jandlsecurity.co.uk/blog/burglar-alarm-cost-uk-2026): A practical UK pricing guide for bell-only, speech dialler, and monitored systems with year-1 cost summary table.
 - [CCTV Installation Guide for Essex Homeowners](https://jandlsecurity.co.uk/blog/cctv-installation-guide-essex): Camera types, resolution, storage, remote viewing, and ICO guidance for domestic CCTV in Essex.
 - [HMO Fire Alarm Requirements (BS 5839 Explained)](https://jandlsecurity.co.uk/blog/hmo-fire-alarm-requirements-bs5839): BS 5839-6 grades and categories, pricing transparency, FAQs, and compliance for HMO landlords.
@@ -77,6 +78,7 @@ These are starting prices excluding VAT. Final quotations follow a site survey.
 - [Wired vs Wireless Burglar Alarms in Essex](https://jandlsecurity.co.uk/blog/wired-vs-wireless-burglar-alarms-essex): Decision guide for Essex homes covering installation cost, expansion, and property suitability.
 - [Business CCTV and the ICO: 2026 Compliance Guide](https://jandlsecurity.co.uk/blog/business-cctv-ico-compliance-uk-2026): ICO Code of Practice, signage, retention, and DPIA guidance for UK business CCTV.
 - [Why Does My Burglar Alarm Keep Going Off?](https://jandlsecurity.co.uk/blog/why-does-my-burglar-alarm-keep-going-off): Common false-alarm causes and fixes for domestic intruder alarm systems.
+- [Martyn's Law: Which Premises Are in Scope and What You Actually Have to Do](https://jandlsecurity.co.uk/blog/martyns-law-premises-requirements-2026): Plain-English guide to the Terrorism (Protection of Premises) Act 2025: the expected spring 2027 start (no exact date confirmed at 28 December 2026), the 200 and 800 thresholds, standard and enhanced tier duties, the free official tools, and where CCTV and access control fit. J&L Security does not offer compliance advice under the Act.
 - [Fire Alarm Panel Fault: What It Means, Make by Make](https://jandlsecurity.co.uk/blog/fire-alarm-panel-fault-guide-by-make): What a fault indication on a fire alarm panel means, the common fault categories, and make-by-make guidance for Kentec, Advanced, C-TEC, Gent, Haes, Fike, Zeta, EMS, EDA Zerio Plus, SmartCell, Apollo and Hochiki. No panel model names, fault codes or reset procedures are published, by design.
 - [Why Is My Smoke Alarm Beeping? A Guide by Make](https://jandlsecurity.co.uk/blog/smoke-alarm-beeping-guide-by-make): What an intermittent chirp from a domestic smoke, heat or carbon monoxide alarm generally means (low battery, fault, end of life, dust), the simple checks Aico, Kidde, FireAngel and Hispec suggest on their own pages, when a mains-wired or interlinked system needs an engineer, and why a sounding carbon monoxide alarm is an emergency. No model-specific procedures, by design.
 
@@ -98,4 +100,4 @@ These are starting prices excluding VAT. Final quotations follow a site survey.
 - API catalog (RFC 9727): https://jandlsecurity.co.uk/.well-known/api-catalog
 - Markdown is available for any page via the Accept: text/markdown request header.
 
-Last updated: 22 June 2026
+Last updated: 28 December 2026

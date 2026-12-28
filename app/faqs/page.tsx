@@ -42,7 +42,7 @@ const faqCategories: FAQCategory[] = [
       },
       {
         question: 'What areas do you cover?',
-        answer: 'We provide services across Essex, Greater London, and surrounding areas within a 30-mile radius of our Brentwood base. This includes major towns like Ilford, Romford, Chelmsford, Basildon, Stratford, and many others.'
+        answer: 'We cover Essex and Greater London from our base in Brentwood. This includes Ilford, Romford, Chelmsford, Basildon, Stratford and many other areas.'
       },
       {
         question: 'Are your engineers qualified and insured?',

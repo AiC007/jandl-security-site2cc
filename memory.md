@@ -285,16 +285,18 @@ Priority sequence:
 
 ## 11. Last Session Summary
 
-### 2026-12-28: December content. BUILT, AWAITING REVIEW (local branch, not pushed).
+### 2026-12-28: December content. SHIPPED and verified live (PR #30, `e0f640f`).
 
-Branch `feat/december-switch-off-martyns-law-locations`, one commit per item. Full record: `docs/2026-12-28-december-content-implementation.md`.
+[PR #30](https://github.com/AiC007/jandl-security-site2cc/pull/30), squash-merged as `e0f640f` after review. All 115 sitemap URLs return 200 with both phone numbers. Full record: `docs/2026-12-28-december-content-implementation.md`.
 1. **New guide** `/blog/phone-line-switch-off-burglar-fire-alarms` (PSTN closes 31 January 2027), first in the blog, linked from three guides and the burglar and fire alarm service pages.
 2. **Martyn's Law guide updated:** expected spring 2027, no confirmed date; section 27 (Home Office) and section 12 (SIA) guidance kept apart; free official tools added. **Recheck when the SIA confirms the date.**
-3. **`/locations`:** fake map replaced by "Find Your Area"; 30-mile claim removed there and from `/faqs`. This closes item 7 of the 28 September list once shipped.
+3. **`/locations`:** fake map replaced by "Find Your Area"; 30-mile claim removed there and from `/faqs`. This closes item 7 of the 28 September list.
+
+**Decided at review:** the HMO guide sits second in `blogPosts`, after the switch-off guide, so it stays in "More Articles" (first three other posts in the array). **Keep it in the first three when adding posts.** The 999 advice follows London Fire Brigade's policy: no attendance to automatic fire alarms between 7am and 8.30pm unless a fire is confirmed, with some buildings exempt.
 
 **Still open:** the About page also says "30 Mile Coverage". Client questions: signalling equipment fitted, whether switch-off checks or upgrades are offered, monitored customers still on phone lines, source of the 30-mile figure.
 
-**Next:** review session checks the branch. Only after the operator confirms approval: push, PR, preview check, squash-merge, live check, then mark this entry shipped.
+**Next:** request indexing for the new guide in Search Console (operator), put the four questions to Jag, and cover this work in the December performance report.
 
 ### 2026-11-30: November plan built and merged (PR #29, `3b65b1d`); November report SENT 2026-11-30 (message `1a22be5fda432b72`, thread `1a22bc9c8ed16083`).
 
@@ -475,7 +477,7 @@ There are no open PRs and no stale branches. The last Wendy email is `1a0e8840bb
 6. **Search Console generally.** The 28 September sitemap (114 URLs) was resubmitted at 14:09 and was still pending at the time.
 
 **Small fixes, logged but not done**
-7. **`/locations` page leftovers:** the Coverage Map box shows developer placeholder text to visitors, and the "30-mile radius from our Brentwood base" claim has no source.
+7. **DONE 2026-12-28 (PR #30).** **`/locations` page leftovers:** the Coverage Map box shows developer placeholder text to visitors, and the "30-mile radius from our Brentwood base" claim has no source.
 8. **Area pages with unsourced facts:** the Chelmsford, Basildon and Hornchurch pages still give populations and journey times with no source, and Hornchurch still lists "Queen Elizabeth II Country Park", which could not be sourced.
 9. **Sitewide 24/7 and same-day wording:** the header banner "24/7 Emergency Callouts Available", the site's social-share description ("same-day service, 24/7 emergency support"), the quote form's "within 2 hours" and the 24/7 line in the markdown contact block. These are J&L's own claims; revisit after Jag answers item 2.
 10. **Development-only npm audit findings:** nine remain in build tooling, outside the production audit, which is clean. Low priority.

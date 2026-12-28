@@ -3,8 +3,26 @@
 **Date:** 2026-12-28
 **Session:** Claude Code (Opus 5.6), build session. Brief pasted by the operator.
 **Branch:** `feat/december-switch-off-martyns-law-locations`, cut from `main` at `caaf828` (up to date with `origin/main`).
-**Status: APPROVED BY THE REVIEW SESSION**, subject to two edits, both applied (`e354f29`, `a6cfdf6`). Not yet merged.
+**Status: SHIPPED and verified live on 2026-12-28.** Approved by the review session subject to two edits, both applied (`e354f29`, `a6cfdf6`). [PR #30](https://github.com/AiC007/jandl-security-site2cc/pull/30) was squash-merged as **`e0f640f`**. Preview `dpl_2ULiH1sL9dz7AuGpg87AHuiacN66` was checked at the branch tip `550c7e7`; production deployment `dpl_CDyDNQ6NEMCQPxyYBvvdwjdCNwTA` is READY with `jandlsecurity.co.uk` aliased. No email was sent and the enquiry form was not submitted.
+
+The commit hashes below are the pre-squash branch commits, preserved in PR #30.
 **Maturity:** Pilot.
+
+## Live verification on https://jandlsecurity.co.uk (2026-12-28, after `e0f640f` went live)
+
+| Check | Result |
+|---|---|
+| Sitemap | 115 URLs, including the new guide. All return 200 with both phone numbers. |
+| New guide | London Fire Brigade text and link present, old 999 wording gone, 2,568 words, 11 minutes, six FAQs in the structured data. |
+| Martyn's Law guide | Expected spring 2027 with no exact date, both sets of guidance, free tools and dated disclaimer. Published 2026-07-31, modified 2026-12-28, 2,637 words. |
+| `/locations` | "Find Your Area" shown. No map placeholder and no 30-mile text. |
+| `/faqs` | New area answer. No 30-mile text. |
+| `/blog` | Order: switch-off guide, HMO guide, burglar alarm cost guide. |
+| Service pages | The burglar and fire alarm pages both link to the new guide. |
+| "More Articles" | The HMO guide appears on all 20 other posts. |
+| `llms.txt`, `llms-full.txt` | Both guides listed, dated 28 December 2026. |
+
+The same checks passed on the preview before the merge.
 
 ## Commits, in order
 

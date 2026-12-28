@@ -1,6 +1,6 @@
 # Client email: December 2026 performance report (Wendy AI)
 
-**Status:** CANONICAL COPY. Gmail draft created once on 2026-12-28: `r5267737928931945231` (new thread, series subject), not yet sent. Figures computed from Search Console on 2026-12-28 and checked a second time against the raw rows.
+**Status:** CANONICAL COPY. Gmail draft created once on 2026-12-28: `r5267737928931945231` (new thread, series subject). Scheduled in Gmail by the operator to send on 2026-12-30 at 09:00: message `1a2c62d7eb3311fe`, thread `1a2bccf28bc9e4eb` (schedule confirmed in Gmail 2026-12-28). Figures computed from Search Console on 2026-12-28 and checked a second time against the raw rows.
 
 **Series:** Automated Website Performance Report. Follows `docs/2026-11-30-november-performance-report-client-email.md` (sent 2026-11-30, message `1a22be5fda432b72`). No reply from Jag to that report was found (Gmail checked 2026-12-28).
 

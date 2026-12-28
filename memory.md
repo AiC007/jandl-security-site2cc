@@ -281,6 +281,8 @@ Priority sequence:
 | /docs/2026-11-30-november-performance-report-client-email.md | November 2026 performance report: canonical copy, evidence, review fixes, draft ID |
 | /docs/2026-11-30-november-performance-report-client-email.html | Branded HTML body of the same email |
 | /docs/2026-12-28-december-content-implementation.md | December content record: switch-off guide, Martyn's Law update, locations page; source for each claim, checks, decisions for review, client questions |
+| /docs/2026-12-31-december-performance-report-client-email.md | December 2026 performance report: canonical copy, evidence, draft and schedule IDs |
+| /docs/2026-12-31-december-performance-report-client-email.html | Branded HTML body of the same email |
 ---
 
 ## 11. Last Session Summary
@@ -296,7 +298,13 @@ Priority sequence:
 
 **Still open:** the About page also says "30 Mile Coverage". Client questions: signalling equipment fitted, whether switch-off checks or upgrades are offered, monitored customers still on phone lines, source of the 30-mile figure.
 
-**Next:** request indexing for the new guide in Search Console (operator), put the four questions to Jag, and cover this work in the December performance report.
+**December report: SCHEDULED to send 2026-12-30 at 09:00** (message `1a2c62d7eb3311fe`, thread `1a2bccf28bc9e4eb`). Canonical copy `docs/2026-12-31-december-performance-report-client-email.md` and `.html`. It covers 1 to 26 December against 1 to 26 November and the December content work.
+
+**Asked in the report, awaiting Jag:** monitored customers still on phone lines, whether checks or upgrades are offered and equipment fitted (urgent, before 31 January 2027); one or two servicing visits a year; burglar alarm brands; the 30-mile figure; enquiries since 11 September; whether 4 hours means a response or on site.
+
+**January plan promised to Jag:** (1) request indexing for the new guide and the six pages still waiting (commercial fire alarm cost guide, Ilford, Dagenham, Redbridge, Harlow, Epping) and report which are picked up; (2) review the selling-a-flat guide's falling clicks; (3) build a fire alarm servicing page once the visits question is answered.
+
+**Next:** operator requests indexing for those seven pages in Search Console; check Gmail for Jag's reply after 30 December.
 
 ### 2026-11-30: November plan built and merged (PR #29, `3b65b1d`); November report SENT 2026-11-30 (message `1a22be5fda432b72`, thread `1a22bc9c8ed16083`).
 
